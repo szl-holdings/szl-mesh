@@ -75,8 +75,11 @@ false-green-rate or production performance claim yet**.
   still false or zero, and no cryptographic receipt was signed.
 
 A caller can rewrite and rehash an **unsigned** JSON record. Therefore
-`verify_heritage_witness()` and `verify_joint_advisory()` only detect accidental
-changes relative to the presented checksum **and cannot authenticate origin**.
+`verify_heritage_witness()` and `verify_joint_advisory()` check the presented checksum and consistency of the declared review state,
+source labels, and exact integer counters. Neither authenticates origin. A v2
+heritage witness records its input class. For an archived v1 heritage witness,
+pass its original packet as `source_packet=` so the verifier can check its exact
+input digest and recover the otherwise unrecorded class.
 Never treat either check as a transaction, licence, independent source readback,
 policy approval or permissions certificate.
 

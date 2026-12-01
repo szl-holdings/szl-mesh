@@ -17,7 +17,8 @@ import re
 from typing import Any
 
 SCHEMA = "szl.mesh.heritage-math-synthetic/v1"
-WITNESS_SCHEMA = "szl.mesh.heritage-math-witness/v1"
+LEGACY_WITNESS_SCHEMA = "szl.mesh.heritage-math-witness/v1"
+WITNESS_SCHEMA = "szl.mesh.heritage-math-witness/v2"
 MAX_INPUT_BYTES = 4_096
 MAX_INTEGER = 1_000_000_000
 MAX_FRACTION_TERMS = 12
@@ -184,6 +185,10 @@ def calendar_round_days() -> int:
     return lcm(260, 365)
 
 
+def _input_class(value: Any) -> str:
+    return value if type(value) is str else "UNSUPPORTED"
+
+
 def compile_heritage_witness(packet: dict[str, Any]) -> dict[str, Any]:
     """Return an exact synthetic arithmetic proposal without authority/effects."""
     allowed = {"schema", "tenant", "event_id", "input_class", "inka_digits",
@@ -233,7 +238,8 @@ def compile_heritage_witness(packet: dict[str, Any]) -> dict[str, Any]:
         "reasons": sorted(set(reasons)),
         "tenant_digest": sha256(packet["tenant"].encode()).hexdigest(),
         "input_sha256": sha256(_json_bytes(packet, limit=MAX_INPUT_BYTES)).hexdigest(),
-        "source_refs": list(SOURCES),
+        "input_class": _input_class(packet["input_class"]),
+        "source_refs": [ref.copy() for ref in SOURCES],
         "reference_count": len(HISTORICAL_REFERENCES),
         "source_attribution_is_math_inspiration": True,
         "historical_claims_verified": False,
@@ -274,7 +280,34 @@ def compile_heritage_witness(packet: dict[str, Any]) -> dict[str, Any]:
     return {**core, "unsigned_sha256": sha256(_json_bytes(core, limit=16_384)).hexdigest()}
 
 
-def verify_heritage_witness(witness: Any) -> bool:
+_HERITAGE_REASONS = frozenset({
+    "CULTURAL_ARTIFACT_ADMISSION_NOT_PROVIDED", "UNIT_FRACTION_NOT_RESOLVED_WITHIN_POLICY",
+    "CROSS_NOTATION_VALUE_MISMATCH", "ZERO_QUANTITY_NOT_ADMITTED_FOR_GCD_COMPOSITION",
+    "GCD_CONSERVATION_FAILED", "DOUBLING_CONSERVATION_FAILED",
+})
+_JOINT_REASONS = frozenset({
+    "CROSS_TENANT_EVIDENCE_REFUSED", "EIGHT_ORGAN_EVIDENCE_NOT_ADMITTED",
+    "HERITAGE_NUMERIC_WITNESS_NOT_ADMITTED",
+})
+
+
+def _digest_field(record: dict, name: str) -> bool:
+    value = record.get(name)
+    return type(value) is str and SHA256.fullmatch(value) is not None
+
+
+def _zero_effects(record: dict, *fields: str) -> bool:
+    return all(type(record.get(field)) is int and record[field] == 0 for field in fields)
+
+
+def _review_state(record: dict, ready: str, allowed: frozenset[str]) -> bool:
+    reasons = record.get("reasons")
+    if type(reasons) is not list or any(type(r) is not str or r not in allowed for r in reasons):
+        return False
+    return len(set(reasons)) == len(reasons) and record.get("state") == ("HOLD" if reasons else ready)
+
+
+def verify_heritage_witness(witness: Any, *, source_packet: Any = None) -> bool:
     """Check only source-record checksum/shape, NEVER origin or permission."""
     if type(witness) is not dict:
         return False
@@ -285,9 +318,37 @@ def verify_heritage_witness(witness: Any) -> bool:
             return False
         if sha256(_json_bytes(core, limit=16_384)).hexdigest() != digest:
             return False
-        return (core.get("schema") == WITNESS_SCHEMA
+        schema = core.get("schema")
+        legacy = schema == LEGACY_WITNESS_SCHEMA
+        if not legacy and schema != WITNESS_SCHEMA:
+            return False
+        if legacy and (source_packet is None or "input_class" in core):
+            return False
+        input_class = core.get("input_class")
+        if source_packet is not None:
+            if type(source_packet) is not dict or "input_class" not in source_packet:
+                return False
+            source_digest = sha256(_json_bytes(source_packet, limit=MAX_INPUT_BYTES)).hexdigest()
+            if source_digest != core.get("input_sha256"):
+                return False
+            source_class = _input_class(source_packet["input_class"])
+            if not legacy and input_class != source_class:
+                return False
+            input_class = source_class
+        return (type(input_class) is str
                 and core.get("scope") == "OFFLINE_SYNTHETIC_MATH_ONLY"
-                and core.get("state") in ("HOLD", "NUMERIC_ANALOGY_READY_FOR_REVIEW")
+                and _review_state(core, "NUMERIC_ANALOGY_READY_FOR_REVIEW", _HERITAGE_REASONS)
+                and (input_class != "SYNTHETIC") == ("CULTURAL_ARTIFACT_ADMISSION_NOT_PROVIDED" in core["reasons"])
+                and core.get("lambda_claim") == LAMBDA_CLASS
+                and core.get("doctrine") == DOCTRINE
+                and core.get("locked_proven_reference") == list(LOCKED8)
+                and _digest_field(core, "input_sha256")
+                and _digest_field(core, "tenant_digest")
+                and core.get("numerical_proof_class") == "PYTHON_EXACT_ARITHMETIC_SYNTHETIC_NOT_LEAN"
+                and type(core.get("reference_count")) is int and core["reference_count"] == len(HISTORICAL_REFERENCES)
+                and core.get("source_refs") == list(SOURCES)
+                and core.get("source_attribution_is_math_inspiration") is True
+                and core.get("anatomy_runtime_verified") is False
                 and core.get("historical_claims_verified") is False
                 and core.get("ocr_or_artifact_decipherment_performed") is False
                 and core.get("okr_corpus_replayed") is False
@@ -297,12 +358,10 @@ def verify_heritage_witness(witness: Any) -> bool:
                 and core.get("receipt_signed") is False
                 and core.get("runtime_ready") is False
                 and core.get("model_training_authorized") is False
-                and core.get("authorized_effects") == 0
-                and core.get("hatun_tools_invoked") == 0
-                and core.get("sql_effects") == 0
-                and core.get("second_brain_private_rows_read") == 0
+                and _zero_effects(core, "authorized_effects", "hatun_tools_invoked",
+                                  "sql_effects", "second_brain_private_rows_read")
                 and core.get("ouroboros_training_started") is False)
-    except (ValueError, OverflowError, TypeError):
+    except (ValueError, OverflowError, TypeError, RecursionError):
         return False
 
 JOINT_SCHEMA = "szl.mesh.organ-heritage-junction/v1"
@@ -336,7 +395,7 @@ def compile_joint_advisory(organ_packet: dict[str, Any], heritage_packet: dict[s
         "organ_proposal_sha256": organs["unsigned_sha256"],
         "heritage_proposal_sha256": history["unsigned_sha256"],
         "tenant_digest": sha256(organ_packet["tenant"].encode()).hexdigest(),
-        "math_input_class": heritage_packet["input_class"],
+        "math_input_class": history["input_class"],
         "source_count_reported_by_organ_advisory": organs["source_count_supplied"],
         "math_source_refs_count": len(SOURCES),
         "lambda_claim": LAMBDA_CLASS,
@@ -362,18 +421,20 @@ def verify_joint_advisory(record: Any) -> bool:
             and sha256(_json_bytes(payload, limit=16_384)).hexdigest() == record["unsigned_sha256"]
             and payload.get("schema") == JOINT_SCHEMA
             and payload.get("scope") == "TWO_OFFLINE_UNSIGNED_PROPOSALS_NO_EFFECT_AUTHORITY"
-            and payload.get("state") in ("HOLD", "JOINT_PROPOSAL_READY_FOR_OWNER_REVIEW")
+            and _review_state(payload, "JOINT_PROPOSAL_READY_FOR_OWNER_REVIEW", _JOINT_REASONS)
+            and type(payload.get("math_input_class")) is str
+            and (payload["math_input_class"] == "SYNTHETIC"
+                 or "HERITAGE_NUMERIC_WITNESS_NOT_ADMITTED" in payload["reasons"])
+            and payload.get("lambda_claim") == LAMBDA_CLASS
             and payload.get("receipt_signed") is False
             and payload.get("training_dispatched") is False
             and payload.get("production_ready") is False
-            and payload.get("tools_invoked") == 0
-            and payload.get("agent_actions_executed") == 0
-            and payload.get("authorized_effects") == 0
-            and payload.get("sql_writes") == 0
-            and type(payload.get("organ_proposal_sha256")) is str
-            and SHA256.fullmatch(payload["organ_proposal_sha256"]) is not None
-            and type(payload.get("heritage_proposal_sha256")) is str
-            and SHA256.fullmatch(payload["heritage_proposal_sha256"]) is not None
+            and _zero_effects(payload, "tools_invoked", "agent_actions_executed", "authorized_effects", "sql_writes")
+            and _digest_field(payload, "organ_proposal_sha256")
+            and _digest_field(payload, "heritage_proposal_sha256")
+            and _digest_field(payload, "tenant_digest")
+            and type(payload.get("math_source_refs_count")) is int
+            and payload["math_source_refs_count"] == len(SOURCES)
         )
-    except (TypeError, ValueError, OverflowError):
+    except (TypeError, ValueError, OverflowError, RecursionError):
         return False

@@ -28,7 +28,51 @@ def fixture():
     }
 
 
+def checksummed(record, **fields):
+    """Give a synthetic test record its ordinary JSON checksum."""
+    core = {key: value for key, value in record.items() if key != "unsigned_sha256"}
+    core.update(fields)
+    encoded = json.dumps(core, sort_keys=True, ensure_ascii=True, allow_nan=False,
+                         separators=(",", ":")).encode("ascii")
+    return {**core, "unsigned_sha256": sha256(encoded).hexdigest()}
+
+
 class HeritageMathTests(unittest.TestCase):
+    def test_metadata_types_and_source_labels(self):
+        record = compile_heritage_witness(fixture())
+        self.assertTrue(verify_heritage_witness(dict(reversed(record.items()))))
+        for name in ("authorized_effects", "hatun_tools_invoked", "sql_effects", "second_brain_private_rows_read"):
+            for value in (False, 0.0, "0", None):
+                with self.subTest(field=name, value=value):
+                    self.assertFalse(verify_heritage_witness(checksummed(record, **{name: value})))
+            self.assertFalse(verify_heritage_witness(checksummed({k: v for k, v in record.items() if k != name})))
+        for name, value in (
+            ("lambda_claim", "different"), ("doctrine", "different"),
+            ("locked_proven_reference", []), ("source_refs", []),
+            ("input_class", "OTHER"), ("state", "HOLD"),
+            ("reasons", [None]), ("reasons", ["CROSS_NOTATION_VALUE_MISMATCH"]),
+        ):
+            with self.subTest(field=name):
+                self.assertFalse(verify_heritage_witness(checksummed(record, **{name: value})))
+
+    def test_legacy_witness_requires_input_class_from_bound_packet(self):
+        packet = fixture()
+        record = compile_heritage_witness(packet)
+        old_fields = {k: v for k, v in record.items() if k != "input_class"}
+        old = checksummed(old_fields, schema="szl.mesh.heritage-math-witness/v1")
+        self.assertFalse(verify_heritage_witness(old))
+        self.assertTrue(verify_heritage_witness(old, source_packet=packet))
+        wrong = {**packet, "event_id": "other-event"}
+        self.assertFalse(verify_heritage_witness(old, source_packet=wrong))
+        self.assertFalse(verify_heritage_witness(record, source_packet=wrong))
+
+    def test_unclassified_input_is_a_verifiable_hold(self):
+        for value in ("UNSUPPORTED", False):
+            record = compile_heritage_witness({**fixture(), "input_class": value})
+            self.assertEqual(record["state"], "HOLD")
+            self.assertTrue(verify_heritage_witness(record))
+            self.assertFalse(verify_heritage_witness(checksummed(record, reasons=[])))
+
     def test_positive_witness_still_untrusted(self):
         w = compile_heritage_witness(fixture())
         self.assertEqual(w["state"], "NUMERIC_ANALOGY_READY_FOR_REVIEW")
