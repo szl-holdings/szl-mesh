@@ -9,7 +9,7 @@ import unittest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 from test_agentic_fabric import fixture as organ_fixture
-from test_heritage_math import fixture as heritage_fixture
+from test_heritage_math import checksummed, fixture as heritage_fixture
 from szl_mesh.heritage_math import compile_joint_advisory, verify_joint_advisory
 
 NOW = datetime(2026, 11, 18, 3, 40, tzinfo=timezone.utc)
@@ -23,6 +23,26 @@ def good():
 
 
 class JointSourceOnlyTests(unittest.TestCase):
+    def test_joint_metadata_consistency(self):
+        a, b = good()
+        record = compile_joint_advisory(a, b, now=NOW)
+        self.assertTrue(verify_joint_advisory(dict(reversed(record.items()))))
+        for field in ("tools_invoked", "agent_actions_executed", "authorized_effects", "sql_writes"):
+            for invalid in (False, 0.0, "0", None):
+                with self.subTest(field=field, invalid=invalid):
+                    self.assertFalse(verify_joint_advisory(checksummed(record, **{field: invalid})))
+        for field, value in (("state", "HOLD"), ("lambda_claim", "different"),
+                             ("reasons", ["CROSS_TENANT_EVIDENCE_REFUSED"]),
+                             ("math_input_class", "OTHER"), ("math_input_class", None)):
+            with self.subTest(field=field):
+                self.assertFalse(verify_joint_advisory(checksummed(record, **{field: value})))
+        b["tenant"] = "different-tenant"
+        held = compile_joint_advisory(a, b, now=NOW)
+        self.assertTrue(verify_joint_advisory(held))
+        self.assertFalse(verify_joint_advisory(checksummed(held, reasons=[])))
+        b["input_class"] = "OTHER"
+        self.assertTrue(verify_joint_advisory(compile_joint_advisory(a, b, now=NOW)))
+
     def test_join_succeeds_only_as_proposal(self):
         a, b = good()
         result = compile_joint_advisory(a, b, now=NOW)
