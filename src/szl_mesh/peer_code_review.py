@@ -64,7 +64,11 @@ def _date(value: Any, code: str) -> datetime:
     except ValueError:
         raise PeerReviewHold(code) from None
     _require(parsed.tzinfo is not None and parsed.utcoffset() is not None, code)
-    return parsed.astimezone(timezone.utc)
+    try:
+        return parsed.astimezone(timezone.utc)
+    except (OverflowError, ValueError):
+        # Valid ISO dates can move outside datetime's year range in UTC.
+        raise PeerReviewHold(code) from None
 
 
 def _fresh(value: Any, now: datetime) -> bool:

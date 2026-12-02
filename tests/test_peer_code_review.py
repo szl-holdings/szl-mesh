@@ -98,6 +98,21 @@ class DualPeerReviewContract(unittest.TestCase):
             with self.subTest(delta=delta):
                 self.assertIn("STALE_OR_FUTURE_REVIEW", self.compile(p)["reasons"])
 
+    def test_unrepresentable_utc_offsets_fail_closed(self):
+        # ISO dates can parse even when UTC conversion leaves year 1..9999.
+        for value in ("0001-01-01T00:00:00+14:00",
+                      "9999-12-31T23:59:59-12:00"):
+            for field in ("reviewer", "tests"):
+                with self.subTest(value=value, field=field):
+                    p = packet()
+                    if field == "reviewer":
+                        p["reviewers"][0]["observed_at_utc"] = value
+                    else:
+                        p["tests"]["observed_at_utc"] = value
+                    with self.assertRaisesRegex(peer.PeerReviewHold,
+                                                "TIMESTAMP_INVALID"):
+                        self.compile(p)
+
     def test_stale_test_observation_hold(self):
         p = packet()
         p["tests"]["observed_at_utc"] = stamp(-903)
