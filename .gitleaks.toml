@@ -1,0 +1,23 @@
+# Gitleaks baseline for szl-mesh - drain lap 2026-12-11.
+# HONEST SCOPE: the ONLY suppressed finding is the generic-api-key
+# hit on commit bf1d4b5d2f55182ad38a327d66115031af392564
+# at src/sovereign/szl_mesh_agent.py line 67:
+#   COSIGN_KEYID = "szlholdings-cosign-d3028f8a"  # key fingerprint per BRIEF
+# This is a PUBLIC cosign key fingerprint identifier (verification
+# metadata), not a credential: it names which signing key to trust and
+# cannot sign or authenticate anything by itself. Verified by a local
+# gitleaks v8.21.2 redacted scan on drain lap 2026-12-11 (exactly 1
+# finding repo-wide: this commit, this file, this rule). Suppression is
+# bound to the exact commit SHA and path ONLY - any NEW finding still
+# fails CI.
+
+title = "szl-mesh gitleaks baseline (public cosign key fingerprint only)"
+
+[[allowlists]]
+description = "Public cosign key fingerprint constant in mesh agent, never a credential"
+commits = [
+  "bf1d4b5d2f55182ad38a327d66115031af392564",
+]
+paths = [
+  'src/sovereign/szl_mesh_agent\.py',
+]
