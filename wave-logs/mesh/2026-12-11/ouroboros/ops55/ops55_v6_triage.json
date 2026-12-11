@@ -1,0 +1,97 @@
+{
+  "nonce": "SZL-KIMI-OPS55-V6-20261211-4B1C77",
+  "triage": [
+    {
+      "path": "C:\\SZL\\lap184_ts_lines2.txt",
+      "line": 13,
+      "pattern": "private_key",
+      "redacted": "----...",
+      "verdict": "SCRATCH_FILE_REVIEW_OWNER"
+    },
+    {
+      "path": "C:\\SZL\\lap184_ts_lines2.txt",
+      "line": 15,
+      "pattern": "private_key",
+      "redacted": "----...",
+      "verdict": "SCRATCH_FILE_REVIEW_OWNER"
+    },
+    {
+      "path": "C:\\SZL\\lap184_ts_lines2.txt",
+      "line": 17,
+      "pattern": "private_key",
+      "redacted": "----...",
+      "verdict": "SCRATCH_FILE_REVIEW_OWNER"
+    },
+    {
+      "path": "C:\\SZL\\lap184_ts_lines2.txt",
+      "line": 27,
+      "pattern": "private_key",
+      "redacted": "----...",
+      "verdict": "SCRATCH_FILE_REVIEW_OWNER"
+    },
+    {
+      "path": "C:\\SZL\\lap184_ts_lines2.txt",
+      "line": 35,
+      "pattern": "private_key",
+      "redacted": "----...",
+      "verdict": "SCRATCH_FILE_REVIEW_OWNER"
+    },
+    {
+      "path": "C:\\SZL\\lap184_ts_lines2.txt",
+      "line": 45,
+      "pattern": "private_key",
+      "redacted": "----...",
+      "verdict": "SCRATCH_FILE_REVIEW_OWNER"
+    },
+    {
+      "path": "C:\\SZL\\lap184_ts_lines2.txt",
+      "line": 54,
+      "pattern": "private_key",
+      "redacted": "----...",
+      "verdict": "SCRATCH_FILE_REVIEW_OWNER"
+    },
+    {
+      "path": "C:\\SZL\\ops55_census_gen.py",
+      "line": 42,
+      "pattern": "private_key",
+      "redacted": "----...",
+      "verdict": "REGEX_LITERAL_IN_OWN_SCANNER"
+    },
+    {
+      "path": "C:\\SZL\\ops55_kimi_driver.py",
+      "line": 27,
+      "pattern": "private_key",
+      "redacted": "----...",
+      "verdict": "REGEX_LITERAL_IN_OWN_SCANNER"
+    },
+    {
+      "path": "C:\\SZL\\_tmp/cto_h20261211/a11oy/scripts/test_verify_installed_authority.py",
+      "line": 28,
+      "pattern": "private_key",
+      "redacted": "----...",
+      "verdict": "TEST_FIXTURE"
+    },
+    {
+      "path": "C:\\SZL\\_tmp/cto_h20261211/a11oy/tests/test_atelier_grok_cpu_lab.py",
+      "line": 273,
+      "pattern": "private_key",
+      "redacted": "----...",
+      "verdict": "TEST_FIXTURE"
+    },
+    {
+      "path": "C:\\SZL\\a11oy/scripts/test_verify_installed_authority.py",
+      "line": 28,
+      "pattern": "private_key",
+      "redacted": "----...",
+      "verdict": "TEST_FIXTURE"
+    },
+    {
+      "path": "C:\\SZL\\a11oy/tests/test_atelier_grok_cpu_lab.py",
+      "line": 273,
+      "pattern": "private_key",
+      "redacted": "----...",
+      "verdict": "TEST_FIXTURE"
+    }
+  ],
+  "real_key_count": 0
+}

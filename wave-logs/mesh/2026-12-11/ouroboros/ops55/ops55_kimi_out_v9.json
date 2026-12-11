@@ -1,0 +1,8 @@
+{
+  "status": "OK",
+  "model": "kimi-k3.1-pro",
+  "nonce": "SZL-KIMI-OPS55-V9-20261211-8E5B02",
+  "nonce_echo_ok": true,
+  "done_reason": "stop",
+  "kimi_verdict_raw": "SZL-KIMI-OPS55-V9-20261211-8E5B02\nVERDICT: PASS \u2014 257 repos scanned (34 private/223 public), 30k files, 13 secret findings triaged to 0 real keys, 0 fatal/GitHub errors; branch protection 68.1% and SECURITY.md 72.4% coverage noted as improvement areas."
+}

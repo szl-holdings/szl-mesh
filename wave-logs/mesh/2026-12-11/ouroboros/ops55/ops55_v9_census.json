@@ -1,0 +1,23 @@
+{
+  "nonce": "SZL-KIMI-OPS55-V9-20261211-8E5B02",
+  "generatedAt": "2026-12-11T23:28:45+00:00",
+  "totals": {
+    "repositories": 257,
+    "privateRepositories": 34,
+    "publicRepositories": 223,
+    "repositoriesWithSecurityMd": 186,
+    "repositoriesWithBranchProtection": 175,
+    "openPullRequests": 46,
+    "openIssues": 343,
+    "workflows": 2455,
+    "filesScanned": 30000,
+    "secretFindings": 13,
+    "triageRealKeys": 0,
+    "fatalErrors": 0,
+    "githubErrors": 0
+  },
+  "artifacts": {
+    "gh": "ops55_v9_gh_full.json",
+    "triage": "ops55_v6_triage.json"
+  }
+}
