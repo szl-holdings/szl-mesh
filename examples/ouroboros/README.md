@@ -20,7 +20,7 @@ pure Python standard library; merges remain owner-personal.
 
 ## Run
 
-```
+```bash
 cd examples/ouroboros
 python test_fixture.py    # prints FIXTURE_PASS
 ```
