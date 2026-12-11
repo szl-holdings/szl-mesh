@@ -998,3 +998,1580 @@
       "isPrivate": false,
       "defaultBranch": "main",
       "openPullRequests": 0,
+      "openIssues": 1,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 5
+    },
+    {
+      "name": "YARQA-ATTN",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 2,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 9
+    },
+    {
+      "name": "evidence-doctrine",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 6
+    },
+    {
+      "name": "immune-lattice",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": false,
+      "branchProtected": false,
+      "workflows": 0
+    },
+    {
+      "name": "lambda-gate-holo",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": false,
+      "branchProtected": false,
+      "workflows": 1
+    },
+    {
+      "name": "governed-norm-holo",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": false,
+      "branchProtected": false,
+      "workflows": 1
+    },
+    {
+      "name": "energy-attest-holo",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": false,
+      "branchProtected": false,
+      "workflows": 1
+    },
+    {
+      "name": "receipt-chain-live",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": false,
+      "branchProtected": false,
+      "workflows": 1
+    },
+    {
+      "name": "szl-provctl-live",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": false,
+      "branchProtected": false,
+      "workflows": 1
+    },
+    {
+      "name": "khipu-pages",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": false,
+      "branchProtected": false,
+      "workflows": 1
+    },
+    {
+      "name": "fail-closed-governed-ai-services",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": false,
+      "branchProtected": false,
+      "workflows": 0
+    },
+    {
+      "name": "cosmos",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": false,
+      "branchProtected": false,
+      "workflows": 0
+    },
+    {
+      "name": "evidence-typed-formula-governance",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": false,
+      "branchProtected": false,
+      "workflows": 0
+    },
+    {
+      "name": "nexus",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 1,
+      "openIssues": 1,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 10
+    },
+    {
+      "name": "szl-gpu-bridge",
+      "isPrivate": true,
+      "defaultBranch": "main",
+      "openPullRequests": 1,
+      "openIssues": 28,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 21
+    },
+    {
+      "name": "szl-runbook-catalog",
+      "isPrivate": true,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 3
+    },
+    {
+      "name": "szl-openshell-receipts",
+      "isPrivate": true,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 4
+    },
+    {
+      "name": "szl-command-center",
+      "isPrivate": true,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 4
+    },
+    {
+      "name": "szl-hf-frontier",
+      "isPrivate": true,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 3,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 2
+    },
+    {
+      "name": "release-gate-fixture",
+      "isPrivate": true,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 2
+    },
+    {
+      "name": "szl-estate-os",
+      "isPrivate": true,
+      "defaultBranch": "main",
+      "openPullRequests": 1,
+      "openIssues": 6,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 11
+    },
+    {
+      "name": "agents-studio",
+      "isPrivate": true,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 1,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 4
+    },
+    {
+      "name": "szl-acoustic-research",
+      "isPrivate": true,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 1
+    },
+    {
+      "name": "conformance-corpus",
+      "isPrivate": true,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 2
+    },
+    {
+      "name": "szl-showcase",
+      "isPrivate": true,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 1,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 2
+    },
+    {
+      "name": "szl-ops-runbook",
+      "isPrivate": true,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 3,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 4
+    },
+    {
+      "name": "pitch-collateral",
+      "isPrivate": true,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 4
+    },
+    {
+      "name": "hatun-mcp",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 3,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 12
+    },
+    {
+      "name": "szl-evidence-core",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 2,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 6
+    },
+    {
+      "name": "szl-frontier",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 12,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 14
+    },
+    {
+      "name": "a11oy",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 11,
+      "openIssues": 53,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 261
+    },
+    {
+      "name": "governed-receipt-spec",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 1,
+      "openIssues": 1,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 12
+    },
+    {
+      "name": "szl-safe-stack",
+      "isPrivate": true,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 1,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 4
+    },
+    {
+      "name": "alloyscape-sandbox-artifex",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 4
+    },
+    {
+      "name": "szl-org-health",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 22,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 25
+    },
+    {
+      "name": "alloyscape-sandbox-pliny",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 4
+    },
+    {
+      "name": "frontier-compass",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 6
+    },
+    {
+      "name": "szl-v14",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 6
+    },
+    {
+      "name": "gdw-frontier",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 2,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 7
+    },
+    {
+      "name": "szl-defensive-control-plane",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 3,
+      "securityMdPresent": true,
+      "branchProtected": false,
+      "workflows": 8
+    },
+    {
+      "name": "szl-repo-template",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 7
+    },
+    {
+      "name": "a11oy-net",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 22
+    },
+    {
+      "name": "a-11-oy.github.io",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": false,
+      "branchProtected": false,
+      "workflows": 0
+    },
+    {
+      "name": "szl-muhu-frontier",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 6
+    },
+    {
+      "name": "vgl-cold-replay",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": true,
+      "branchProtected": false,
+      "workflows": 4
+    },
+    {
+      "name": "wink-observatory",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 3,
+      "openIssues": 0,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 11
+    },
+    {
+      "name": "szl-cram",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 1,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 8
+    },
+    {
+      "name": "szl-energy-mcp",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 7
+    },
+    {
+      "name": "anatomy",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 12
+    },
+    {
+      "name": "ChaskaLLM",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 5
+    },
+    {
+      "name": "lyte-services",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": true,
+      "branchProtected": false,
+      "workflows": 9
+    },
+    {
+      "name": "acoustic-validation",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 1,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 7
+    },
+    {
+      "name": "formal-ai-underwriting",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 1,
+      "securityMdPresent": true,
+      "branchProtected": false,
+      "workflows": 6
+    },
+    {
+      "name": "aifor-science-protocol",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 6
+    },
+    {
+      "name": "platform",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 1,
+      "openIssues": 7,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 54
+    },
+    {
+      "name": "immune",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 2,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 18
+    },
+    {
+      "name": "szl-command-lab",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 12
+    },
+    {
+      "name": "szl-atelier",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 11
+    },
+    {
+      "name": "szl-formulas",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 11
+    },
+    {
+      "name": "szl-trust",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 1,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 14
+    },
+    {
+      "name": "killinchu",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 7,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 69
+    },
+    {
+      "name": "szl-doctrine",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 1,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 9
+    },
+    {
+      "name": "szl-build-env",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 8
+    },
+    {
+      "name": "curation-atlas",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 9
+    },
+    {
+      "name": "holographic-unify",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 1,
+      "openIssues": 0,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 8
+    },
+    {
+      "name": "szl-router",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 2,
+      "openIssues": 4,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 15
+    },
+    {
+      "name": "szl-lake",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 1,
+      "openIssues": 0,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 21
+    },
+    {
+      "name": "lyte-lattice",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 8
+    },
+    {
+      "name": "szl-receipt",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 13
+    },
+    {
+      "name": "governance-as-code",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 8
+    },
+    {
+      "name": "szl-brand",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 2,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 12
+    },
+    {
+      "name": "a11oy-factory",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 1,
+      "openIssues": 0,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 15
+    },
+    {
+      "name": "szl-forge",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 55,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 74
+    },
+    {
+      "name": "szl-provctl",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 1,
+      "openIssues": 0,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 9
+    },
+    {
+      "name": "szl-gov",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 1,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 10
+    },
+    {
+      "name": "puriq-live",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 6
+    },
+    {
+      "name": "szl-nemo",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 7
+    },
+    {
+      "name": "szl-science-forum-corpus",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 1,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 8
+    },
+    {
+      "name": "szl-quant",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 8
+    },
+    {
+      "name": "szl-eclipse",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 8
+    },
+    {
+      "name": "szl-receipt-attn",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 1,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 12
+    },
+    {
+      "name": "szl-block-kv",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 2,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 14
+    },
+    {
+      "name": "registry-mirror",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 1,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 7
+    },
+    {
+      "name": "yarqa",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 1,
+      "openIssues": 2,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 14
+    },
+    {
+      "name": "szl-wave1-report",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 1,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 7
+    },
+    {
+      "name": "szl-vertical-forge",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 7
+    },
+    {
+      "name": "szl-sovereign-os",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 7
+    },
+    {
+      "name": "szl-serve",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 4,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 7
+    },
+    {
+      "name": "szl-real-estate",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 9
+    },
+    {
+      "name": "szl-mesh",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 3,
+      "openIssues": 3,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 14
+    },
+    {
+      "name": "khipu-consensus",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 10
+    },
+    {
+      "name": "szl-typesafe-triage",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 1,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 10
+    },
+    {
+      "name": "szl-engine-bench",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 2,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 7
+    },
+    {
+      "name": "szl-retrieval-bench",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 2,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 8
+    },
+    {
+      "name": "khipu-x1",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 7
+    },
+    {
+      "name": "szl-quant-bench",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 1,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 7
+    },
+    {
+      "name": "szl-pin",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 1,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 7
+    },
+    {
+      "name": "szl-guardrail-receipt",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 7
+    },
+    {
+      "name": "szl-crosscheck",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 1,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 7
+    },
+    {
+      "name": "szl-evidence-litellm",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 7
+    },
+    {
+      "name": "szl-energy-attest",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 2,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 10
+    },
+    {
+      "name": "szl-khipu",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 3,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 16
+    },
+    {
+      "name": "vsp-otel",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 1,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 13
+    },
+    {
+      "name": "vertical-services",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 3,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 12
+    },
+    {
+      "name": "ayllu",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 8
+    },
+    {
+      "name": "uds-bundles",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 1,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 24
+    },
+    {
+      "name": "szl-substrate",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 3,
+      "openIssues": 0,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 12
+    },
+    {
+      "name": "szl-seismic-review",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 2,
+      "openIssues": 0,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 8
+    },
+    {
+      "name": "szl-ouroboros",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 1,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 11
+    },
+    {
+      "name": "szl-lambda-gate",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 1,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 10
+    },
+    {
+      "name": "szl-invariants",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 10
+    },
+    {
+      "name": "szl-holdings.github.io",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 10
+    },
+    {
+      "name": "szl-govsign",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 7
+    },
+    {
+      "name": "szl-constellation",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 1,
+      "openIssues": 2,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 9
+    },
+    {
+      "name": "szl-ci-witness",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 8
+    },
+    {
+      "name": "szl-blocked",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 9
+    },
+    {
+      "name": "sda",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 6
+    },
+    {
+      "name": "lutar-lean",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 1,
+      "openIssues": 3,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 34
+    },
+    {
+      "name": "khipu-sda-core",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 8
+    },
+    {
+      "name": "szl-papers",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 20
+    },
+    {
+      "name": "szlholdings.com",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 1,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 5
+    },
+    {
+      "name": "szl-platform",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 7
+    },
+    {
+      "name": "frontier-bench",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 2,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 8
+    },
+    {
+      "name": ".github",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 3,
+      "openIssues": 28,
+      "securityMdPresent": true,
+      "branchProtected": false,
+      "workflows": 147
+    },
+    {
+      "name": "szl-quant-witness",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 7
+    },
+    {
+      "name": "szl-skills",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 1,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 8
+    },
+    {
+      "name": "szl-microscopy-pilot",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 6
+    },
+    {
+      "name": "quant-curve",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 8
+    },
+    {
+      "name": "szl-specdecode",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 7
+    },
+    {
+      "name": "alloyscape-sandbox-forge",
+      "isPrivate": true,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 2
+    },
+    {
+      "name": "the-grid",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 1,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 8
+    },
+    {
+      "name": "szl-maskmod",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 8
+    },
+    {
+      "name": "szl-evidence-mandate",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 1,
+      "openIssues": 0,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 7
+    },
+    {
+      "name": "szl-drift",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 1,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 8
+    },
+    {
+      "name": "szl-calibration",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 1,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 7
+    },
+    {
+      "name": "retrieval-bench",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 7
+    },
+    {
+      "name": "evidence-studio",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 1,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 8
+    },
+    {
+      "name": "ci-witness-action",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 6
+    },
+    {
+      "name": "ayllu-hf-space",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 6
+    },
+    {
+      "name": "szl-skills-ghsa-7gvv-whrr-6q3x",
+      "isPrivate": true,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": true,
+      "branchProtected": false,
+      "workflows": 5
+    },
+    {
+      "name": "szl-kernels-live",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": false,
+      "branchProtected": false,
+      "workflows": 2
+    },
+    {
+      "name": "ouroboros",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 14
+    },
+    {
+      "name": "docs-site",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 1,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 15
+    },
+    {
+      "name": "szl-uds-deployment",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 100
+    },
+    {
+      "name": "killinchu-ghsa-x4vh-8v6w-fg2m",
+      "isPrivate": true,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": true,
+      "branchProtected": false,
+      "workflows": 67
+    },
+    {
+      "name": "a11oy-ghsa-hch6-g4gg-wvv2",
+      "isPrivate": true,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": true,
+      "branchProtected": false,
+      "workflows": 232
+    },
+    {
+      "name": "warhacker-demo",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 3
+    },
+    {
+      "name": "szl-otel-mesh",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 12
+    },
+    {
+      "name": "szl-fleet-overlay",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 11
+    },
+    {
+      "name": "governed-inference-meter",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 5
+    },
+    {
+      "name": "szl-cookbook",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 12
+    },
+    {
+      "name": "developers",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 3
+    },
+    {
+      "name": "khipu-lab",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": true,
+      "branchProtected": false,
+      "workflows": 1
+    },
+    {
+      "name": "szl-formula-ledger",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": false,
+      "branchProtected": false,
+      "workflows": 1
+    },
+    {
+      "name": "lean-kernel",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": true,
+      "branchProtected": true,
+      "workflows": 9
+    },
+    {
+      "name": "szl-telemetry",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": false,
+      "branchProtected": false,
+      "workflows": 1
+    },
+    {
+      "name": "szl-experiments",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": false,
+      "branchProtected": false,
+      "workflows": 3
+    },
+    {
+      "name": "szl-organ-integrity",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": true,
+      "branchProtected": false,
+      "workflows": 2
+    }
+  ]
+}
