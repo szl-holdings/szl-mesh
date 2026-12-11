@@ -1,0 +1,1000 @@
+{
+  "nonce": "SZL-KIMI-OPS55-V4-20261211-3C8E51",
+  "org": "szl-holdings",
+  "startedAt": "2026-12-11T22:47:35.945273+00:00",
+  "completed": true,
+  "repositories": [
+    {
+      "name": ".github",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "branchProtectionRules": [],
+      "openPullRequests": 3,
+      "openIssues": 28,
+      "securityMdPresent": true,
+      "workflowNames": [
+        "Apply org-card alignment P1 once",
+        "Apply org-card alignment P1 v2 once",
+        "Finalize estate alignment successor once",
+        "Fix estate post-publication readback regression once",
+        "Materialize estate alignment current-main successor once",
+        ".github/workflows/_materialize_estate_pr_live_test_once.yml",
+        "Repair estate alignment document markers once",
+        ".github/workflows/_repair_estate_alignment_scope_once.yml",
+        "Repair estate alignment scope and sequencing v2 once",
+        "Repair estate alignment scope and sequencing v3 once",
+        "Repair estate alignment content v4 once",
+        "Repair estate materializer indentation once",
+        "Repair post-merge alignment gates once",
+        "Temporary HF publisher 429 hardening",
+        ".github/workflows/_tmp-hf-publisher-generator-fix.yml",
+        "A11oy docs-promotion signed builder",
+        "Repair a11oy product edge",
+        "A11oy token-ingress promotion signed builder",
+        "Living Anatomy cross-surface drift",
+        "Living Anatomy product-origin drift watch",
+        ".github/workflows/apply-estate-frontdoor-contract-repair-v1.yml",
+        "Apply estate front-door contract repair v2",
+        "Apply HF source-binding existing receipt fix v2",
+        "Apply HF source-binding existing receipt fix",
+        ".github/workflows/apply-native-solo-builder-governance.yml",
+        "Apply canonical-only A11oy repair",
+        "Approve Signed-Recovery PR Runs — Controlled",
+        "Archive portfolio governor v2",
+        "Assemble Operational Green-Light v2",
+        "FORGE-9 attest and approve"
+      ],
+      "errors": []
+    },
+    {
+      "name": "a-11-oy.github.io",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "branchProtectionRules": [],
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": false,
+      "workflowNames": [],
+      "errors": []
+    },
+    {
+      "name": "a11oy",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "branchProtectionRules": [
+        {
+          "pattern": "main",
+          "requiresStatusChecks": true,
+          "requiresApprovingReviews": false,
+          "requiresConversationResolution": true
+        }
+      ],
+      "openPullRequests": 10,
+      "openIssues": 53,
+      "securityMdPresent": true,
+      "workflowNames": [
+        "Advance Lyte source-owned publisher pin once",
+        "One-pass Codex and Perplexity estate recovery",
+        "Bootstrap frontend live-canary repair",
+        "One-time ecosystem stage-matrix refresh",
+        "Bootstrap HF ecosystem manifest convergence",
+        "One-time Hugging Face ecosystem manifest refresh",
+        "One-time shared-source sync for killinchu 363",
+        "Classify observed Yarqa without keeper promotion",
+        "Delete isolated helper ref",
+        "Controlled apex routing diagnostic",
+        "Direct agent estate convergence once",
+        "Final post-remediation estate verification once",
+        "Finalize shared runtime payload once",
+        "Finish current-main Command Centre v2 successor",
+        "Fix Command v2 unavailable truth once",
+        "Import verified Hugging Face generated consumers once",
+        "Materialize current-main estate census once",
+        "Materialize estate census snapshot once",
+        "Materialize mobile hero CTA hit area once",
+        "Materialize runtime boundary current-main successor once",
+        ".github/workflows/_materialize_runtime_fallback_attribution_once.yml",
+        "One-shot HF canary touch remediation",
+        "Promote current HF manifest and harden provider backoff",
+        "Publish Codex and Perplexity recovery receipt once",
+        "Publish corrected Codex and Perplexity recovery receipt once",
+        "Reconcile HF manifest recovery with current protected main",
+        ".github/workflows/_reconcile_phone_fold_cta_once.yml",
+        "Reconcile runtime fallback with current main once",
+        "Recover archived Codex documentation workcell once",
+        "Current recovery status beacon"
+      ],
+      "errors": []
+    },
+    {
+      "name": "a11oy-factory",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "branchProtectionRules": [
+        {
+          "pattern": "main",
+          "requiresStatusChecks": true,
+          "requiresApprovingReviews": false,
+          "requiresConversationResolution": false
+        }
+      ],
+      "openPullRequests": 1,
+      "openIssues": 0,
+      "securityMdPresent": true,
+      "workflowNames": [
+        "ci",
+        "CodeQL",
+        "compiler",
+        "factory-artifact-qualification",
+        "factory-keyless-signing",
+        "factory-supply-chain-assurance",
+        "Secret Scan (Gitleaks)",
+        "Sync Hugging Face Space",
+        "Lockfile registry guard",
+        "publish to PyPI",
+        "SBOM generation",
+        "Scorecard",
+        "SZL Public Experience v3 Contract",
+        "Trivy filesystem scan",
+        "trusted-ai-factory",
+        "vllm-cpu-runtime-execution",
+        "Dependabot Updates",
+        "Dependency Graph"
+      ],
+      "errors": []
+    },
+    {
+      "name": "a11oy-ghsa-hch6-g4gg-wvv2",
+      "isPrivate": true,
+      "defaultBranch": "main",
+      "branchProtectionRules": [],
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": true,
+      "workflowNames": [],
+      "errors": [
+        {
+          "stage": "workflows",
+          "error": "gh: Not Found (HTTP 404)"
+        }
+      ]
+    },
+    {
+      "name": "a11oy-net",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "branchProtectionRules": [
+        {
+          "pattern": "main",
+          "requiresStatusChecks": true,
+          "requiresApprovingReviews": true,
+          "requiresConversationResolution": true
+        }
+      ],
+      "openPullRequests": 1,
+      "openIssues": 0,
+      "securityMdPresent": true,
+      "workflowNames": [
+        ".github/workflows/_align_proof_sitemap_once.yml",
+        "Finalize local kernel and proof-surface contract",
+        "Materialize source-bound Estate OS 231-row monolith",
+        "Port validated Estate OS catalog onto current main",
+        "Repair Estate OS proof shell once",
+        "Repair proof rollout ledgers and Alloy local kernel",
+        "Apply Aegis to Killinchu consolidation record v1",
+        "base-python-ci",
+        "Bind Responsive Proof v3 on Review Branch",
+        "Complete Responsive Proof v3 Binding",
+        "CodeQL",
+        "Complete Estate OS local kernel once v2",
+        "Complete Estate OS local kernel once v3",
+        "Complete Estate OS local kernel once",
+        "Edge Security Readback",
+        "Extend Holographic Proof v2 Gate on Branch",
+        "Finish Holographic Proof v2 Bootstrap on Branch",
+        "Fix Holographic Proof v2 Gate on Branch",
+        "forbidden-domain",
+        "Forward-port Estate OS PR 149 v1",
+        "Secret Scan (Gitleaks)",
+        "hf-inventory-refresh",
+        "HF tooling proof pointers",
+        "Holographic Proof v2 Contract",
+        "Investor smoke gate (S1–S12)",
+        "Link & Asset Check",
+        "Local browser kernel contract",
+        ".github/workflows/materialize-proof-release-vector-once.yml",
+        "one-shot restamp CSP for PR 80",
+        "One-use reconcile proof rollout registries"
+      ],
+      "errors": []
+    },
+    {
+      "name": "abstention-receipt-wall",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "branchProtectionRules": [],
+      "openPullRequests": 0,
+      "openIssues": 1,
+      "securityMdPresent": false,
+      "workflowNames": [
+        "SZL Public Experience v3 Contract",
+        "Dependency Graph"
+      ],
+      "errors": []
+    },
+    {
+      "name": "acoustic-validation",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "branchProtectionRules": [
+        {
+          "pattern": "main",
+          "requiresStatusChecks": false,
+          "requiresApprovingReviews": false,
+          "requiresConversationResolution": false
+        }
+      ],
+      "openPullRequests": 0,
+      "openIssues": 1,
+      "securityMdPresent": true,
+      "workflowNames": [
+        "CI",
+        "CodeQL",
+        "Secret Scan (Gitleaks)",
+        "SBOM generation",
+        "Scorecard",
+        "Trivy filesystem scan",
+        "Verify interior stencil",
+        "Dependabot Updates",
+        "Dependency Graph"
+      ],
+      "errors": []
+    },
+    {
+      "name": "agents-studio",
+      "isPrivate": true,
+      "defaultBranch": "main",
+      "branchProtectionRules": [
+        {
+          "pattern": "main",
+          "requiresStatusChecks": true,
+          "requiresApprovingReviews": true,
+          "requiresConversationResolution": true
+        }
+      ],
+      "openPullRequests": 0,
+      "openIssues": 1,
+      "securityMdPresent": true,
+      "workflowNames": [
+        "Agents Studio CI",
+        "CodeQL",
+        "Hosted store deploy",
+        "Hosted Studio contracts",
+        "Dependabot Updates",
+        "Dependency Graph"
+      ],
+      "errors": []
+    },
+    {
+      "name": "aifor-science-protocol",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "branchProtectionRules": [
+        {
+          "pattern": "main",
+          "requiresStatusChecks": false,
+          "requiresApprovingReviews": false,
+          "requiresConversationResolution": false
+        }
+      ],
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": true,
+      "workflowNames": [
+        "CI",
+        "CodeQL",
+        "Secret Scan (Gitleaks)",
+        "SBOM generation",
+        "Scorecard",
+        "Trivy filesystem scan",
+        "Dependabot Updates",
+        "Dependency Graph"
+      ],
+      "errors": []
+    },
+    {
+      "name": "alloyscape-estate-backup",
+      "isPrivate": true,
+      "defaultBranch": "main",
+      "branchProtectionRules": [
+        {
+          "pattern": "main",
+          "requiresStatusChecks": false,
+          "requiresApprovingReviews": false,
+          "requiresConversationResolution": false
+        }
+      ],
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": true,
+      "workflowNames": [
+        "ci"
+      ],
+      "errors": []
+    },
+    {
+      "name": "alloyscape-sandbox-artifex",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "branchProtectionRules": [
+        {
+          "pattern": "main",
+          "requiresStatusChecks": false,
+          "requiresApprovingReviews": false,
+          "requiresConversationResolution": false
+        }
+      ],
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": true,
+      "workflowNames": [
+        "CodeQL",
+        "Secret Scan (Gitleaks)",
+        "SBOM generation",
+        "Trivy filesystem scan"
+      ],
+      "errors": []
+    },
+    {
+      "name": "alloyscape-sandbox-forge",
+      "isPrivate": true,
+      "defaultBranch": "main",
+      "branchProtectionRules": [
+        {
+          "pattern": "main",
+          "requiresStatusChecks": false,
+          "requiresApprovingReviews": false,
+          "requiresConversationResolution": false
+        }
+      ],
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": true,
+      "workflowNames": [
+        "CodeQL",
+        "Crossfold exit-status contract"
+      ],
+      "errors": []
+    },
+    {
+      "name": "alloyscape-sandbox-pliny",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "branchProtectionRules": [
+        {
+          "pattern": "main",
+          "requiresStatusChecks": false,
+          "requiresApprovingReviews": false,
+          "requiresConversationResolution": false
+        }
+      ],
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": true,
+      "workflowNames": [
+        "CI",
+        "Secret Scan (Gitleaks)",
+        "SBOM generation",
+        "Trivy filesystem scan"
+      ],
+      "errors": []
+    },
+    {
+      "name": "amaru",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "branchProtectionRules": [
+        {
+          "pattern": "main",
+          "requiresStatusChecks": false,
+          "requiresApprovingReviews": false,
+          "requiresConversationResolution": false
+        }
+      ],
+      "openPullRequests": 0,
+      "openIssues": 1,
+      "securityMdPresent": true,
+      "workflowNames": [
+        "CI",
+        "CodeQL",
+        "GHCR Build + Push (immutable commit SHA)",
+        "Secret Scan (Gitleaks)",
+        "SBOM generation",
+        "Scorecard supply-chain security",
+        "Trivy filesystem scan"
+      ],
+      "errors": []
+    },
+    {
+      "name": "anatomy",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "branchProtectionRules": [
+        {
+          "pattern": "main",
+          "requiresStatusChecks": true,
+          "requiresApprovingReviews": true,
+          "requiresConversationResolution": false
+        }
+      ],
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": true,
+      "workflowNames": [
+        "Reconcile README runtime truth once",
+        "Apply Living Anatomy v7 once",
+        "CodeQL",
+        "Container contract",
+        "Cosmos canonical publication",
+        "Finalize Anatomy after Brain once",
+        "Secret Scan (Gitleaks)",
+        "Sync Living Anatomy to creator profile",
+        "Holographic v7 live witness",
+        ".github/workflows/materialize-holographic-v7-once.yml",
+        "Doctrine Overclaim Guard",
+        ".github/workflows/patch-anatomy-noop-publisher-once.yml",
+        ".github/workflows/patch-neural-quant-v7-shell-once.yml",
+        "Pin Check",
+        "Reconcile Anatomy v7 after final Brain once",
+        "Reconcile Anatomy Holographic v7 once",
+        "Repair creator publication title once",
+        "Repair Holo Runtime Manifest on Branch",
+        ".github/workflows/repair-holographic-v7-once.yml",
+        ".github/workflows/repair-public-experience-v3-once.yml",
+        "SBOM",
+        "Scorecard",
+        "SZL Public Experience v3 Contract",
+        "Trivy",
+        "Dependabot Updates",
+        "Dependency Graph"
+      ],
+      "errors": []
+    },
+    {
+      "name": "ayllu",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "branchProtectionRules": [
+        {
+          "pattern": "main",
+          "requiresStatusChecks": true,
+          "requiresApprovingReviews": false,
+          "requiresConversationResolution": false
+        }
+      ],
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": true,
+      "workflowNames": [
+        "cf-www-apex",
+        "ci",
+        "CodeQL",
+        "Secret Scan (Gitleaks)",
+        "hf-space",
+        "Install Ayllu Holo-Constellation v2 on Branch",
+        "SBOM generation",
+        "Scorecard",
+        "Trivy filesystem scan",
+        "Dependabot Updates",
+        "Dependency Graph"
+      ],
+      "errors": []
+    },
+    {
+      "name": "ayllu-hf-space",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "branchProtectionRules": [
+        {
+          "pattern": "main",
+          "requiresStatusChecks": true,
+          "requiresApprovingReviews": false,
+          "requiresConversationResolution": false
+        }
+      ],
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": true,
+      "workflowNames": [
+        "Retired writer contracts",
+        "CodeQL",
+        "Secret Scan (Gitleaks)",
+        "SBOM generation",
+        "Scorecard",
+        "Trivy filesystem scan",
+        "Dependabot Updates",
+        "Dependency Graph"
+      ],
+      "errors": []
+    },
+    {
+      "name": "ChaskaLLM",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "branchProtectionRules": [
+        {
+          "pattern": "main",
+          "requiresStatusChecks": false,
+          "requiresApprovingReviews": false,
+          "requiresConversationResolution": false
+        }
+      ],
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": true,
+      "workflowNames": [
+        "CodeQL",
+        "Secret Scan (Gitleaks)",
+        "SBOM generation",
+        "Offline API tests",
+        "Trivy filesystem scan",
+        "Dependabot Updates",
+        "Dependency Graph"
+      ],
+      "errors": []
+    },
+    {
+      "name": "ci-witness-action",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "branchProtectionRules": [
+        {
+          "pattern": "main",
+          "requiresStatusChecks": true,
+          "requiresApprovingReviews": false,
+          "requiresConversationResolution": false
+        }
+      ],
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": true,
+      "workflowNames": [
+        "CodeQL",
+        "Secret Scan (Gitleaks)",
+        "SBOM generation",
+        "Scorecard",
+        "selftest",
+        "Trivy filesystem scan",
+        "Dependabot Updates",
+        "Dependency Graph"
+      ],
+      "errors": []
+    },
+    {
+      "name": "conformance-corpus",
+      "isPrivate": true,
+      "defaultBranch": "main",
+      "branchProtectionRules": [
+        {
+          "pattern": "main",
+          "requiresStatusChecks": false,
+          "requiresApprovingReviews": false,
+          "requiresConversationResolution": false
+        }
+      ],
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": true,
+      "workflowNames": [
+        "ci",
+        "CodeQL",
+        "Corpus conformance"
+      ],
+      "errors": []
+    },
+    {
+      "name": "cosmos",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "branchProtectionRules": [],
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": false,
+      "workflowNames": [],
+      "errors": []
+    },
+    {
+      "name": "counsel",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "branchProtectionRules": [
+        {
+          "pattern": "main",
+          "requiresStatusChecks": false,
+          "requiresApprovingReviews": false,
+          "requiresConversationResolution": false
+        }
+      ],
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": true,
+      "workflowNames": [
+        "CodeQL",
+        "Secret Scan (Gitleaks)",
+        "hf-space",
+        "publish-sibling-spaces",
+        "SBOM generation",
+        "Scorecard supply-chain security",
+        "SZL Public Experience v3 Contract",
+        "Trivy filesystem scan",
+        "Dependabot Updates",
+        "Dependency Graph"
+      ],
+      "errors": []
+    },
+    {
+      "name": "counsel-assurance",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "branchProtectionRules": [],
+      "openPullRequests": 0,
+      "openIssues": 1,
+      "securityMdPresent": false,
+      "workflowNames": [
+        "Dependency Graph"
+      ],
+      "errors": []
+    },
+    {
+      "name": "curation-atlas",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "branchProtectionRules": [
+        {
+          "pattern": "main",
+          "requiresStatusChecks": false,
+          "requiresApprovingReviews": false,
+          "requiresConversationResolution": false
+        }
+      ],
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": true,
+      "workflowNames": [
+        "CI",
+        "CodeQL",
+        "Secret Scan (Gitleaks)",
+        "Lockfile registry guard",
+        "Parity",
+        "SBOM generation",
+        "Scorecard",
+        "SZL Public Experience v3 Contract",
+        "Trivy filesystem scan",
+        "Dependabot Updates",
+        "Dependency Graph"
+      ],
+      "errors": []
+    },
+    {
+      "name": "david-leads",
+      "isPrivate": true,
+      "defaultBranch": "main",
+      "branchProtectionRules": [
+        {
+          "pattern": "main",
+          "requiresStatusChecks": true,
+          "requiresApprovingReviews": true,
+          "requiresConversationResolution": true
+        }
+      ],
+      "openPullRequests": 0,
+      "openIssues": 2,
+      "securityMdPresent": true,
+      "workflowNames": [
+        "Apply verified Neon trigger-scope repair once",
+        "Finalize Neon trigger-scope repair once",
+        ".github/workflows/_prepare_neon_trigger_scope_branch.yml",
+        ".github/workflows/_stage_neon_release_gate_v2.yml",
+        "CI — operational safety",
+        "CodeQL",
+        "Diagnose David dataset reader",
+        "federal-refresh",
+        ".github/workflows/finalize-david-release-orchestration.yml",
+        "David frontier live-lanes canary",
+        "Deploy to HuggingFace Space",
+        "HF Module Drift Check",
+        "Materialize SZL Public Experience v3 locally",
+        "Migrate David Neon persistence",
+        "no-runtime-cdn-guard",
+        "Public Experience Frontier v4",
+        "Public Experience Protected Promotion",
+        "Repair David release safety on current main",
+        "Repair David release safety test",
+        ".github/workflows/repair-public-experience-v3-once.yml",
+        ".github/workflows/repair-zoom-400-once.yml",
+        "Responsive UI",
+        "Rotate David Space credentials",
+        "Scorecard",
+        "SZL Public Experience v3 Contract",
+        "Verify David Neon persistence",
+        "Verify and clean David Leads Public Experience once",
+        "Dependabot Updates",
+        "Dependency Graph"
+      ],
+      "errors": []
+    },
+    {
+      "name": "developers",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "branchProtectionRules": [
+        {
+          "pattern": "main",
+          "requiresStatusChecks": true,
+          "requiresApprovingReviews": true,
+          "requiresConversationResolution": false
+        }
+      ],
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": true,
+      "workflowNames": [
+        "CodeQL",
+        "Doctrine Overclaim Guard",
+        "Pin Check",
+        "CodeQL"
+      ],
+      "errors": []
+    },
+    {
+      "name": "docs-site",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "branchProtectionRules": [
+        {
+          "pattern": "main",
+          "requiresStatusChecks": false,
+          "requiresApprovingReviews": true,
+          "requiresConversationResolution": true
+        }
+      ],
+      "openPullRequests": 0,
+      "openIssues": 1,
+      "securityMdPresent": true,
+      "workflowNames": [
+        "Codename Guard",
+        "CodeQL",
+        "Conventional Commits PR title lint",
+        "Cosign keyless OIDC release signing",
+        "DCO",
+        "deploy-docs-pages",
+        "Doctrine",
+        "Experience contract",
+        "gitleaks",
+        "Lockfile Registry Check",
+        "Doctrine Overclaim Guard",
+        "Pin Check",
+        "SBOM — CycloneDX via Syft",
+        "OpenSSF Scorecard supply-chain security",
+        "Trivy + Grype container vulnerability scan",
+        "Dependabot Updates",
+        "CodeQL"
+      ],
+      "errors": []
+    },
+    {
+      "name": "energy-attest-holo",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "branchProtectionRules": [],
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": false,
+      "workflowNames": [
+        "Governed static Space release"
+      ],
+      "errors": []
+    },
+    {
+      "name": "estate-cards",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "branchProtectionRules": [
+        {
+          "pattern": "main",
+          "requiresStatusChecks": false,
+          "requiresApprovingReviews": false,
+          "requiresConversationResolution": false
+        }
+      ],
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": true,
+      "workflowNames": [
+        "Card truth and safe source reads",
+        "Secret Scan (Gitleaks)",
+        "Card publication admission (offline Python)",
+        "SBOM generation",
+        "Source-owned Hugging Face guard (offline)",
+        "Trivy filesystem scan"
+      ],
+      "errors": []
+    },
+    {
+      "name": "estate-gardener",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "branchProtectionRules": [],
+      "openPullRequests": 0,
+      "openIssues": 1,
+      "securityMdPresent": false,
+      "workflowNames": [
+        "SZL Public Experience v3 Contract"
+      ],
+      "errors": []
+    },
+    {
+      "name": "estate-holo",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "branchProtectionRules": [],
+      "openPullRequests": 0,
+      "openIssues": 1,
+      "securityMdPresent": false,
+      "workflowNames": [
+        "SZL Public Experience v3 Contract"
+      ],
+      "errors": []
+    },
+    {
+      "name": "estate-receipt-kernel",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "branchProtectionRules": [],
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": false,
+      "workflowNames": [
+        "ci"
+      ],
+      "errors": []
+    },
+    {
+      "name": "eternal-auditor",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "branchProtectionRules": [],
+      "openPullRequests": 0,
+      "openIssues": 1,
+      "securityMdPresent": false,
+      "workflowNames": [
+        "SZL Public Experience v3 Contract"
+      ],
+      "errors": []
+    },
+    {
+      "name": "evidence-doctrine",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "branchProtectionRules": [
+        {
+          "pattern": "main",
+          "requiresStatusChecks": true,
+          "requiresApprovingReviews": false,
+          "requiresConversationResolution": false
+        }
+      ],
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": true,
+      "workflowNames": [
+        "CI",
+        "CodeQL",
+        "Secret Scan (Gitleaks)",
+        "SBOM generation",
+        "Scorecard",
+        "Trivy filesystem scan",
+        "Dependabot Updates"
+      ],
+      "errors": []
+    },
+    {
+      "name": "evidence-studio",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "branchProtectionRules": [
+        {
+          "pattern": "main",
+          "requiresStatusChecks": true,
+          "requiresApprovingReviews": false,
+          "requiresConversationResolution": false
+        }
+      ],
+      "openPullRequests": 0,
+      "openIssues": 1,
+      "securityMdPresent": true,
+      "workflowNames": [
+        "ci",
+        "CodeQL",
+        "Secret Scan (Gitleaks)",
+        "SBOM generation",
+        "Scorecard",
+        "szl-observatory-ci",
+        "publish szl-observatory to PyPI",
+        "Trivy filesystem scan",
+        "Dependabot Updates",
+        "Dependency Graph"
+      ],
+      "errors": []
+    },
+    {
+      "name": "evidence-typed-formula-governance",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "branchProtectionRules": [],
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": false,
+      "workflowNames": [],
+      "errors": []
+    },
+    {
+      "name": "fail-closed-governed-ai-services",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "branchProtectionRules": [],
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": false,
+      "workflowNames": [],
+      "errors": []
+    },
+    {
+      "name": "finance",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "branchProtectionRules": [],
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": false,
+      "workflowNames": [
+        "Dependency Graph"
+      ],
+      "errors": []
+    },
+    {
+      "name": "formal-ai-underwriting",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "branchProtectionRules": [],
+      "openPullRequests": 0,
+      "openIssues": 1,
+      "securityMdPresent": true,
+      "workflowNames": [
+        "CI",
+        "CodeQL",
+        "Secret Scan (Gitleaks)",
+        "SBOM generation",
+        "Scorecard",
+        "Trivy filesystem scan",
+        "Dependabot Updates",
+        "Dependency Graph"
+      ],
+      "errors": []
+    },
+    {
+      "name": "foundation-confirmation-v2",
+      "isPrivate": false,
+      "defaultBranch": "main",
+      "branchProtectionRules": [],
+      "openPullRequests": 0,
+      "openIssues": 0,
+      "securityMdPresent": false,
+      "workflowNames": [
+        "SZL Public Experience v3 Contract"
+      ],
+      "errors": []
+    },
+    {
+      "name": "frontier-54-runs",
+      "isPrivate": false,

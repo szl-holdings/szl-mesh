@@ -1,0 +1,27 @@
+{
+  "nonce": "SZL-KIMI-OPS55-V4-20261211-3C8E51",
+  "generatedAt": "2026-12-11T22:58:12.920637+00:00",
+  "durationSeconds": 657.094,
+  "totals": {
+    "repositories": 100,
+    "privateRepositories": 10,
+    "publicRepositories": 90,
+    "repositoriesWithSecurityMd": 68,
+    "repositoriesWithBranchProtection": 62,
+    "openPullRequests": 24,
+    "openIssues": 131,
+    "workflows": 793,
+    "filesScanned": 30000,
+    "secretFindings": 13,
+    "githubErrors": 3,
+    "sweepErrors": 1,
+    "fatalErrors": 0
+  },
+  "artifacts": {
+    "github": "C:\\SZL\\ops55_v4_gh.json",
+    "sweep": "C:\\SZL\\ops55_v4_sweep.json",
+    "progress": "C:\\SZL\\ops55_v4_progress.json",
+    "summary": "C:\\SZL\\ops55_v4_census.json"
+  },
+  "fatalErrors": []
+}

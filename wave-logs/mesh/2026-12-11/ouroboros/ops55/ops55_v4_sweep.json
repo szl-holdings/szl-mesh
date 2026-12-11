@@ -1,0 +1,98 @@
+{
+  "nonce": "SZL-KIMI-OPS55-V4-20261211-3C8E51",
+  "root": "C:\\SZL",
+  "startedAt": "2026-12-11T22:58:12.912511+00:00",
+  "finishedAt": "2026-12-11T22:58:12.912511+00:00",
+  "filesScanned": 30000,
+  "filesSkipped": 435,
+  "fileCapReached": true,
+  "findingsCount": 13,
+  "findings": [
+    {
+      "path": "C:\\SZL\\lap184_ts_lines2.txt",
+      "line": 13,
+      "pattern": "private_key",
+      "redacted": "----..."
+    },
+    {
+      "path": "C:\\SZL\\lap184_ts_lines2.txt",
+      "line": 15,
+      "pattern": "private_key",
+      "redacted": "----..."
+    },
+    {
+      "path": "C:\\SZL\\lap184_ts_lines2.txt",
+      "line": 17,
+      "pattern": "private_key",
+      "redacted": "----..."
+    },
+    {
+      "path": "C:\\SZL\\lap184_ts_lines2.txt",
+      "line": 27,
+      "pattern": "private_key",
+      "redacted": "----..."
+    },
+    {
+      "path": "C:\\SZL\\lap184_ts_lines2.txt",
+      "line": 35,
+      "pattern": "private_key",
+      "redacted": "----..."
+    },
+    {
+      "path": "C:\\SZL\\lap184_ts_lines2.txt",
+      "line": 45,
+      "pattern": "private_key",
+      "redacted": "----..."
+    },
+    {
+      "path": "C:\\SZL\\lap184_ts_lines2.txt",
+      "line": 54,
+      "pattern": "private_key",
+      "redacted": "----..."
+    },
+    {
+      "path": "C:\\SZL\\ops55_census_gen.py",
+      "line": 42,
+      "pattern": "private_key",
+      "redacted": "----..."
+    },
+    {
+      "path": "C:\\SZL\\ops55_kimi_driver.py",
+      "line": 27,
+      "pattern": "private_key",
+      "redacted": "----..."
+    },
+    {
+      "path": "C:\\SZL\\_tmp\\cto_h20261211\\a11oy\\scripts\\test_verify_installed_authority.py",
+      "line": 28,
+      "pattern": "private_key",
+      "redacted": "----..."
+    },
+    {
+      "path": "C:\\SZL\\_tmp\\cto_h20261211\\a11oy\\tests\\test_atelier_grok_cpu_lab.py",
+      "line": 273,
+      "pattern": "private_key",
+      "redacted": "----..."
+    },
+    {
+      "path": "C:\\SZL\\a11oy\\scripts\\test_verify_installed_authority.py",
+      "line": 28,
+      "pattern": "private_key",
+      "redacted": "----..."
+    },
+    {
+      "path": "C:\\SZL\\a11oy\\tests\\test_atelier_grok_cpu_lab.py",
+      "line": 273,
+      "pattern": "private_key",
+      "redacted": "----..."
+    }
+  ],
+  "errorsCount": 1,
+  "errors": [
+    {
+      "path": "C:\\SZL\\a11oy\\tests\\test_read_path_event_loop_responsiveness.py",
+      "error": "[WinError 5] Access is denied: 'C:\\\\SZL\\\\ops55_v4_progress.json.tmp' -> 'C:\\\\SZL\\\\ops55_v4_progress.json'"
+    }
+  ],
+  "durationSeconds": 545.39
+}

@@ -1,0 +1,33 @@
+{
+  "schema": "szl.ops-receipt/v1",
+  "op": "OPS55-KIMI-WORKHORSE",
+  "nonce": "SZL-KIMI-OPS55-V4-20261211-3C8E51",
+  "nonce_echo_ok": true,
+  "seat": "Vibe seat (stephenlutar2-hash), device betterwithage 0db48ea2-42bb-4903-be97-0244dd293851",
+  "utc": "2026-12-11T23:06:38.858Z",
+  "model": "kimi-k3.1-pro:cloud via local ollama 127.0.0.1:11434, think:false, num_predict 32768 codegen / 4096 verify",
+  "verdict": "FAIL (census_rc=0, fatalErrors=0, but GH census truncated at 100 repos, sweep hit 30000-file cap with 435 skipped, 13 redacted secret-pattern findings need triage)",
+  "totals": {
+    "repositories": 100,
+    "privateRepositories": 10,
+    "publicRepositories": 90,
+    "securityMd": 68,
+    "branchProtection": 62,
+    "openPRs": 24,
+    "openIssues": 131,
+    "workflows": 793,
+    "filesScanned": 30000,
+    "secretFindings": 13,
+    "githubErrors": 3,
+    "sweepErrors": 1,
+    "fatalErrors": 0
+  },
+  "sha256": {
+    "ops55_kimi_out_v4.json": "b9be2542c4735721d7cb5693d9508e16aa1e71974581c7f8bb5ccff6b86e0820",
+    "ops55_v4_census.json": "5028541b3a502f8c3e5c898b7095d149842d18c6b110e29b6981c3ffc0706536",
+    "ops55_v4_gh.json": "6ffb5279009c69ded672d99e5c077cf74d307cc5bdd2514b67a5eb8271f25a2d",
+    "ops55_v4_sweep.json": "192ccb0da53ccbe616d9f04d6007fef9fe8bf4d10c80d097a2ffc5f43737fdfb"
+  },
+  "gates": "READ_ONLY, ZERO_STOMP, NO_MERGE, owner-gated items untouched, secrets redacted, RECEIPTS_BEFORE_LEDGER",
+  "note": "HF wave-logs write Forbidden from betterwithage seat at this time; receipt published to GitHub origin szl-holdings/szl-mesh wave-logs/mesh/2026-12-11/ouroboros/ops55/ for owner mirror"
+}

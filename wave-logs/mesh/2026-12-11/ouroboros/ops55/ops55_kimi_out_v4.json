@@ -1,0 +1,9 @@
+{
+  "status": "OK",
+  "codegen_model": "kimi-k3.1-pro:cloud",
+  "verify_model": "kimi-k3.1-pro:cloud",
+  "nonce": "SZL-KIMI-OPS55-V4-20261211-3C8E51",
+  "nonce_echo_ok": true,
+  "census_rc": 0,
+  "kimi_verdict_raw": "{\"verdict\":\"FAIL\",\"nonce_echo_ok\":true,\"gh_repos\":100,\"sweep_files\":30000,\"secrets_found\":13,\"notes\":\"SZL-KIMI-OPS55-V4-20261211-3C8E51; GH4000 is truncated mid-repository and cannot be fully validated; sweep hit the 30000-file cap with 435 files skipped, so coverage is incomplete; 13 private_key-pattern findings require triage; errors include 3 GitHub errors and 1 sweep error (WinError 5 writing ops55_v4_progress.json); fatalErrors=0.\"}"
+}
