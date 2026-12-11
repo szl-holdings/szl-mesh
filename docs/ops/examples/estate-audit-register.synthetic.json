@@ -1,0 +1,41 @@
+{
+  "schema": "szl.estate.audit_register.example/v0",
+  "note": "SYNTHETIC EXAMPLE ONLY — all names/IPs/SHAs fake; must never be cited as live evidence.",
+  "rows": [
+    {
+      "surface": "CF",
+      "resource": "pending.example",
+      "observed_state": "zone PENDING",
+      "blocking_class": "owner-delegation",
+      "expected_disposition": "owner action, not automation"
+    },
+    {
+      "surface": "CF",
+      "resource": "dns-403.example",
+      "observed_state": "dns_records 403",
+      "blocking_class": "token-scope",
+      "expected_disposition": "owner token paste"
+    },
+    {
+      "surface": "GH",
+      "resource": "synthetic-repo",
+      "observed_state": "1 open propose-only PR",
+      "blocking_class": "owner-merge",
+      "expected_disposition": "owner review"
+    },
+    {
+      "surface": "HF",
+      "resource": "synthetic-model-GGUF",
+      "observed_state": "present, unbenchmarked",
+      "blocking_class": "none",
+      "expected_disposition": "no claims without owner-fired receipt"
+    },
+    {
+      "surface": "HF",
+      "resource": "wave-logs",
+      "observed_state": "sha 0000000000000000000000000000000000000000000000000000000000000000 (FAKE)",
+      "blocking_class": "none",
+      "expected_disposition": "drift check only"
+    }
+  ]
+}
