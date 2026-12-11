@@ -1,0 +1,46 @@
+{
+  "schema": "szl.ops-receipt/v1",
+  "op": "OPS55-KIMI-WORKHORSE-V9-FINAL",
+  "nonce": "SZL-KIMI-OPS55-V9-20261211-8E5B02",
+  "nonce_echo_ok": true,
+  "seat": "Vibe seat (stephenlutar2-hash); device betterwithage 0db48ea2-42bb-4903-be97-0244dd293851",
+  "utc": "2026-12-11T23:31Z",
+  "model": "kimi-k3.1-pro:cloud via ollama 127.0.0.1:11434 think:false",
+  "kimi_verdict": "PASS (nonce echoed) - 257 repos (34 priv/223 pub), 186 SECURITY.md, 175 protected, 46 open PRs, 343 open issues, 2455 workflows, 30000 files scanned, 13 secret findings triaged to 0 real keys (7 scratch review-owner, 2 own-scanner regex literals, 4 test fixtures), 0 fatal/gh errors",
+  "totals": {
+    "repositories": 257,
+    "private": 34,
+    "public": 223,
+    "securityMd": 186,
+    "branchProtected": 175,
+    "openPRs": 46,
+    "openIssues": 343,
+    "workflows": 2455,
+    "filesScanned": 30000,
+    "secretFindings": 13,
+    "triageRealKeys": 0,
+    "fatalErrors": 0,
+    "githubErrors": 0
+  },
+  "artifacts_commit": "ff7478884f170c94553460f01fe9dccbfda181af",
+  "committed_sha256_readback_verified": {
+    "ops55_v9_gh_full.json": "0252c34ca913a886de51959e189270891011f9bdc21d63f7ff30263782aee2d1",
+    "ops55_v9_census.json": "1d6647a0fccea64550a9f2e1afe63e8ba2724f28af084767381b3875e16334b7",
+    "ops55_v6_triage.json": "52c603cca70d62ec6f87fb2cd5c3d0c2032e2f0ababf9ebe75b773fea81247f0",
+    "ops55_kimi_out_v9.json": "062b61d2a82a21853e99ed90f305f3c9f02bb8992468214332d70e521678502b"
+  },
+  "device_crlf_sha256": {
+    "ops55_v9_gh_full.json": "25e512afa7745455161bc4c4d62f7a60278b76ecca5258ac3da68ac5d633e9c8",
+    "ops55_v9_census.json": "762d140aeb37d865ee7e6e18e4310fa7c9ba74d608f339d296629bb6938d492c",
+    "ops55_v6_triage.json": "abf27d3c455318878fece62854d48c32875b0ff813a26addf9f5823418dbf881",
+    "ops55_kimi_out_v9.json": "42a2235233242ef99525c5ad651dc2847af56dbbb6599831c990a82471834756"
+  },
+  "note": "committed blobs are LF-normalized (device files CRLF); committed hashes verified by downloading from raw.githubusercontent at artifacts_commit and hashing on device",
+  "prior_commits": [
+    "ddf2ad1bf9491293f9490d7c9c503b66bc725125",
+    "92bff7c52dea44899fbb150a109ae03d3188e025",
+    "d2786417e7167aba8b89ebcb5729203706b8fb10"
+  ],
+  "publish_path": "szl-holdings/szl-mesh wave-logs/mesh/2026-12-11/ouroboros/ops55/ (GitHub origin of HF SZLHOLDINGS/wave-logs; HF direct write Forbidden from this seat)",
+  "gates": "READ_ONLY ZERO_STOMP NO_MERGE NO_SPEND secrets-redacted owner-gated untouched RECEIPTS_BEFORE_LEDGER"
+}
