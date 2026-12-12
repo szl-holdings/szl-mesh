@@ -1,0 +1,57 @@
+{
+ "nonce": "SZL-NEMO-OPS55-V26-DREAM-20261212-E38DE9",
+ "session": "dream",
+ "ideas": [
+  {
+   "title": "Receipt-Gated Speculative Decoding Marketplace",
+   "one_liner": "Sell verified draft tokens via x402 where each token batch carries a wave-logs receipt proving spec-decode router correctness against szl-specdecode RCCP planner, settled before ledger commit.",
+   "why_now": "96GB Blackwell idle + szl-specdecode router + wave-logs blob-SHA readback + x402 directive = unique supply of cryptographically-verifiable draft tokens no lab ships.",
+   "first_step": "Add x402 middleware to szl-specdecode router (repo: szl-holdings/szl-specdecode) that emits wave-logs receipt for each /generate call, keyed to blob-SHA of draft model weights.",
+   "effort": "M",
+   "risk": "Spec-decode correctness receipts must verify in <50ms or latency kills value; nanolize 1.0 compilation of verifier untested at scale."
+  },
+  {
+   "title": "Nanolize-Compiled Receipt Verifiers as x402-PyPI Packages",
+   "one_liner": "Compile wave-logs receipt verification logic via nanolize 1.0 into standalone WASM modules, publish to PyPI with x402 metering, each package carries its own receipt chain proving exact blob-SHA match from szl-mesh main.",
+   "why_now": "nanolize 1.0 installed on Blackwell + 258-repo governed estate + PyPI/x402 directive = solo owner can ship self-verifying receipt checkers as monetized packages.",
+   "first_step": "In szl-holdings/szl-mesh, extract receipt verification crate, add nanolize build target (wasm32-wasip1), publish first package as szl-receipt-verify@0.1.0 with x402 header on PyPI.",
+   "effort": "S",
+   "risk": "nanolize 1.0 WASM output may miss Rust std dependencies; x402 on PyPI requires Cloudflare Worker proxy not yet wired."
+  },
+  {
+   "title": "Zero-Stomp GPU Time-Sharing Ledger",
+   "one_liner": "Fail-closed scheduler on Blackwell that uses wave-logs receipts to coordinate sibling seats (concurrent laps) with cryptographic proof of zero-stomp VRAM isolation, monetized via x402 per-GPU-second.",
+   "why_now": "96GB GPU + fail-closed floor (61,440 MiB) + sibling seats doctrine + $9.14/hr + x402 = only estate that can sell provably-isolated GPU slices without hypervisor.",
+   "first_step": "Write Rust daemon in szl-holdings/blackwell-scheduler (new repo) that: (1) reads nvidia-smi VRAM, (2) emits wave-logs receipt for each allocation proving <61,440 MiB free floor held, (3) exposes x402 /allocate endpoint.",
+   "effort": "L",
+   "risk": "VRAM fragmentation breaks isolation proofs; receipt emission overhead must stay <1ms/alloc or throughput collapses."
+  },
+  {
+   "title": "RCCP Planner as Receipted Service Mesh Sidecar",
+   "one_liner": "Package szl-specdecode RCCP planner as sidecar that emits wave-logs receipt for every routing decision (model/draft/temperature), deployable via 258-repo governance, monetized via Cloudflare Workers + x402.",
+   "why_now": "szl-specdecode has receipted RCCP work + Cloudflare monetization directive + 258 governed repos = solo owner can ship governed routing layer with audit trail.",
+   "first_step": "In szl-holdings/szl-specdecode, extract RCCP planner crate, add sidecar mode (--sidecar-port 8080) that POSTs receipt to wave-logs HTTP ingest per request, deploy test sidecar to Cloudflare Worker with x402 middleware.",
+   "effort": "M",
+   "risk": "Sidecar adds network hop; receipt ingestion latency must not exceed RCCP planning budget (~10ms). Cloudflare Worker cold starts break SLO."
+  },
+  {
+   "title": "Blob-SHA Anchored Model Weight Diffs",
+   "one_liner": "Use 96GB Blackwell to compute and verify model weight diffs between checkpoints, each diff anchored to blob-SHA in wave-logs, published as x402-gated PyPI packages for incremental model updates.",
+   "why_now": "Idle 96GB GPU + wave-logs blob-SHA exact readback + PyPI/x402 = only estate that can sell cryptographically-anchored model deltas (not full weights) with receipt-proven correctness.",
+   "first_step": "In szl-holdings/szl-mesh, add diff-anchor CLI: takes two safetensors paths, computes bsdiff, emits wave-logs receipt with blob-SHA of diff + parent SHAs, publishes to PyPI as szl-model-diff-<sha>@0.1.0 with x402.",
+   "effort": "M",
+   "risk": "bsdiff on 96GB models may OOM; diff verification receipt must run in <2s or CI replacement fails. PyPI package size limits (100MB) may require chunking."
+  },
+  {
+   "title": "Fail-Closed CI Replacement via Receipt Mesh",
+   "one_liner": "Replace GitHub Actions (0 check runs = NO-CI) with receipt-mesh-native pipeline on Blackwell: every PR must produce wave-logs receipt proving tests pass, receipt verified against szl-mesh blob-SHA before owner-gated merge.",
+   "why_now": "Fail-closed doctrine (NO-CI) + 96GB Blackwell idle + 258 repos + wave-logs receipt-before-ledger = only estate that can run CI as receipt generation, not external service.",
+   "first_step": "Create szl-holdings/receipt-ci (new repo): Rust binary that (1) checks out PR, (2) runs test suite in container, (3) emits wave-logs receipt with blob-SHA of test binary + results, (4) szl-mesh verify action gates merge. Wire to one pilot repo (e.g., szl-holdings/a11oy).",
+   "effort": "XL",
+   "risk": "Test flakiness produces invalid receipts; Blackwell stop/start loses CI state; owner-gated merge becomes bottleneck. Must handle 258 repos without spend increase."
+  }
+ ],
+ "_echo_ok": true,
+ "_evals": 2391,
+ "_secs": 57.6
+}

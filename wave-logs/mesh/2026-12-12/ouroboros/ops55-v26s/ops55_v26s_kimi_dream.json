@@ -1,0 +1,10 @@
+{
+ "nonce_attempts": [
+  "SZL-KIMI-OPS55-V26-DREAM-20261212-F831A6",
+  "SZL-KIMI-OPS55-V26-DREAM2-20261212-4530ED",
+  "SZL-KIMI-OPS55-V26-DREAM3-20261212-8DD24E"
+ ],
+ "echo_ok": false,
+ "ideas": [],
+ "note": "kimi-k3.1-pro:cloud endpoint returned empty on all 3 attempts (cloud flap, v18s pattern); fail-closed, banked honestly, no ideas"
+}

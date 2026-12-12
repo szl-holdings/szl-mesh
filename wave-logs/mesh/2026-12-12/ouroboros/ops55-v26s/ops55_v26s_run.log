@@ -1,0 +1,18 @@
+v26s dream lap start 14:24:57
+kimi nonce SZL-KIMI-OPS55-V26-DREAM-20261212-F831A6
+nemo nonce SZL-NEMO-OPS55-V26-DREAM-20261212-E38DE9
+calling kimi ...
+kimi ERROR no_json 
+calling nemo ...
+nemo done secs=61.7 ideas=6 echo_ok=True evals=2391
+  IDEA [nemo] Receipt-Gated Speculative Decoding Marketplace :: Sell verified draft tokens via x402 where each token batch carries a wave-logs receipt proving spec-decode router correctness against szl-sp
+  IDEA [nemo] Nanolize-Compiled Receipt Verifiers as x402-PyPI Packages :: Compile wave-logs receipt verification logic via nanolize 1.0 into standalone WASM modules, publish to PyPI with x402 metering, each package
+  IDEA [nemo] Zero-Stomp GPU Time-Sharing Ledger :: Fail-closed scheduler on Blackwell that uses wave-logs receipts to coordinate sibling seats (concurrent laps) with cryptographic proof of ze
+  IDEA [nemo] RCCP Planner as Receipted Service Mesh Sidecar :: Package szl-specdecode RCCP planner as sidecar that emits wave-logs receipt for every routing decision (model/draft/temperature), deployable
+  IDEA [nemo] Blob-SHA Anchored Model Weight Diffs :: Use 96GB Blackwell to compute and verify model weight diffs between checkpoints, each diff anchored to blob-SHA in wave-logs, published as x
+  IDEA [nemo] Fail-Closed CI Replacement via Receipt Mesh :: Replace GitHub Actions (0 check runs = NO-CI) with receipt-mesh-native pipeline on Blackwell: every PR must produce wave-logs receipt provin
+v26s dream calls done
+kimi retry2 nonce SZL-KIMI-OPS55-V26-DREAM2-20261212-4530ED
+kimi retry2 ERROR no_json raw=
+kimi retry3 nonce SZL-KIMI-OPS55-V26-DREAM3-20261212-8DD24E
+kimi retry3 ERROR no_json raw=
