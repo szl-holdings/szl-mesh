@@ -1,0 +1,67 @@
+{
+ "base": "https://raw.githubusercontent.com/szl-holdings/szl-mesh/main/wave-logs/mesh/2026-12-12/ouroboros/ops55-v27s/",
+ "files": [
+  {
+   "file": "ops55_v27s_addendum.md",
+   "expected": "14c86a26841e45c82cecc0da4afe8da044c55b99",
+   "computed": "14c86a26841e45c82cecc0da4afe8da044c55b99",
+   "exact": true
+  },
+  {
+   "file": "ops55_v27s_receipt_verify.py",
+   "expected": "3d88e9470b73febe05cdad5e8c73b06dadb02f60",
+   "computed": "3d88e9470b73febe05cdad5e8c73b06dadb02f60",
+   "exact": true
+  },
+  {
+   "file": "ops55_v27s_manifest.json",
+   "expected": "e055565e15833d15a34ef8dda9c1e248bfff2027",
+   "computed": "e055565e15833d15a34ef8dda9c1e248bfff2027",
+   "exact": true
+  },
+  {
+   "file": "ops55_v27s_verify_results.json",
+   "expected": "964709164630465f893e69eadd5e831109926a23",
+   "computed": "964709164630465f893e69eadd5e831109926a23",
+   "exact": true
+  },
+  {
+   "file": "ops55_v27s_box_run.log",
+   "expected": "4e4cc6d7fba08d8612ee13e855aa65f7f7805485",
+   "computed": "4e4cc6d7fba08d8612ee13e855aa65f7f7805485",
+   "exact": true
+  },
+  {
+   "file": "ops55_v27s_box_main.sh",
+   "expected": "0509fb4a77ea6957dd4915d78285ffba786fa00b",
+   "computed": "0509fb4a77ea6957dd4915d78285ffba786fa00b",
+   "exact": true
+  },
+  {
+   "file": "ops55_v27s_box_retry_run.sh",
+   "expected": "3a9fd713b9d3b2cea03218af309173a7c2b930fc",
+   "computed": "3a9fd713b9d3b2cea03218af309173a7c2b930fc",
+   "exact": true
+  },
+  {
+   "file": "ops55_v27s_pack.py",
+   "expected": "7813e0ad70adf98a9113818ab12a5989ec468374",
+   "computed": "7813e0ad70adf98a9113818ab12a5989ec468374",
+   "exact": true
+  },
+  {
+   "file": "ops55_v27s_hashes.json",
+   "expected": "a38faeef6d99d76693d1911fd53e37919628b657",
+   "computed": "a38faeef6d99d76693d1911fd53e37919628b657",
+   "exact": true
+  },
+  {
+   "file": "ops55_v27s_push.log",
+   "expected": "5d823b0b9a9abba6e49e0e23d7b5a2a2b96caca0",
+   "computed": "5d823b0b9a9abba6e49e0e23d7b5a2a2b96caca0",
+   "exact": true
+  }
+ ],
+ "all_exact": true,
+ "receipt_sha256": "5c9a9f10f045284f4aa2549b76fbb2d4e1a07db21ac882041d6643a2bc44c267"
+}

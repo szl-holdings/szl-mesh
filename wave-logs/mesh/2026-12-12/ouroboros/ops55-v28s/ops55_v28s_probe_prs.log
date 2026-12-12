@@ -1,0 +1,16 @@
+v28s probe3 start
+PRs open szl-mesh = 3
+WF szl-mesh FAIL '" + .status + "' is not recognized as an internal or extern
+PRs open a11oy = 11
+WF a11oy FAIL '" + .status + "' is not recognized as an internal or extern
+PRs open szlholdings.com = 0
+WF szlholdings.com FAIL '" + .status + "' is not recognized as an internal or extern
+PRs open szl-specdecode = 0
+WF szl-specdecode FAIL '" + .status + "' is not recognized as an internal or extern
+PRs open szl-nedo = 0
+WF szl-nedo FAIL '" + .status + "' is not recognized as an internal or extern
+PRs open szl-repo-template = 0
+WF szl-repo-template FAIL '" + .status + "' is not recognized as an internal or extern
+a-11-oy.com HTTP 200
+szlholdings.com HTTP 000
+v28s probe3 done

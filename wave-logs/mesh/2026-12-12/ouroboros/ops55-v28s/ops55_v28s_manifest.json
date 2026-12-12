@@ -1,0 +1,15 @@
+{
+ "base": "https://raw.githubusercontent.com/szl-holdings/szl-mesh/main/wave-logs/mesh/2026-12-12/ouroboros/ops55-v27s/",
+ "files": {
+  "ops55_v27s_addendum.md": "14c86a26841e45c82cecc0da4afe8da044c55b99",
+  "ops55_v27s_receipt_verify.py": "3d88e9470b73febe05cdad5e8c73b06dadb02f60",
+  "ops55_v27s_manifest.json": "e055565e15833d15a34ef8dda9c1e248bfff2027",
+  "ops55_v27s_verify_results.json": "964709164630465f893e69eadd5e831109926a23",
+  "ops55_v27s_box_run.log": "4e4cc6d7fba08d8612ee13e855aa65f7f7805485",
+  "ops55_v27s_box_main.sh": "0509fb4a77ea6957dd4915d78285ffba786fa00b",
+  "ops55_v27s_box_retry_run.sh": "3a9fd713b9d3b2cea03218af309173a7c2b930fc",
+  "ops55_v27s_pack.py": "7813e0ad70adf98a9113818ab12a5989ec468374",
+  "ops55_v27s_hashes.json": "a38faeef6d99d76693d1911fd53e37919628b657",
+  "ops55_v27s_push.log": "5d823b0b9a9abba6e49e0e23d7b5a2a2b96caca0"
+ }
+}
