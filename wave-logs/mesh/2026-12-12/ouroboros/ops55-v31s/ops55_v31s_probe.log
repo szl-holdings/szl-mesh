@@ -1,0 +1,4 @@
+v31s probe 2026-12-12 ~21:37Z (seat-side via github_app)
+szl-mesh HEAD 905c9f3e2f8702dbf3f78f6031d107060ade1057 "ops55-v30s v2: push.log selfref final-state blob" (no sibling movement since V30S)
+PR165 state=open merged=false (owner-gated; seat merges 0)
+blackwell at v31s chain-verify: 72,035 MiB free, 46% util (GREEN vs 61,440 floor)

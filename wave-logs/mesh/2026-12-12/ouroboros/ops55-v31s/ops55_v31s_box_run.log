@@ -1,0 +1,118 @@
+v27s box lap start 2026-12-12T21:05:16Z
+host brev-zaguxuqbem user ubuntu
+NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB, 89855 MiB, 0 %
+nanolize: bash: line 10: nanolize: command not found
+NANOLIZE_VERSION_FAILED
+VERIFY all_exact=True receipt_sha256=532ae6c932bf97f3266ae52cf698c4383ddba00b56bd5f333b1645c6cf0b8b83
+PASS ops55_v26s_dream.py abfb3247d51bb95a
+PASS ops55_v26s_dream_retry.py 5b5e57106dc65354
+PASS ops55_v26s_dream_retry3.py ca7f6cb3e52b2503
+PASS ops55_v26s_estate.txt 6358c73a55c78c7b
+PASS ops55_v26s_nemo_dream.json 1dd7370046abfa87
+PASS ops55_v26s_kimi_dream.json 5bea6a9eecfa02e1
+PASS ops55_v26s_dream_brief.md f7873fc4353b7dc4
+PASS ops55_v26s_verify.py be0fe395d4c8f742
+PASS ops55_v26s_pack.py b9886da6dd5f9089
+PASS ops55_v26s_hashes.json d22e3c2bc0ca0f3d
+PASS ops55_v26s_run.log 813a7de8e34090a9
+--- nanolize compile attempt (dream #1 native build) ---
+bash: line 70: nanolize: command not found
+NANOLIZE_BUILD_FAILED_DISCLOSED rc=127
+total 24
+drwxrwxr-x 2 ubuntu ubuntu 4096 Dec 12 21:05 .
+drwxrwxr-x 3 ubuntu ubuntu 4096 Dec 12 21:05 ..
+-rw-rw-r-- 1 ubuntu ubuntu  935 Dec 12 21:05 manifest.json
+-rw-rw-r-- 1 ubuntu ubuntu  962 Dec 12 21:05 run.log
+-rw-rw-r-- 1 ubuntu ubuntu 1433 Dec 12 21:05 szl_receipt_verify.py
+-rw-rw-r-- 1 ubuntu ubuntu 2240 Dec 12 21:05 verify_results.json
+native binary absent, python verifier is the operational artifact
+09650f91c08b281f242bf123c788f0c0c3534a4fffab65c11e855a9397397942  szl_receipt_verify.py
+7eb2837a0a5bb27aa6d2fd2c08daef262cc2fd03d9a8de4d7a590ccf623daff5  verify_results.json
+bb018ff726258b538228b76d180827de118b39c2a81e637bebf657d30193775a  manifest.json
+f1f7274cd7abbab9582f20949b7e52b8caf2a6b73d59d5daa5cb7c26623a83d1  run.log
+v27s box lap done 2026-12-12T21:05:19Z
+--- nanolize locate+build retry 21:05:53Z
+/home/ubuntu/.local/bin/nanolize
+1.0
+usage: nanolize [-h] [--version]
+                {inspect,baseline,verify,discover,plan,scope-baseline,design-tests,scope-verify,scope-audit,contract-propose,input-branch,install-check,report,review,runner-trial,review-status,review-stop,share-preview,preview-status,preview-stop,count-tokens,serve,plugin-serve,knowledge-build,knowledge-export,knowledge-query,report-publish,report-status,bind-understanding,identity,workflow,discover-evidence,discover-performance-claims,evidence,export-bundle,verify-bundle,doctor,job-status,job-cancel,job-resume,job-cleanup,job-hold,review-submit,job-unstable,job-tools,job-state,job-call,job-step,job-answer,job-diagnose,job-authorize,control-authorize,control,control-answer,control-diagnose,job-fork,run-dashboard,run-progress,reset,stop,run-dashboard-restart,run-dashboard-status,run-dashboard-stop,run-watch,env-propose,env-prepare,codegraph-prepare,code-index,prompts,task-effort-measure,task-effort-report,trajectory}
+                ...
+nanolize: error: argument command: invalid choice: 'build' (choose from inspect, baseline, verify, discover, plan, scope-baseline, design-tests, scope-verify, scope-audit, contract-propose, input-branch, install-check, report, review, runner-trial, review-status, review-stop, share-preview, preview-status, preview-stop, count-tokens, serve, plugin-serve, knowledge-build, knowledge-export, knowledge-query, report-publish, report-status, bind-understanding, identity, workflow, discover-evidence, discover-performance-claims, evidence, export-bundle, verify-bundle, doctor, job-status, job-cancel, job-resume, job-cleanup, job-hold, review-submit, job-unstable, job-tools, job-state, job-call, job-step, job-answer, job-diagnose, job-authorize, control-authorize, control, control-answer, control-diagnose, job-fork, run-dashboard, run-progress, reset, stop, run-dashboard-restart, run-dashboard-status, run-dashboard-stop, run-watch, env-propose, env-prepare, codegraph-prepare, code-index, prompts, task-effort-measure, task-effort-report, trajectory)
+NANOLIZE_BUILD_FAILED_DISCLOSED
+total 24
+drwxrwxr-x 2 ubuntu ubuntu 4096 Dec 12 21:05 .
+drwxrwxr-x 3 ubuntu ubuntu 4096 Dec 12 21:05 ..
+-rw-rw-r-- 1 ubuntu ubuntu  935 Dec 12 21:05 manifest.json
+-rw-rw-r-- 1 ubuntu ubuntu 3893 Dec 12 21:05 run.log
+-rw-rw-r-- 1 ubuntu ubuntu 1433 Dec 12 21:05 szl_receipt_verify.py
+-rw-rw-r-- 1 ubuntu ubuntu 2240 Dec 12 21:05 verify_results.json
+native absent
+09650f91c08b281f242bf123c788f0c0c3534a4fffab65c11e855a9397397942  szl_receipt_verify.py
+7eb2837a0a5bb27aa6d2fd2c08daef262cc2fd03d9a8de4d7a590ccf623daff5  verify_results.json
+bb018ff726258b538228b76d180827de118b39c2a81e637bebf657d30193775a  manifest.json
+731f3b9c2362b8f14f3c9d78853e1978f6ae575bd1dea87e420c4d02a55a83d7  run.log
+v27s box retry done 21:05:54Z
+v28s chain-verify start 2026-12-12T21:18:55Z
+67855 MiB, 53 %
+VERIFY all_exact=True receipt_sha256=5c9a9f10f045284f4aa2549b76fbb2d4e1a07db21ac882041d6643a2bc44c267
+PASS ops55_v27s_addendum.md 14c86a26841e45c8
+PASS ops55_v27s_receipt_verify.py 3d88e9470b73febe
+PASS ops55_v27s_manifest.json e055565e15833d15
+PASS ops55_v27s_verify_results.json 964709164630465f
+PASS ops55_v27s_box_run.log 4e4cc6d7fba08d86
+PASS ops55_v27s_box_main.sh 0509fb4a77ea6957
+PASS ops55_v27s_box_retry_run.sh 3a9fd713b9d3b2ce
+PASS ops55_v27s_pack.py 7813e0ad70adf98a
+PASS ops55_v27s_hashes.json a38faeef6d99d766
+PASS ops55_v27s_push.log 5d823b0b9a9abba6
+d041c07aaeb91f619d19ffdc9c008868acb30e27788e6356c7744263fd1f96da  manifest_v28s.json
+ddd5fdae161dcdfa6cb8d7ece17adcfe2d6d51cfd5189f0ae94c66aae1e039e8  verify_results_v28s.json
+v28s chain-verify done 2026-12-12T21:18:57Z
+v29s chain-verify start 2026-12-12T21:23:27Z
+89995 MiB, 0 %
+VERIFY all_exact=True receipt_sha256=47d04b4b84c48908ef919844fd30e5f393e5cabb1748fa71afa104699145f60d
+PASS ops55_v28s_addendum.md 9b7921170ab8a590
+PASS ops55_v28s_probe_prs.log e11b35616e6a29fd
+PASS ops55_v28s_probe_wf.log 722acc2b56fa9f1c
+PASS ops55_v28s_probe1.log 43307d977e368578
+PASS ops55_v28s_box_health.log aaa3eaa35d26ce27
+PASS ops55_v28s_box_run.log 49ed0c322a249345
+PASS ops55_v28s_verify_results.json 445a805221208058
+PASS ops55_v28s_manifest.json fea50cd11440c249
+PASS ops55_v28s_box_main.sh 726a549b8a846b7e
+PASS ops55_v28s_pack.py 6bb0e51c9833bca9
+PASS ops55_v28s_hashes.json e9f95ff63b7269db
+PASS ops55_v28s_push.log a675228e5f85dc3b
+63869ae56cdc9340cc8a04b80c1b26558ceab3b49dd39fad9e0dad13fa2e6489  manifest_v29s.json
+ac1bbab6a02f3fca1ae99334873b49ed955d371adbe7b771c3563992e2e605cc  verify_results_v29s.json
+v29s chain-verify done 2026-12-12T21:23:29Z
+v30s chain-verify start 2026-12-12T21:30:16Z
+89995 MiB, 0 %
+VERIFY all_exact=True receipt_sha256=f8934b75ec7a62c8e7dc3bd7d2803603fea491e68a7ac0e6058d5d8d2feed520
+PASS ops55_v29s_addendum.md ffac561bd812dfb6
+PASS ops55_v29s_probe.log e4b4723f2cb6ac14
+PASS ops55_v29s_box_run.log e69a877f81be7a6f
+PASS ops55_v29s_verify_results.json d765d9e8aa9b7d91
+PASS ops55_v29s_manifest.json c78af44d1755ad20
+PASS ops55_v29s_box_main.sh a6378abebe779064
+PASS ops55_v29s_pack.py ae53272a674449b4
+PASS ops55_v29s_hashes.json 0f88fa4a12a181a9
+PASS ops55_v29s_push.log ab9c0cb65fb8a90f
+f2436d4443d6aa567bec966ad51d1be3fedffd3080c73b290b0398f166e2864b  manifest_v30s.json
+0026a4c28aafc7a9ff418b1e380c776ecedd17c9d2f4cd8702ee0288ca31dab1  verify_results_v30s.json
+v30s chain-verify done 2026-12-12T21:30:17Z
+v31s chain-verify start 2026-12-12T21:36:50Z
+72035 MiB, 46 %
+VERIFY all_exact=True receipt_sha256=534cdfc7864ab38aa3bed8d5c6d15f150e0c6d86a6959953f7f16c92f6340292
+PASS ops55_v30s_addendum.md c1c5971a86115779
+PASS ops55_v30s_probe.log 6c1881f9e9159473
+PASS ops55_v30s_box_run.log fc77fde9e433a617
+PASS ops55_v30s_verify_results.json 3d681ed491b221b1
+PASS ops55_v30s_manifest.json 4401e0141f2bfd3d
+PASS ops55_v30s_box_main.sh 049b6048caf21b1a
+PASS ops55_v30s_pack.py 6977c3a3634f5192
+PASS ops55_v30s_hashes.json a4c3ba4b0c9c5462
+PASS ops55_v30s_push.log 94e6e4fcde5c3f61
+e1bf9984541530b2662ae965d62ba675570b737ad6b14bdb8c83b17cd1d41456  manifest_v31s.json
+0203403c1b5b0b208b2d18697afd82eed0991c5762fea746a70eee24d8500843  verify_results_v31s.json
+v31s chain-verify done 2026-12-12T21:36:52Z

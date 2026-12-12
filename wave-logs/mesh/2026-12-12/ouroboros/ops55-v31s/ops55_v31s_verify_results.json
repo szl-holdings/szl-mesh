@@ -1,0 +1,61 @@
+{
+ "base": "https://raw.githubusercontent.com/szl-holdings/szl-mesh/main/wave-logs/mesh/2026-12-12/ouroboros/ops55-v30s/",
+ "files": [
+  {
+   "file": "ops55_v30s_addendum.md",
+   "expected": "c1c5971a86115779f914f784602ba121109a3015",
+   "computed": "c1c5971a86115779f914f784602ba121109a3015",
+   "exact": true
+  },
+  {
+   "file": "ops55_v30s_probe.log",
+   "expected": "6c1881f9e9159473798a12c8e6f6199812d85bbd",
+   "computed": "6c1881f9e9159473798a12c8e6f6199812d85bbd",
+   "exact": true
+  },
+  {
+   "file": "ops55_v30s_box_run.log",
+   "expected": "fc77fde9e433a617696e0c470d096f73a95271ba",
+   "computed": "fc77fde9e433a617696e0c470d096f73a95271ba",
+   "exact": true
+  },
+  {
+   "file": "ops55_v30s_verify_results.json",
+   "expected": "3d681ed491b221b1d00c38f72465f9fb97e0d25b",
+   "computed": "3d681ed491b221b1d00c38f72465f9fb97e0d25b",
+   "exact": true
+  },
+  {
+   "file": "ops55_v30s_manifest.json",
+   "expected": "4401e0141f2bfd3d8b1650361845ad6f0fd91648",
+   "computed": "4401e0141f2bfd3d8b1650361845ad6f0fd91648",
+   "exact": true
+  },
+  {
+   "file": "ops55_v30s_box_main.sh",
+   "expected": "049b6048caf21b1a4f9d38232378311d9ce9ec3d",
+   "computed": "049b6048caf21b1a4f9d38232378311d9ce9ec3d",
+   "exact": true
+  },
+  {
+   "file": "ops55_v30s_pack.py",
+   "expected": "6977c3a3634f5192a3841db0c74a5a9cd20c420f",
+   "computed": "6977c3a3634f5192a3841db0c74a5a9cd20c420f",
+   "exact": true
+  },
+  {
+   "file": "ops55_v30s_hashes.json",
+   "expected": "a4c3ba4b0c9c5462d9c42584872c659a181f875d",
+   "computed": "a4c3ba4b0c9c5462d9c42584872c659a181f875d",
+   "exact": true
+  },
+  {
+   "file": "ops55_v30s_push.log",
+   "expected": "94e6e4fcde5c3f61317f85c34102aa1a6345a118",
+   "computed": "94e6e4fcde5c3f61317f85c34102aa1a6345a118",
+   "exact": true
+  }
+ ],
+ "all_exact": true,
+ "receipt_sha256": "534cdfc7864ab38aa3bed8d5c6d15f150e0c6d86a6959953f7f16c92f6340292"
+}
