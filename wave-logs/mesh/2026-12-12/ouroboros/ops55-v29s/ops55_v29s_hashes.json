@@ -1,0 +1,40 @@
+{
+ "ops55_v29s_addendum.md": {
+  "sha256": "4cf8cd784b1b0ccbd9ba8b7c02144cf0f9b4bf89fabfc6eeb808c1349fd44abe",
+  "blob_sha1": "ffac561bd812dfb640c5aa86f4859c91fc5c16b2",
+  "bytes": 1218
+ },
+ "ops55_v29s_probe.log": {
+  "sha256": "f0e750da8ca1e113f917f80020174436549d8d0eb39aacbb025965d21f3c74a6",
+  "blob_sha1": "e4b4723f2cb6ac14236787f32cd8c45c454acde5",
+  "bytes": 255
+ },
+ "ops55_v29s_box_run.log": {
+  "sha256": "8b5e6b442afed103a3281e6c96081b3b4325c709aef1077702e68b2221c9e43f",
+  "blob_sha1": "e69a877f81be7a6f8a60757f513af20ec37ef718",
+  "bytes": 6390
+ },
+ "ops55_v29s_verify_results.json": {
+  "sha256": "1963689a3519e662ccd6964ab19de0885c0031b9f24d3cde2ff31efb3ea58c44",
+  "blob_sha1": "d765d9e8aa9b7d9111c84f6b721fe04ebfd8b648",
+  "bytes": 2426
+ },
+ "ops55_v29s_manifest.json": {
+  "sha256": "63869ae56cdc9340cc8a04b80c1b26558ceab3b49dd39fad9e0dad13fa2e6489",
+  "blob_sha1": "c78af44d1755ad20c2014d06894d5c0481909301",
+  "bytes": 1011
+ },
+ "ops55_v29s_box_main.sh": {
+  "sha256": "1a93185f2635e214356a92555be7f2fa7dcccd6df3b7aca4877aedcfeffee85d",
+  "blob_sha1": "a6378abebe779064bc7a37852e36deb65eea9fe1",
+  "bytes": 1555
+ },
+ "ops55_v29s_pack.py": {
+  "sha256": "7f2bae09a96edc79aa0377d8d889af72df9ca86da50a498e76f349c6b6c7df12",
+  "blob_sha1": "ae53272a674449b4d84bd44f6ca851f47a7272cb",
+  "bytes": 3268
+ },
+ "ops55_v29s_push.log": {
+  "error": "[Errno 2] No such file or directory: 'C:/SZL/ops55_v29s_push.log'"
+ }
+}

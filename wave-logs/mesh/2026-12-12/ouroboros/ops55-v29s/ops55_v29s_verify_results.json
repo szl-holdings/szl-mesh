@@ -1,0 +1,79 @@
+{
+ "base": "https://raw.githubusercontent.com/szl-holdings/szl-mesh/main/wave-logs/mesh/2026-12-12/ouroboros/ops55-v28s/",
+ "files": [
+  {
+   "file": "ops55_v28s_addendum.md",
+   "expected": "9b7921170ab8a5905963a31155cc024070365e2d",
+   "computed": "9b7921170ab8a5905963a31155cc024070365e2d",
+   "exact": true
+  },
+  {
+   "file": "ops55_v28s_probe_prs.log",
+   "expected": "e11b35616e6a29fd7aef1b31689f894019502efd",
+   "computed": "e11b35616e6a29fd7aef1b31689f894019502efd",
+   "exact": true
+  },
+  {
+   "file": "ops55_v28s_probe_wf.log",
+   "expected": "722acc2b56fa9f1c0f25712abb971c46c336dc97",
+   "computed": "722acc2b56fa9f1c0f25712abb971c46c336dc97",
+   "exact": true
+  },
+  {
+   "file": "ops55_v28s_probe1.log",
+   "expected": "43307d977e368578438521477bbf19d1268b0fff",
+   "computed": "43307d977e368578438521477bbf19d1268b0fff",
+   "exact": true
+  },
+  {
+   "file": "ops55_v28s_box_health.log",
+   "expected": "aaa3eaa35d26ce2760acf0d734076c868184178d",
+   "computed": "aaa3eaa35d26ce2760acf0d734076c868184178d",
+   "exact": true
+  },
+  {
+   "file": "ops55_v28s_box_run.log",
+   "expected": "49ed0c322a2493453cc6c8dced08faa742d9e330",
+   "computed": "49ed0c322a2493453cc6c8dced08faa742d9e330",
+   "exact": true
+  },
+  {
+   "file": "ops55_v28s_verify_results.json",
+   "expected": "445a805221208058f3ca3d639811e56bc67f9fe0",
+   "computed": "445a805221208058f3ca3d639811e56bc67f9fe0",
+   "exact": true
+  },
+  {
+   "file": "ops55_v28s_manifest.json",
+   "expected": "fea50cd11440c249f46181dc4f3197357745d044",
+   "computed": "fea50cd11440c249f46181dc4f3197357745d044",
+   "exact": true
+  },
+  {
+   "file": "ops55_v28s_box_main.sh",
+   "expected": "726a549b8a846b7e6af29e5f27e849b88da4e7c5",
+   "computed": "726a549b8a846b7e6af29e5f27e849b88da4e7c5",
+   "exact": true
+  },
+  {
+   "file": "ops55_v28s_pack.py",
+   "expected": "6bb0e51c9833bca991e0e58732f87680de0b6693",
+   "computed": "6bb0e51c9833bca991e0e58732f87680de0b6693",
+   "exact": true
+  },
+  {
+   "file": "ops55_v28s_hashes.json",
+   "expected": "e9f95ff63b7269dbf35afa95d2d38cec8522ffed",
+   "computed": "e9f95ff63b7269dbf35afa95d2d38cec8522ffed",
+   "exact": true
+  },
+  {
+   "file": "ops55_v28s_push.log",
+   "expected": "a675228e5f85dc3b035aa8fdabba44e35a4db1a7",
+   "computed": "a675228e5f85dc3b035aa8fdabba44e35a4db1a7",
+   "exact": true
+  }
+ ],
+ "all_exact": true,
+ "receipt_sha256": "47d04b4b84c48908ef919844fd30e5f393e5cabb1748fa71afa104699145f60d"
+}
