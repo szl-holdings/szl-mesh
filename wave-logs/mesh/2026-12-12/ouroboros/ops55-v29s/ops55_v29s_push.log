@@ -8,3 +8,9 @@ blob ops55_v29s_manifest.json exact=True c78af44d1755
 blob ops55_v29s_box_main.sh exact=True a6378abebe77
 blob ops55_v29s_pack.py exact=True ae53272a6744
 blob ops55_v29s_hashes.json exact=True 0f88fa4a12a1
+blob push.log LAST exact=True a82cdaf36cdf
+tree d7a51afcc2817f406d0bb49a7254bc964583a52e
+commit 7f405a8a96fb93f509ecd05b63de95c57cbfd8f0
+patched main -> 7f405a8a96fb93f509ecd05b63de95c57cbfd8f0
+receipt all_exact=True
+v29s pack done
