@@ -1,0 +1,5 @@
+BOX-OK brev-zaguxuqbem 2026-12-12T22:12:41Z
+97887 MiB, 29393 MiB, 67859 MiB, 49 %, 35
+ubuntu    138327  0.1  0.0 555212 102752 ?       Ssl  21:58   0:01 /home/ubuntu/.venv/bin/python /home/ubuntu/.venv/bin/jupyter-lab --ip=0.0.0.0 --no-browser --ServerApp.allow_remote_access=True
+LISTEN 0      128                                   0.0.0.0:8888       0.0.0.0:*          
+END

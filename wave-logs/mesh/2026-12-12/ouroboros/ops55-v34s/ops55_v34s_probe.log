@@ -1,0 +1,10 @@
+v34s device probe 2026-12-12T17:11-17:14Z (betterwithage, C:/SZL)
+device GPU (windows nvidia-smi, device-local not brev box): 8151 MiB total, 0 used, 0%, 43C
+tunnel listener 18888: UP (::1 + 127.0.0.1 Listen)
+http://localhost:18888/api -> {"version": "2.21.2"} (200)
+http://localhost:18888/ -> 302, /lab -> 200 (v33s probe)
+public anon curl https://jupyter-zaguxuqbem.gobrev.dev/ -> Cloudflare challenge page (403 to curl; SSO browsers pass, /lab 200 JupyterLab verified v33s in Edge)
+https://a-11-oy.com anon curl -> Cloudflare challenge page (delta vs earlier 200; browser path unaffected)
+ssh tunnel procs on device: 44
+v33s on-box chain verify: 9/9 EXACT receipt_sha256 f7dca01a049089ad9777e6ef71a7bd60ff21b4810977e2059af1b21ed12f8c78
+v34s probe done

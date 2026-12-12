@@ -1,0 +1,10 @@
+VERIFY all_exact=True receipt_sha256=f7dca01a049089ad9777e6ef71a7bd60ff21b4810977e2059af1b21ed12f8c78
+PASS ops55_v33s_addendum.md 80d90bca4332add1
+PASS ops55_v33s_box_probe.log f1de544e12cf1d86
+PASS ops55_v33s_box_verify.log b67a88d56db2d77e
+PASS ops55_v33s_hashes.json 3b54bb28ecc6e4a8
+PASS ops55_v33s_manifest_v32s.json 073e0c49a675b398
+PASS ops55_v33s_pack.py 0b64323a819f471f
+PASS ops55_v33s_probe.log 88d42d6ac9c0ee7c
+PASS ops55_v33s_push.log eb56ab419437e4f6
+PASS ops55_v33s_verify_v32s.json f876a1feec65b9ac
