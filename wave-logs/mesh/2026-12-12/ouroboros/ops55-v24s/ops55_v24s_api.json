@@ -1,0 +1,23 @@
+{
+ "kas_len": 1321,
+ "/api/organizations": {
+  "status": null,
+  "body": "<HTTPError 401: 'Unauthorized'>"
+ },
+ "/api/instances": {
+  "status": null,
+  "body": "<HTTPError 404: 'Not Found'>"
+ },
+ "/api/launchables": {
+  "status": null,
+  "body": "<HTTPError 404: 'Not Found'>"
+ },
+ "/api/stacks": {
+  "status": null,
+  "body": "<HTTPError 404: 'Not Found'>"
+ },
+ "/api/me": {
+  "status": null,
+  "body": "<HTTPError 401: 'Unauthorized'>"
+ }
+}

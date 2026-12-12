@@ -1,0 +1,10 @@
+18:21:46 v24s start (brev: wire up all, make another stack IF needed)
+18:21:49 win_env_brev_hit=0
+18:21:49 brevish_files=["brevapi1.ps1", "brevapi2.ps1", "brev_check.sh", "brev_code.txt", "brev_install.sh", "brev_probe.txt", "brev_run.sh", "lap151_brev_diag.ps1", "lap151_brev_diag.txt", "lap151_brev_receipt.json"]
+18:21:50 gh brev/nvidia secret names=[]
+18:21:50 wsl_auth=has_key=yes personal_settings.json,
+18:21:50 state banked
+18:26:28 v24s auth/need assessment done; workhorses next
+18:26:31 kimi health len=277 echo=True
+18:26:39 nemo len=1533 echo=True
+18:26:40 hashed 21 artifacts, run.log last
