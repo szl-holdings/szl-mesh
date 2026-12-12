@@ -1,0 +1,57 @@
+BOX-OK brev-zaguxuqbem 2026-12-12T22:03:13Z
+manifest.json
+manifest_v28s.json
+manifest_v29s.json
+manifest_v30s.json
+manifest_v31s.json
+manifest_v32s.json
+run.log
+szl_receipt_verify.py
+verify_results.json
+verify_results_v28s.json
+verify_results_v29s.json
+verify_results_v30s.json
+verify_results_v31s.json
+verify_results_v32s.json
+---VERIFY-HEAD---
+import json, hashlib, sys, urllib.request
+
+def blob_sha(data):
+    d = data.replace(b'\r\n', b'\n')
+    if not d.endswith(b'\n'):
+        d += b'\n'
+    return hashlib.sha1(b'blob %d\0' % len(d) + d).hexdigest()
+
+def main():
+    manifest_path, out_path = sys.argv[1], sys.argv[2]
+    man = json.load(open(manifest_path))
+    base = man['base']
+    results = {'base': base, 'files': [], 'all_exact': True}
+    for name, expected in man['files'].items():
+        url = base + name
+        try:
+            with urllib.request.urlopen(url, timeout=60) as r:
+                data = r.read()
+            got = blob_sha(data)
+            ok = (got == expected)
+            results['files'].append({'file': name, 'expected': expected, 'computed': got, 'exact': ok})
+            if not ok:
+                results['all_exact'] = False
+        except Exception as e:
+            results['files'].append({'file': name, 'expected': expected, 'error': str(e)[:120]})
+            results['all_exact'] = False
+    results['receipt_sha256'] = hashlib.sha256(json.dumps(results, sort_keys=True).encode()).hexdigest()
+    json.dump(results, open(out_path, 'w'), indent=1)
+    print('VERIFY all_exact=%s receipt_sha256=%s' % (results['all_exact'], results['receipt_sha256']))
+    for f in results['files']:
+        print(('PASS' if f.get('exact') else 'FAIL'), f['file'], f.get('computed', f.get('error'))[:16])
+
+if __name__ == '__main__':
+    main()
+---GPU---
+97887 MiB, 29395 MiB, 48 %, 39
+---JUPYTER---
+ubuntu    138327  0.4  0.0 555212 102752 ?       Ssl  21:58   0:01 /home/ubuntu/.venv/bin/python /home/ubuntu/.venv/bin/jupyter-lab --ip=0.0.0.0 --no-browser --ServerApp.allow_remote_access=True
+ubuntu    143895  0.4  0.0 824432 51576 ?        Ssl  22:02   0:00 /home/ubuntu/.venv/bin/python -m ipykernel_launcher -f /home/ubuntu/.local/share/jupyter/runtime/kernel-6d8dcae7-2f71-49c1-a9bd-5691337c2405.json
+LISTEN 0      128                                   0.0.0.0:8888       0.0.0.0:*          
+---END---

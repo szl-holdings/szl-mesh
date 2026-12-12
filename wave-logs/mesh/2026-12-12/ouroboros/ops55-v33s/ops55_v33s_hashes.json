@@ -1,0 +1,9 @@
+{
+ "ops55_v33s_addendum.md": "80d90bca4332add17f1751fa3c23b12932c004a4",
+ "ops55_v33s_probe.log": "88d42d6ac9c0ee7cbbac65de58a33c6113aa9e11",
+ "ops55_v33s_box_probe.log": "f1de544e12cf1d8661f05b5bb1ad4224f015a56d",
+ "ops55_v33s_box_verify.log": "b67a88d56db2d77e524f4574b43afac302028a37",
+ "ops55_v33s_verify_v32s.json": "f876a1feec65b9ac6f7cc82e0ca3366c3f5f7f20",
+ "ops55_v33s_manifest_v32s.json": "073e0c49a675b3983e893435ef0d5701529b3e50",
+ "ops55_v33s_pack.py": "f79c9edcb02b77013b6f4dfff83a229dbd71a29e"
+}
