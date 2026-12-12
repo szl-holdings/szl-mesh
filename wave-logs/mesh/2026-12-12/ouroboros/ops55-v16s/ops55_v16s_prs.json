@@ -1,0 +1,149 @@
+{
+ "nonce": "SZL-KIMI-OPS55-V16-20261212-9E51D2",
+ "results": {
+  "szl-constellation-staging": {
+   "ok": true,
+   "pr": 2,
+   "url": "https://github.com/szl-holdings/szl-constellation-staging/pull/2",
+   "sha": "7746e95"
+  },
+  "szl-pref-arena-private": {
+   "ok": true,
+   "pr": 3,
+   "url": "https://github.com/szl-holdings/szl-pref-arena-private/pull/3",
+   "sha": "955e3b7"
+  },
+  "frontier-showcase": {
+   "ok": true,
+   "archived": true,
+   "note": "archived read-only: structural gap, PR impossible, excluded per archived-repo policy",
+   "default": "main"
+  },
+  "truth-router": {
+   "ok": true,
+   "archived": true,
+   "note": "archived read-only: structural gap, PR impossible, excluded per archived-repo policy",
+   "default": "main"
+  },
+  "terra-assurance": {
+   "ok": true,
+   "archived": true,
+   "note": "archived read-only: structural gap, PR impossible, excluded per archived-repo policy",
+   "default": "main"
+  },
+  "szl-router-control": {
+   "ok": true,
+   "archived": true,
+   "note": "archived read-only: structural gap, PR impossible, excluded per archived-repo policy",
+   "default": "main"
+  },
+  "szl-brand-campaign": {
+   "ok": true,
+   "archived": true,
+   "note": "archived read-only: structural gap, PR impossible, excluded per archived-repo policy",
+   "default": "main"
+  },
+  "szl-marketing-1-1": {
+   "ok": true,
+   "archived": true,
+   "note": "archived read-only: structural gap, PR impossible, excluded per archived-repo policy",
+   "default": "main"
+  },
+  "szl-foundation-confirmation": {
+   "ok": true,
+   "archived": true,
+   "note": "archived read-only: structural gap, PR impossible, excluded per archived-repo policy",
+   "default": "main"
+  },
+  "immune-lattice": {
+   "ok": true,
+   "archived": true,
+   "note": "archived read-only: structural gap, PR impossible, excluded per archived-repo policy",
+   "default": "main"
+  },
+  "lambda-gate-holo": {
+   "ok": true,
+   "archived": true,
+   "note": "archived read-only: structural gap, PR impossible, excluded per archived-repo policy",
+   "default": "main"
+  },
+  "governed-norm-holo": {
+   "ok": true,
+   "archived": true,
+   "note": "archived read-only: structural gap, PR impossible, excluded per archived-repo policy",
+   "default": "main"
+  },
+  "energy-attest-holo": {
+   "ok": true,
+   "archived": true,
+   "note": "archived read-only: structural gap, PR impossible, excluded per archived-repo policy",
+   "default": "main"
+  },
+  "receipt-chain-live": {
+   "ok": true,
+   "archived": true,
+   "note": "archived read-only: structural gap, PR impossible, excluded per archived-repo policy",
+   "default": "main"
+  },
+  "szl-provctl-live": {
+   "ok": true,
+   "archived": true,
+   "note": "archived read-only: structural gap, PR impossible, excluded per archived-repo policy",
+   "default": "main"
+  },
+  "khipu-pages": {
+   "ok": true,
+   "archived": true,
+   "note": "archived read-only: structural gap, PR impossible, excluded per archived-repo policy",
+   "default": "main"
+  },
+  "fail-closed-governed-ai-services": {
+   "ok": true,
+   "archived": true,
+   "note": "archived read-only: structural gap, PR impossible, excluded per archived-repo policy",
+   "default": "main"
+  },
+  "cosmos": {
+   "ok": true,
+   "archived": true,
+   "note": "archived read-only: structural gap, PR impossible, excluded per archived-repo policy",
+   "default": "main"
+  },
+  "evidence-typed-formula-governance": {
+   "ok": true,
+   "archived": true,
+   "note": "archived read-only: structural gap, PR impossible, excluded per archived-repo policy",
+   "default": "main"
+  },
+  "a-11-oy.github.io": {
+   "ok": true,
+   "archived": true,
+   "note": "archived read-only: structural gap, PR impossible, excluded per archived-repo policy",
+   "default": "main"
+  },
+  "szl-kernels-live": {
+   "ok": true,
+   "archived": true,
+   "note": "archived read-only: structural gap, PR impossible, excluded per archived-repo policy",
+   "default": "main"
+  },
+  "szl-formula-ledger": {
+   "ok": true,
+   "archived": true,
+   "note": "archived read-only: structural gap, PR impossible, excluded per archived-repo policy",
+   "default": "main"
+  },
+  "szl-telemetry": {
+   "ok": true,
+   "archived": true,
+   "note": "archived read-only: structural gap, PR impossible, excluded per archived-repo policy",
+   "default": "main"
+  },
+  "szl-experiments": {
+   "ok": true,
+   "archived": true,
+   "note": "archived read-only: structural gap, PR impossible, excluded per archived-repo policy",
+   "default": "main"
+  }
+ }
+}

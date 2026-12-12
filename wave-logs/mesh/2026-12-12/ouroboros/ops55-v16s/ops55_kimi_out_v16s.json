@@ -1,0 +1,31 @@
+{
+ "nonce": "SZL-KIMI-OPS55-V16-20261212-9E51D2",
+ "done_reason": "stop",
+ "echo_ok": true,
+ "result": {
+  "nonce": "SZL-KIMI-OPS55-V16-20261212-9E51D2",
+  "branchName": "chore/security-md-ops55",
+  "prTitle": "chore: add SECURITY.md to remaining 24 szl-holdings repos (ops55)",
+  "prBody": "## Production rollout pack \u2014 SECURITY.md for remaining 24 szl-holdings repos\n\nThis PR adds `SECURITY.md` from the approved ops55-v11b plan. **No code changes.** Merge stays owner-gated.\n\n### Gap audit\n- Payloads ready: 71/71\n- Already landed on `main`: 47/71\n- Remaining (this rollout): 24\n- Open duplicate SECURITY.md PRs: 0\n- Bandaids: none (no placeholder/security.txt/redirect substitutes)\n\n### Repos in scope (24)\n- [ ] szl-constellation-staging\n- [ ] szl-pref-arena-private\n- [ ] frontier-showcase\n- [ ] truth-router\n- [ ] terra-assurance\n- [ ] szl-router-control\n- [ ] szl-brand-campaign\n- [ ] szl-marketing-1-1\n- [ ] szl-foundation-confirmation\n- [ ] immune-lattice\n- [ ] lambda-gate-holo\n- [ ] governed-norm-holo\n- [ ] energy-attest-holo\n- [ ] receipt-chain-live\n- [ ] szl-provctl-live\n- [ ] khipu-pages\n- [ ] fail-closed-governed-ai-services\n- [ ] cosmos\n- [ ] evidence-typed-formula-governance\n- [ ] a-11-oy.github.io\n- [ ] szl-kernels-live\n- [ ] szl-formula-ledger\n- [ ] szl-telemetry\n- [ ] szl-experiments\n\n### Content\n`SECURITY.md` is the standard ops55-v11b template: supported versions, private vulnerability reporting via GitHub Security Advisories with security@szl.holdings fallback, 48h acknowledgement / 90-day coordinated disclosure targets, scope, safe-harbor for good-faith research, and do-not-open-public-issues-for-vulns guidance. Org-specific contact and scope are identical across all 24 repos per the approved plan; no per-repo drift.\n\n### Rollout mechanics\n- One branch `chore/security-md-ops55` per repo, one commit adding `SECURITY.md` at repo root, one PR per repo titled identically.\n- 0 open SECURITY.md PRs confirmed pre-flight, so no dedupe conflicts; if one appears mid-rollout, skip that repo and record it rather than double-opening.\n- Owner review required per repo before merge; no auto-merge, no admin override, no direct pushes to `main`.\n- Post-merge verification: file present on default branch, then re-count coverage to 71/71.\n\n### Out of scope\nNo CI edits, no dependency bumps, no CODEOWNERS/branch-protection changes, no `.github` workflow changes, no changes to the 47 landed repos.",
+  "gapAudit": {
+   "payloadsReady": 71,
+   "alreadyLanded": 47,
+   "remaining": 24,
+   "openPRsDuplicate": 0,
+   "bandaids": []
+  },
+  "noGapsChecklist": [
+   "Pre-flight: confirm 0 open SECURITY.md PRs across all 24 repos immediately before branching; skip+log any repo that gains one mid-rollout",
+   "All 24 branches use chore/security-md-ops55 from latest default branch (main or repo actual default, verified per repo)",
+   "Exactly one file added per PR: SECURITY.md at repo root; diff contains zero other paths",
+   "SECURITY.md body matches approved ops55-v11b plan verbatim (reporting channel, response SLAs, scope, safe harbor); no placeholders, no TODO, no bandaid stubs",
+   "PR body states: adds SECURITY.md from approved ops55-v11b plan, no code changes, merge stays owner-gated",
+   "Private repo szl-pref-arena-private gets identical content; no visibility-dependent edits",
+   "Pages repos khipu-pages and a-11-oy.github.io: SECURITY.md at root only, no site/workflow changes",
+   "No auto-merge, no admin bypass, no force-push, no direct commits to default branch; each merge owner-approved",
+   "After each merge: verify SECURITY.md readable on default branch via raw fetch and mark repo checkbox in PR body",
+   "Final audit: 47 landed + 24 merged = 71/71 coverage; openPRsDuplicate remains 0; bandaids list remains empty",
+   "Rollback plan: revert single-file commit per repo if owner requests; no shared state to unwind"
+  ]
+ }
+}

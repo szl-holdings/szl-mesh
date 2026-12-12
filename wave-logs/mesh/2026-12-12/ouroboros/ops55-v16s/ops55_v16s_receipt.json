@@ -1,0 +1,213 @@
+{
+ "op": "OPS55-V16S",
+ "date": "2026-12-12",
+ "device": "betterwithage 0db48ea2-42bb-4903-be97-0244dd293851",
+ "workdir": "C:/SZL",
+ "kimi_nonce": "SZL-KIMI-OPS55-V16-20261212-9E51D2",
+ "nemo_nonce": "SZL-NEMO-OPS55-V16S-20261212-4B3AF1",
+ "nemo_nonce_echo_ok": true,
+ "gap_audit": {
+  "payloads_receipted": 71,
+  "already_landed_on_main": 47,
+  "remaining_at_start": 24,
+  "open_duplicate_PRs_at_start": 0,
+  "bandaids": []
+ },
+ "fix4": {
+  "processed": 24,
+  "prs_filed": 2,
+  "archived_excluded": 22
+ },
+ "prs_raw": {
+  "nonce": "SZL-KIMI-OPS55-V16-20261212-9E51D2",
+  "results": {
+   "szl-constellation-staging": {
+    "ok": true,
+    "pr": 2,
+    "url": "https://github.com/szl-holdings/szl-constellation-staging/pull/2",
+    "sha": "7746e95"
+   },
+   "szl-pref-arena-private": {
+    "ok": true,
+    "pr": 3,
+    "url": "https://github.com/szl-holdings/szl-pref-arena-private/pull/3",
+    "sha": "955e3b7"
+   },
+   "frontier-showcase": {
+    "ok": true,
+    "archived": true,
+    "note": "archived read-only: structural gap, PR impossible, excluded per archived-repo policy",
+    "default": "main"
+   },
+   "truth-router": {
+    "ok": true,
+    "archived": true,
+    "note": "archived read-only: structural gap, PR impossible, excluded per archived-repo policy",
+    "default": "main"
+   },
+   "terra-assurance": {
+    "ok": true,
+    "archived": true,
+    "note": "archived read-only: structural gap, PR impossible, excluded per archived-repo policy",
+    "default": "main"
+   },
+   "szl-router-control": {
+    "ok": true,
+    "archived": true,
+    "note": "archived read-only: structural gap, PR impossible, excluded per archived-repo policy",
+    "default": "main"
+   },
+   "szl-brand-campaign": {
+    "ok": true,
+    "archived": true,
+    "note": "archived read-only: structural gap, PR impossible, excluded per archived-repo policy",
+    "default": "main"
+   },
+   "szl-marketing-1-1": {
+    "ok": true,
+    "archived": true,
+    "note": "archived read-only: structural gap, PR impossible, excluded per archived-repo policy",
+    "default": "main"
+   },
+   "szl-foundation-confirmation": {
+    "ok": true,
+    "archived": true,
+    "note": "archived read-only: structural gap, PR impossible, excluded per archived-repo policy",
+    "default": "main"
+   },
+   "immune-lattice": {
+    "ok": true,
+    "archived": true,
+    "note": "archived read-only: structural gap, PR impossible, excluded per archived-repo policy",
+    "default": "main"
+   },
+   "lambda-gate-holo": {
+    "ok": true,
+    "archived": true,
+    "note": "archived read-only: structural gap, PR impossible, excluded per archived-repo policy",
+    "default": "main"
+   },
+   "governed-norm-holo": {
+    "ok": true,
+    "archived": true,
+    "note": "archived read-only: structural gap, PR impossible, excluded per archived-repo policy",
+    "default": "main"
+   },
+   "energy-attest-holo": {
+    "ok": true,
+    "archived": true,
+    "note": "archived read-only: structural gap, PR impossible, excluded per archived-repo policy",
+    "default": "main"
+   },
+   "receipt-chain-live": {
+    "ok": true,
+    "archived": true,
+    "note": "archived read-only: structural gap, PR impossible, excluded per archived-repo policy",
+    "default": "main"
+   },
+   "szl-provctl-live": {
+    "ok": true,
+    "archived": true,
+    "note": "archived read-only: structural gap, PR impossible, excluded per archived-repo policy",
+    "default": "main"
+   },
+   "khipu-pages": {
+    "ok": true,
+    "archived": true,
+    "note": "archived read-only: structural gap, PR impossible, excluded per archived-repo policy",
+    "default": "main"
+   },
+   "fail-closed-governed-ai-services": {
+    "ok": true,
+    "archived": true,
+    "note": "archived read-only: structural gap, PR impossible, excluded per archived-repo policy",
+    "default": "main"
+   },
+   "cosmos": {
+    "ok": true,
+    "archived": true,
+    "note": "archived read-only: structural gap, PR impossible, excluded per archived-repo policy",
+    "default": "main"
+   },
+   "evidence-typed-formula-governance": {
+    "ok": true,
+    "archived": true,
+    "note": "archived read-only: structural gap, PR impossible, excluded per archived-repo policy",
+    "default": "main"
+   },
+   "a-11-oy.github.io": {
+    "ok": true,
+    "archived": true,
+    "note": "archived read-only: structural gap, PR impossible, excluded per archived-repo policy",
+    "default": "main"
+   },
+   "szl-kernels-live": {
+    "ok": true,
+    "archived": true,
+    "note": "archived read-only: structural gap, PR impossible, excluded per archived-repo policy",
+    "default": "main"
+   },
+   "szl-formula-ledger": {
+    "ok": true,
+    "archived": true,
+    "note": "archived read-only: structural gap, PR impossible, excluded per archived-repo policy",
+    "default": "main"
+   },
+   "szl-telemetry": {
+    "ok": true,
+    "archived": true,
+    "note": "archived read-only: structural gap, PR impossible, excluded per archived-repo policy",
+    "default": "main"
+   },
+   "szl-experiments": {
+    "ok": true,
+    "archived": true,
+    "note": "archived read-only: structural gap, PR impossible, excluded per archived-repo policy",
+    "default": "main"
+   }
+  }
+ },
+ "push_path": "wave-logs/mesh/2026-12-12/ouroboros/ops55-v16s/",
+ "files": {
+  "ops55_v16s_run.log": {
+   "sha256_lf": "43978c6405aab391e6bc6dfbf24c7e2adff54e380472a334a27818f3856dd643",
+   "blob_sha1_pushed": "0c5a9fbf147520f727e6eed8d0e43bab9b7a8c2b",
+   "pushed_bytes": 8128
+  },
+  "ops55_kimi_out_v16s.json": {
+   "sha256_lf": "fb5e5a25815abd1acfaf3de4d2a5b0374b0adef297120207b2cfef98ad6de79e",
+   "blob_sha1_pushed": "7c8055cec3d66e1aac331b167ab63cb74f104e9e",
+   "pushed_bytes": 3934
+  },
+  "ops55_v16s_prs.json": {
+   "sha256_lf": "ba1f8f01604ac38eebd10beed879800a2f13ddb57aee460d6b225312e095f00e",
+   "blob_sha1_pushed": "c3967bc3495b935a1b91e6a84556e0241953e81d",
+   "pushed_bytes": 4491
+  },
+  "ops55_nemo_out_v16s.json": {
+   "sha256_lf": "b91832e939bb29d6fe96153be7fddb3047a6b0235863774bf010f438e7989a90",
+   "blob_sha1_pushed": "a0be7f062c403f6bc22c33eb7ae867dcf5118728",
+   "pushed_bytes": 773
+  },
+  "ops55_v16s_fix4.py": {
+   "sha256_lf": "f34b6cea2b98df296fd4da5dd9d73f2baa926c8f6db59d7174ffba945d84da87",
+   "blob_sha1_pushed": "ad1aacff75eadbfdc9aa457e0a6f18d704f4497d",
+   "pushed_bytes": 4958
+  },
+  "ops55_v16s_close.py": {
+   "sha256_lf": "ba2dfeb39fa8effebdf2f3d6eac00012ef59e1c43ed1907fa97e53b60376258c",
+   "blob_sha1_pushed": "4498d225f2145601badf01851c4b1ee417b1fcdc",
+   "pushed_bytes": 4124
+  }
+ },
+ "note": "blob_sha1_pushed computed on LF-normalized content plus one trailing newline (push convention). run.log hashed after fix4 done line; any later drift corrected in receipt v2 with GitHub-observed blob SHA.",
+ "owner_gated_untouched": [
+  "merges",
+  "secret flips",
+  "branch protection",
+  "nemotron rung-3 eval",
+  "spend",
+  "a11oy freeze lift",
+  "frontier fire or promotion"
+ ]
+}
