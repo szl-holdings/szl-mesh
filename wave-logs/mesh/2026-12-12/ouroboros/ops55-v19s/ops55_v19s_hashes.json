@@ -1,0 +1,39 @@
+{
+ "artifacts": {
+  "ops55_v19s_run.log": {
+   "sha256_lf": "4b15d30020d71d3bd5fabbdc868db326ef22621ac871abef641ee95861192f98",
+   "blob_sha1_pushed": "23241a8ba72e887b0ea1eafe2795ef069af21642",
+   "pushed_bytes": 408
+  },
+  "ops55_v19s_census.json": {
+   "sha256_lf": "70e9ce317f9e6bdba11bdd8cdcdaccd4d36c218965d0d3a77525185f9ee4926d",
+   "blob_sha1_pushed": "c97b3d97f9dd47e028dbce1fe4763ef879d4cdcb",
+   "pushed_bytes": 26232
+  },
+  "ops55_v19s_census.py": {
+   "sha256_lf": "735b970854b48afce7a1a52e2af8c6e954678773a092012c2b84e11d6bdef7ca",
+   "blob_sha1_pushed": "125be7d1392f88406a7bd207cde594c20f503548",
+   "pushed_bytes": 3407
+  },
+  "ops55_v19s_verify.py": {
+   "sha256_lf": "055a3351068bc5b93ab2adc9f3c9e451f86d90948ab809f9ea3c954661d59ef5",
+   "blob_sha1_pushed": "268b05e7f263f50f3f865e64e9a2d226007a0117",
+   "pushed_bytes": 10278
+  },
+  "ops55_v19s_kimi_out.json": {
+   "sha256_lf": "dae5b9e0b48088ed720ae6e1fc8a2527a9389e25bf10504d5e50ef73425671eb",
+   "blob_sha1_pushed": "5631fe05964a696580d34967db415e9ab278d279",
+   "pushed_bytes": 4430
+  },
+  "ops55_v19s_nemo_out.json": {
+   "sha256_lf": "371d7504157fd9f4c65ae592f5dd2891e1d21612d4c6ee607f7d58b96ad58616",
+   "blob_sha1_pushed": "db95a4df7fee0aef6f9caecab02705028f716c01",
+   "pushed_bytes": 2633
+  }
+ },
+ "kimi_nonce": "SZL-KIMI-OPS55-V19-20261212-1AEFB1",
+ "kimi_nonce_echo_ok": true,
+ "nemo_nonce": "SZL-NEMO-OPS55-V19-20261212-F1801F",
+ "nemo_nonce_echo_ok": true,
+ "generated_utc": "2026-12-12T15:32:37.452397+00:00"
+}
