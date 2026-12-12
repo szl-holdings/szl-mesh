@@ -1,0 +1,10 @@
+{
+ "wsl_status_rc": 0,
+ "wsl_present": true,
+ "brev_before": "/bin/sh: bash: not found",
+ "install_rc": "already_present",
+ "auth_state": "",
+ "brev_ls": "NO_CREDS_ON_DEVICE (owner must brev login in Edge or supply API key; console opened below)",
+ "gh_secret_names_brev": "[]",
+ "edge_brev_titles": []
+}

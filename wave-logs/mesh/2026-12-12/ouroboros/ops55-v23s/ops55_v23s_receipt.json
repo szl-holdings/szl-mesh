@@ -1,0 +1,72 @@
+{
+ "lap": "OPS55-V23S",
+ "date": "2026-12-12",
+ "device": "betterwithage",
+ "order": "brev console org org-3F4SQqzKA3fTOQwkPVFVRWFig4r, desktop commander in, wire it all up",
+ "nonces": {
+  "kimi_health": "SZL-KIMI-OPS55-V23-20261212-65E656",
+  "kimi_echo": true,
+  "nemo_verify": "SZL-NEMO-OPS55-V23-20261212-55FA55",
+  "nemo_echo": true,
+  "nemo_verdict": "UNPARSED"
+ },
+ "brev_state": {
+  "wsl_status_rc": 0,
+  "wsl_present": true,
+  "brev_before": "/bin/sh: bash: not found",
+  "install_rc": "already_present",
+  "auth_state": "",
+  "brev_ls": "NO_CREDS_ON_DEVICE (owner must brev login in Edge or supply API key; console opened below)",
+  "gh_secret_names_brev": "[]",
+  "edge_brev_titles": []
+ },
+ "spend": 0,
+ "instances_touched": "none (read-only; create/delete/resize owner-gated)",
+ "secrets_policy": "no secret values read or printed; JWT-scrubbed logs; only secret NAMES listed",
+ "owner_gated_untouched": [
+  "brev instance create/delete/resize (spend)",
+  "merges",
+  "secret flips",
+  "branch_protection",
+  "nemotron_rung3",
+  "a11oy_freeze",
+  "frontier_fire"
+ ],
+ "files": {
+  "ops55_v23s_brev_state.json": {
+   "bytes": 305,
+   "blob_sha1_pushed": "e149af4c12b64e64963dd6ed8b3856cc88c495e9",
+   "sha256": "7e72974686f4f1adc63398cd65306bd432302a1eb7ee0ed92975d57c0394cb8a"
+  },
+  "ops55_v23s_kimi_health.json": {
+   "bytes": 277,
+   "blob_sha1_pushed": "8b7efd51192b878e84471daa80adeb592ee048a5",
+   "sha256": "b95e995451e9dc3bbab0428fcb3249410b62801bba62c684d8a010d22569a590"
+  },
+  "ops55_v23s_nemo_out.json": {
+   "bytes": 2162,
+   "blob_sha1_pushed": "884f7883f1796a9d6d464c2c1fe0f909dc11429b",
+   "sha256": "b708074498980295b57f72d3881afbee1985967f0488f44d4cc7ad85e15f8aeb"
+  },
+  "ops55_v23s_railcheck.json": {
+   "bytes": 3981,
+   "blob_sha1_pushed": "8e2bb833068cef9eac9543efa97acdb8b50e1181",
+   "sha256": "3fddda9127f8115e4a41f5d82e2b9b2cb4f920ef7dbc1a112c1c8a9714dca71c"
+  },
+  "ops55_v23s_shell.log": {
+   "bytes": 1,
+   "blob_sha1_pushed": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+   "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+  },
+  "ops55_v23s_wsl_list.txt": {
+   "bytes": 755,
+   "blob_sha1_pushed": "38533be5b29dbe5a45e71e33c25ec5df6f2f74cf",
+   "sha256": "77785730d9210371195be984540c93b200e5883733f5037dbdd84e31ec289ab4"
+  },
+  "ops55_v23s_run.log": {
+   "bytes": 364,
+   "blob_sha1_pushed": "5cd9d6f1c3e6b8ece7a0f932afb475cf913e7ea2",
+   "sha256": "1aedfbd9a75a8683bd248cee53d271f35985ab6f716eebf5bdbb07261f797bd4"
+  }
+ }
+}
