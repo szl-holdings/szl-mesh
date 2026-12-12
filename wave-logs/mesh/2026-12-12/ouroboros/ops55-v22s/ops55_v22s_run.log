@@ -1,0 +1,19 @@
+17:12:37 v22s start (edge browser + operational probes)
+17:12:42 msedge_path=C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe
+17:13:07 msedge_procs=62 titles=Inbox (5,392) - stephenlutar2@gmail.com - Gmail and 30 more pages - Personal - Microsoft? Edge
+17:13:07 probe https://szlholdings.com -> URLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING]
+17:13:07 probe https://szlholdings-lyte.hf.space -> 200
+17:13:07 probe https://szlholdings-a11oy.hf.space -> 200
+17:13:07 probe https://a-11-oy.com/api/a11oy/v1/health -> 200
+17:13:08 probe https://inference.a-11-oy.com/health -> 200
+17:13:08 probe https://szl-portal.pages.dev -> 200
+17:13:08 probe https://szl-portal-inventory.stephenlutar2.workers.dev -> <HTTPError 404: 'Not Found'>
+17:13:08 probes ok=5/7
+17:13:09 wf szl-mesh red_in_last8=0
+17:13:11 wf szlholdings.com red_in_last8=0
+17:13:13 wf szl-nedo red_in_last8=0
+17:13:14 wf szl-repo-template red_in_last8=0
+17:13:16 nedo#1 {"merged_at":"2026-12-12T15:57:51Z","number":1,"state":"closed"}
+17:13:29 kimi health len=277 echo=True
+17:13:41 nemo len=2098 echo=True
+17:13:41 hashed 7 artifacts, run.log last

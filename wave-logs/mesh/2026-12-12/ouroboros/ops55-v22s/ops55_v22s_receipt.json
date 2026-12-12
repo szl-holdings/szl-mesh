@@ -1,0 +1,210 @@
+{
+ "lap": "OPS55-V22S",
+ "date": "2026-12-12",
+ "device": "betterwithage",
+ "order": "execute desktop commander edge browser get it all operational",
+ "nonces": {
+  "kimi_health": "SZL-KIMI-OPS55-V22-20261212-6062C1",
+  "kimi_echo": true,
+  "nemo_verify": "SZL-NEMO-OPS55-V22-20261212-4742FD",
+  "nemo_echo": true,
+  "nemo_verdict": "UNPARSED"
+ },
+ "edge_browser": {
+  "msedge_path": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+  "msedge_procs": "62",
+  "window_titles": [
+   "Inbox (5,392) - stephenlutar2@gmail.com - Gmail and 30 more pages - Personal - Microsoft? Edge"
+  ],
+  "urls": [
+   "https://szlholdings.com",
+   "https://github.com/szl-holdings/szl-nedo/pull/1"
+  ]
+ },
+ "probes": {
+  "ok": 5,
+  "total": 7,
+  "detail": {
+   "https://szlholdings.com": {
+    "status": null,
+    "ok": false,
+    "error": "URLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)'))"
+   },
+   "https://szlholdings-lyte.hf.space": {
+    "status": 200,
+    "ok": true,
+    "snippet": "<!doctype html> <html lang=\"en\" data-theme=\"night\" data-szl-public-experience-v3=\"true\"> <head>   <meta charset=\"utf-8\">"
+   },
+   "https://szlholdings-a11oy.hf.space": {
+    "status": 200,
+    "ok": true,
+    "snippet": "<!doctype html> <!-- SPDX-License-Identifier: Apache-2.0      (c) 2026 Lutar, Stephen P. - SZL Holdings - ORCID 0009-000"
+   },
+   "https://a-11-oy.com/api/a11oy/v1/health": {
+    "status": 200,
+    "ok": true,
+    "snippet": "{\"status\":\"ok\",\"flagship\":\"a11oy\",\"doctrine\":\"v11\",\"scope\":\"PROCESS_LIVENESS\",\"capability_readiness_asserted\":false,\"ope"
+   },
+   "https://inference.a-11-oy.com/health": {
+    "status": 200,
+    "ok": true,
+    "snippet": ""
+   },
+   "https://szl-portal.pages.dev": {
+    "status": 200,
+    "ok": true,
+    "snippet": "<!DOCTYPE html> <html lang=\"en\"> <head> <meta charset=\"utf-8\"> <meta name=\"viewport\" content=\"width=device-width, initia"
+   },
+   "https://szl-portal-inventory.stephenlutar2.workers.dev": {
+    "status": null,
+    "ok": false,
+    "error": "<HTTPError 404: 'Not Found'>"
+   }
+  }
+ },
+ "workflows": {
+  "szl-mesh": {
+   "latest": [
+    {
+     "conclusion": "success",
+     "created_at": "2026-12-12T15:50:13Z",
+     "name": "Graph Update: pip in /., /examples/hello-mesh, /lab, /src/szl_mesh #1783242507",
+     "status": "completed"
+    },
+    {
+     "conclusion": "success",
+     "created_at": "2026-12-12T15:42:18Z",
+     "name": "Doctrine",
+     "status": "completed"
+    },
+    {
+     "conclusion": "success",
+     "created_at": "2026-12-12T15:42:18Z",
+     "name": "Doctrine Overclaim Guard",
+     "status": "completed"
+    },
+    {
+     "conclusion": "success",
+     "created_at": "2026-12-12T15:42:18Z",
+     "name": "Trivy",
+     "status": "completed"
+    }
+   ],
+   "red_in_last8": 0,
+   "n": 8
+  },
+  "szlholdings.com": {
+   "latest": [
+    {
+     "conclusion": "success",
+     "created_at": "2026-12-12T11:48:16Z",
+     "name": "release-sign",
+     "status": "completed"
+    },
+    {
+     "conclusion": "success",
+     "created_at": "2026-12-12T11:48:14Z",
+     "name": "Trivy filesystem scan",
+     "status": "completed"
+    },
+    {
+     "conclusion": "success",
+     "created_at": "2026-12-12T11:48:14Z",
+     "name": "verify",
+     "status": "completed"
+    },
+    {
+     "conclusion": "success",
+     "created_at": "2026-12-12T11:48:14Z",
+     "name": "CodeQL",
+     "status": "completed"
+    }
+   ],
+   "red_in_last8": 0,
+   "n": 8
+  },
+  "szl-nedo": {
+   "latest": [],
+   "red_in_last8": 0,
+   "n": 0
+  },
+  "szl-repo-template": {
+   "latest": [
+    {
+     "conclusion": "success",
+     "created_at": "2026-12-12T11:17:44Z",
+     "name": "repo-hygiene",
+     "status": "completed"
+    },
+    {
+     "conclusion": "success",
+     "created_at": "2026-12-12T11:17:44Z",
+     "name": "release-sign",
+     "status": "completed"
+    },
+    {
+     "conclusion": "success",
+     "created_at": "2026-12-12T11:17:40Z",
+     "name": "CodeQL",
+     "status": "completed"
+    },
+    {
+     "conclusion": "success",
+     "created_at": "2026-12-12T11:17:40Z",
+     "name": "Secret Scanning (Gitleaks)",
+     "status": "completed"
+    }
+   ],
+   "red_in_last8": 0,
+   "n": 8
+  }
+ },
+ "nedo_pr1": "{\"merged_at\":\"2026-12-12T15:57:51Z\",\"number\":1,\"state\":\"closed\"}",
+ "owner_gated_untouched": [
+  "merges (seat=0)",
+  "secret_flips",
+  "branch_protection",
+  "nemotron_rung3",
+  "spend_$0",
+  "a11oy_freeze",
+  "frontier_fire"
+ ],
+ "fail_closed": true,
+ "files": {
+  "ops55_v22s_edge.json": {
+   "bytes": 330,
+   "blob_sha1_pushed": "5cc07f1558923c7e849c3b684b0fab6f4487bbce",
+   "sha256": "f1b4da416023c841676a5a52cbe7c3bd1100b3ed1e646f83744c51096640d7a9"
+  },
+  "ops55_v22s_kimi_health.json": {
+   "bytes": 277,
+   "blob_sha1_pushed": "e16e70475aa998234cb0df796e68a552007c7822",
+   "sha256": "909d8f7d91b67adc2ade9c12f76f5d7a26fc354296ce321b7252f9a3a0eb2e98"
+  },
+  "ops55_v22s_nemo_out.json": {
+   "bytes": 2098,
+   "blob_sha1_pushed": "015d8257aae36a3319a907dab27bced5ee3a8226",
+   "sha256": "2dcac5de28944fd393b1ad9c608f2ed5d90a4573abf47ee03032fcc502692c7d"
+  },
+  "ops55_v22s_probes.json": {
+   "bytes": 1313,
+   "blob_sha1_pushed": "e9a780ddd439aaad517394ba78659acffaff88a3",
+   "sha256": "0e48a432ace5cf4dd2cf9f989e7a99bb1922cd6661039c383660f27fd62cce82"
+  },
+  "ops55_v22s_shell.log": {
+   "bytes": 1133,
+   "blob_sha1_pushed": "d33db37f9edabf7b937229a891f221e5e54addca",
+   "sha256": "8d66431892b206eb42b95342cd06a1a727ea119c0bef059ecfef6ba657631ba8"
+  },
+  "ops55_v22s_wf.json": {
+   "bytes": 2194,
+   "blob_sha1_pushed": "72dc16ff60cb306e6cfe47b808748cd81600621a",
+   "sha256": "fcc79520e7f15f0e66ec4da22988e09c05bd581c1bab841a36d902df6e605aff"
+  },
+  "ops55_v22s_run.log": {
+   "bytes": 1091,
+   "blob_sha1_pushed": "016a033a0716ef69611825d1407487a09d72e9bf",
+   "sha256": "7e97d4f8eb30baf9789e81cdf42769a937b119c1ec5c9a3ed81fafa687b99ef4"
+  }
+ }
+}
