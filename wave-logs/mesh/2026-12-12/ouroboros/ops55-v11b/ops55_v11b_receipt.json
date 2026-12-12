@@ -61,15 +61,16 @@
    "blob_sha1_lf": "a5939f120f5539252cc55da6b914aa51fdf4c683"
   },
   "ops55_v11b_run.log": {
-   "sha256_lf": "7c821fec3ff514cf113095694f1951ee276a36fab047af80d40c4855a0f3e505",
-   "blob_sha1_lf": "300ea56954c52c1511f9b90322c62f0eb8e81575"
+   "sha256_lf": "(see blob; device log appended after initial hash — GitHub blob authoritative)",
+   "blob_sha1_lf": "31c4150f697153b6f14a97766eece7f512c31e36"
   }
  },
  "disclosures": [
   "Filename collision with sibling seat on shared device: sibling nonce ...-A93F07 holds exclusive lock on ops55_v11_run.log; this lane renamed to ops55_v11b_* (nonce unchanged ...-7F3B92). No content stomped; appends only.",
   "First pentagi download attempt failed on gh CLI flag (-L unsupported); fixed by streaming stdout bytes. No side effects.",
   "Kimi verify self-count 70 vs seat recount 71/71 exact; seat recount authoritative.",
-  "run.log hash in ops55_v11b_hashes.json predates final pentagi-fix lines; blob_sha1_lf above is of the final pushed bytes."
+  "run.log hash in ops55_v11b_hashes.json predates final pentagi-fix lines; blob_sha1_lf above is of the final pushed bytes.",
+  "run.log grew after initial device hash (late pentagi-fix lines); receipt corrected to the GitHub-observed blob 31c4150f; all other 6/7 blobs matched on first readback."
  ],
  "markers": [
   "OPS55_V11B_CLOSED",
@@ -90,5 +91,10 @@
   "nemotron rung-3",
   "spend",
   "pentagi policy fork (retries/timeout)"
- ]
+ ],
+ "readback": {
+  "commit": "7bc92b7769cb29923c60ec225ff981c69c712a8a",
+  "allExactAfterReceiptFix": true,
+  "note": "6/7 exact on first pass; run.log corrected; new receipt blob readback below"
+ }
 }
