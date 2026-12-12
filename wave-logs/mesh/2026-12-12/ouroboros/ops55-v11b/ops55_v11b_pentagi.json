@@ -1,0 +1,15 @@
+{
+ "nonce": "SZL-KIMI-OPS55-V11-20261212-7F3B92",
+ "ok": true,
+ "artifactId": "16483156470",
+ "zipNames": [
+  "flows-live-panels-live-pan-fe8eb-anel-picks-up-its-own-frame-mock-chromium/error-context.md",
+  "flows-live-panels-live-pan-fe8eb-anel-picks-up-its-own-frame-mock-chromium/test-failed-1.png",
+  "flows-live-panels-live-pan-fe8eb-anel-picks-up-its-own-frame-mock-chromium/trace.zip",
+  "flows-live-panels-live-pan-fe8eb-anel-picks-up-its-own-frame-mock-chromium/video.webm",
+  "results.json"
+ ],
+ "errorContextBytes": 8174,
+ "errorContextSha256": "c0ed380ed4b921495528cf617c56753aabce64471478b25ccd052d85004e2049",
+ "redacted": true
+}

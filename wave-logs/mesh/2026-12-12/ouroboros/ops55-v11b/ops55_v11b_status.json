@@ -1,0 +1,34 @@
+{
+ "nonce": "SZL-KIMI-OPS55-V11-20261212-7F3B92",
+ "phases": {
+  "pentagi": {
+   "ok": false,
+   "reason": "FileNotFoundError(2, 'No such file or directory')"
+  },
+  "kimi_codegen": {
+   "done_reason": "stop",
+   "len": 6050,
+   "echo_ok": true
+  },
+  "kimi_verify": {
+   "done_reason": "stop",
+   "echo_ok": true,
+   "verdict": "PASS"
+  },
+  "hashes": {
+   "ops55_kimi_out_v11b.json": {
+    "sha256": "60ee2b3645abce1b063a5be5defa932bd2bd855a731687edf5637951c0921a29",
+    "bytes": 6793
+   },
+   "ops55_kimi_out_v11b_verify.json": {
+    "sha256": "0d0861ebfbed24f666eca7c78b50b99d09d1f1874910bba4d7503a2529ae5540",
+    "bytes": 243
+   },
+   "ops55_v11b_run.log": {
+    "sha256": "9d05debd9dce690bff90c2e07aa72723b603c4d30e10ae358473c01e1b8a92fa",
+    "bytes": 601
+   }
+  }
+ },
+ "done": true
+}

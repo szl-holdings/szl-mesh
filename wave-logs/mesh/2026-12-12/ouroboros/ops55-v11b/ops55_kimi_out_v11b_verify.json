@@ -1,0 +1,12 @@
+{
+ "nonce": "SZL-KIMI-OPS55-V11-20261212-7F3B92",
+ "done_reason": "stop",
+ "echo_ok": true,
+ "verify": {
+  "nonce": "SZL-KIMI-OPS55-V11-20261212-7F3B92",
+  "covered": 70,
+  "missing": [],
+  "duplicates": [],
+  "verdict": "PASS"
+ }
+}

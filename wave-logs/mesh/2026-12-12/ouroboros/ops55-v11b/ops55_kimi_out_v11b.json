@@ -1,0 +1,101 @@
+{
+ "nonce": "SZL-KIMI-OPS55-V11-20261212-7F3B92",
+ "done_reason": "stop",
+ "echo_ok": true,
+ "plan": {
+  "nonce": "SZL-KIMI-OPS55-V11-20261212-7F3B92",
+  "template": "# Security Policy\n\n## Supported Versions\nSecurity fixes are applied to the default branch and the latest published release, when releases exist. Older branches and deployments are unsupported unless an owner documents otherwise below.\n\n| Version | Supported |\n| --- | --- |\n| Default branch | Yes |\n| Latest release | Yes |\n| Older releases | No |\n\n## Reporting a Vulnerability\nDo not open a public issue or pull request for a suspected vulnerability. Use GitHub private vulnerability reporting for this repository. If that feature is unavailable, contact the SZL security maintainers through the organization's approved private security channel and include the repository name, affected commit or release, impact, reproduction steps, and any suggested mitigation. Do not include secrets, personal data, or proprietary datasets in public reports.\n\nWe aim to acknowledge reports within 3 business days, provide an initial triage within 7 business days, and coordinate remediation and disclosure with the reporter. Timelines may vary with severity and exploitation risk. Please allow coordinated disclosure before publishing details.\n\n## Scope\nIn scope: source code, dependencies, build and release workflows, deployment configuration, authentication and authorization, cryptographic or provenance verification, generated artifacts, and security-relevant documentation in this repository. Out of scope: social engineering, physical attacks, denial of service against shared production services, and issues requiring an already-compromised maintainer account, unless they demonstrate a new repository-controlled weakness.\n\n## Handling Expectations\nUse least-privilege credentials, never commit secrets, pin third-party workflow actions and dependencies where practical, require review for security-sensitive changes, and preserve relevant logs and evidence. Security fixes should include regression tests when feasible. Repository owners must record exceptions and compensating controls in a non-sensitive maintainer note.\n\n## Contacts and Ownership\nThe repository maintainers and SZL security organization jointly own triage. This file does not replace incident-response, legal, customer-notification, or responsible-disclosure obligations.",
+  "batches": [
+   {
+    "batch": 1,
+    "repos": [
+     "counsel-assurance",
+     "szl-lineage-ledger",
+     "szl-carbon-pnl",
+     "szl-cyber-shield",
+     "szl-infra-warden",
+     "estate-receipt-kernel",
+     "szl-adversarial-arena",
+     "terra",
+     "szl-cosmos",
+     "szl-receipt-constellation",
+     "szl-bench-suite",
+     "puriq-markets",
+     "prove-it",
+     "szl-forge-lab",
+     "oac-system-health-lab",
+     "szl-energy-ledger",
+     "newton-trust-upgrade",
+     "governed-receipt-verifier",
+     "governed-agent-bench",
+     "llm-router-live",
+     "estate-gardener",
+     "finance",
+     "eternal-auditor",
+     "szl-receipts-chain",
+     "szl-chief-engineer",
+     "truth-router",
+     "terra-assurance",
+     "szl-router-control",
+     "szl-foundation-confirmation",
+     "immune-lattice",
+     "receipt-chain-live",
+     "szl-provctl-live",
+     "fail-closed-governed-ai-services",
+     "cosmos",
+     "evidence-typed-formula-governance",
+     "a-11-oy.github.io",
+     "szl-kernels-live",
+     "szl-formula-ledger",
+     "szl-telemetry"
+    ],
+    "rationale": "First-wave exposure cohort: public-facing assurance, finance, governance, infrastructure, live-service, router, receipt-chain, telemetry, and website repositories should be treated as potentially workflow-bearing and contribution-active until per-repository metadata confirms otherwise. Validate public visibility, workflow count, and open PR count before scheduling; actively exploited or internet-facing services may be pulled forward."
+   },
+   {
+    "batch": 2,
+    "repos": [
+     "szl-model-inference-lab",
+     "szl-constellation-staging",
+     "szl-research-council",
+     "szl-science-gate-studio",
+     "szl-dream-architect",
+     "szl-armor",
+     "training-ledger-explorer",
+     "szl-solvability-margins",
+     "szl-scientific-ml-curriculum",
+     "szl-cram-demo",
+     "szl-provenance-pitch",
+     "szl-marketing",
+     "szl-frontier-deck",
+     "measured-honesty-census",
+     "khipu-yachay",
+     "khipu-proof-loom",
+     "khipu-playground",
+     "lyte",
+     "foundation-confirmation-v2",
+     "estate-holo",
+     "abstention-receipt-wall",
+     "living-anatomy",
+     "szl-energy-hologram",
+     "frontier-showcase",
+     "szl-brand-campaign",
+     "szl-marketing-1-1",
+     "lambda-gate-holo",
+     "governed-norm-holo",
+     "energy-attest-holo",
+     "khipu-pages",
+     "szl-experiments"
+    ],
+    "rationale": "Second-wave exposure cohort for remaining research, curriculum, demonstration, visualization, campaign, playground, and experimental repositories after higher-consequence public service and assurance surfaces. Confirm visibility and automation status during rollout; move any repository with workflows and open PRs into the first-wave scheduling lane rather than waiting for its nominal batch."
+   },
+   {
+    "batch": 3,
+    "repos": [
+     "szl-pref-arena-private"
+    ],
+    "rationale": "Private-repository tail under the required ordering rule. The explicit private suffix makes this the only repository that can be assigned confidently to the private wave from names alone. Recheck visibility immediately before rollout: if it is public and has workflows and open PRs, promote it to batch 1; if public without that activity, schedule it with batch 2. Private status lowers external exposure but does not remove insider, CI, dependency, or secret-handling risk."
+   }
+  ],
+  "orderingRule": "Apply exposure priority in this order: (1) public repositories with at least one workflow and at least one open PR, (2) public repositories without workflows, including public workflow-bearing repositories with no open PRs as a fallback after the first group, and (3) private repositories. Because the input supplies only org-wide totals and no per-repository visibility, workflow, PR, production, or severity metadata, the batches are a conservative name-based provisional allocation, not a claim that each listed repository has those attributes. Before execution, derive each repository's exact lane from current GitHub metadata and re-sort within waves by internet-facing production use, sensitive data or credentials, privileged CI/release permissions, open security issues, and exploitable findings; keep every repository exactly once."
+ }
+}

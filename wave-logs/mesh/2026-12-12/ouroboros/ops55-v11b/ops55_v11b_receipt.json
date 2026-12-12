@@ -1,0 +1,94 @@
+{
+ "lap": "OPS55-V11B",
+ "nonce": "SZL-KIMI-OPS55-V11-20261212-7F3B92",
+ "closedUtc": "2026-12-12T03:35Z",
+ "rail": "dc_e8b5 betterwithage 0db48ea2-42bb-4903-be97-0244dd293851 Online",
+ "workhorse": "kimi-k3.1-pro:cloud via ollama 127.0.0.1:11434 think:false num_predict 32768/4096",
+ "phases": {
+  "kimi_codegen": {
+   "done_reason": "stop",
+   "len": 6050,
+   "echo_ok": true,
+   "task": "SECURITY.md rollout plan for 71 noSecurityMd repos from ops55_v10_gaps.json"
+  },
+  "kimi_verify": {
+   "done_reason": "stop",
+   "echo_ok": true,
+   "verdict_kimi": "PASS",
+   "note": "kimi reported covered=70 but missing=[] duplicates=[]; seat-side independent recount = 71/71 exact"
+  },
+  "seat_coverage_check": {
+   "required": 71,
+   "inPlan": 71,
+   "unique": 71,
+   "missingFromPlan": 0,
+   "duplicates": 0,
+   "extra": 0,
+   "batchSizes": [
+    39,
+    31,
+    1
+   ]
+  },
+  "pentagi_owed_artifact": {
+   "run": 48703842817,
+   "artifactId": "16483156470",
+   "ok": true,
+   "errorContextBytes": 8174,
+   "redacted": true,
+   "finding": "NEVER-FRAME not late-frame: getByText('E2E Task Alpha (revised)') element(s) not found after 5000ms; Tasks panel still shows original title 'E2E Task Alpha' + 'E2E Streamed Task' Running/waiting-for-subtasks. Settles SGAA owed item: retitle frame never rendered in panel."
+  }
+ },
+ "files": {
+  "ops55_kimi_out_v11b.json": {
+   "sha256_lf": "e3a81efb6e8661e3faf32f3945705f0fe6fed78395ed96f5bdf7a5c6f236894f",
+   "blob_sha1_lf": "571af2c5b2a4fca7eb5e365ea0fcf4e148d1695f"
+  },
+  "ops55_kimi_out_v11b_verify.json": {
+   "sha256_lf": "168b3b4641c4b3ff2d5eeba7661990cd951f976cd4dcdbb598aa05368298988f",
+   "blob_sha1_lf": "57db316951f4dbc67dec9e58453ccda8526fb23b"
+  },
+  "ops55_v11b_pentagi.json": {
+   "sha256_lf": "2e649dd9fe454ca4dc1054261d6aba91c8e6bcdce38fd39dfb92fd53761a2c44",
+   "blob_sha1_lf": "0511d445214b502c6d1ec86a8b267941b85a3791"
+  },
+  "ops55_v11b_pentagi_error_context.md": {
+   "sha256_lf": "c0ed380ed4b921495528cf617c56753aabce64471478b25ccd052d85004e2049",
+   "blob_sha1_lf": "18012ff665a2d6bd59fd80db32cd024681463c1d"
+  },
+  "ops55_v11b_status.json": {
+   "sha256_lf": "15e29f57cf1d3420e9341878b3af62a55e4f95c9cb59f6d70a14ccc72387e045",
+   "blob_sha1_lf": "a5939f120f5539252cc55da6b914aa51fdf4c683"
+  },
+  "ops55_v11b_run.log": {
+   "sha256_lf": "7c821fec3ff514cf113095694f1951ee276a36fab047af80d40c4855a0f3e505",
+   "blob_sha1_lf": "300ea56954c52c1511f9b90322c62f0eb8e81575"
+  }
+ },
+ "disclosures": [
+  "Filename collision with sibling seat on shared device: sibling nonce ...-A93F07 holds exclusive lock on ops55_v11_run.log; this lane renamed to ops55_v11b_* (nonce unchanged ...-7F3B92). No content stomped; appends only.",
+  "First pentagi download attempt failed on gh CLI flag (-L unsupported); fixed by streaming stdout bytes. No side effects.",
+  "Kimi verify self-count 70 vs seat recount 71/71 exact; seat recount authoritative.",
+  "run.log hash in ops55_v11b_hashes.json predates final pentagi-fix lines; blob_sha1_lf above is of the final pushed bytes."
+ ],
+ "markers": [
+  "OPS55_V11B_CLOSED",
+  "NONCE_7F3B92_ECHO_OK",
+  "KIMI_VERIFY_PASS_71_71_EXACT",
+  "PENTAGI_NEVER_FRAME_EVIDENCE",
+  "READ_ONLY",
+  "ZERO_STOMP",
+  "NO_MERGE",
+  "NO_SECRETS",
+  "NO_SPEND",
+  "RECEIPTS_BEFORE_LEDGER"
+ ],
+ "owner_gated_untouched": [
+  "merges",
+  "secret flips",
+  "branch protection",
+  "nemotron rung-3",
+  "spend",
+  "pentagi policy fork (retries/timeout)"
+ ]
+}
