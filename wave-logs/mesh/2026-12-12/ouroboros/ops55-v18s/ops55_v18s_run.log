@@ -1,0 +1,6 @@
+15:08:40 v18s start
+15:08:46 v18s health done
+15:09:50 v18s verify start
+15:09:50 kimi_nonce SZL-KIMI-OPS55-V18-20261212-287F68 nemo_nonce SZL-NEMO-OPS55-V18-20261212-7EBC07
+15:10:58 kimi done len=0 err=<HTTPError 502: 'Bad Gateway'> echo=False
+15:11:34 nemo done len=0 err=<HTTPError 502: 'Bad Gateway'> echo=False
