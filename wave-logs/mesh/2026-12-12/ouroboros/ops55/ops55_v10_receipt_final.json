@@ -1,0 +1,22 @@
+{
+  "schema": "szl.ops-receipt/v1",
+  "op": "OPS55-V10-FINAL",
+  "nonce": "SZL-KIMI-OPS55-V10-20261212-5A9C31",
+  "nonce_echo_ok": true,
+  "seat": "Vibe seat (stephenlutar2-hash); device betterwithage 0db48ea2-42bb-4903-be97-0244dd293851",
+  "utc": "2026-12-12T02:50Z",
+  "owner_order": "execute desktop commander in and handle it all now",
+  "result": "rail Online; census 257 repos (34 priv/223 pub), 224 protected / 33 unprotected, 186 SECURITY.md / 71 missing, 34 open PRs, 343 open issues, 2463 workflows; Kimi Pro codegen 18149 chars + verify both nonce-echo OK (verify: totals consistent, no anomalies); Kimi-authored remediation runbook committed; delta vs v9: protected +49, openPRs -12 (sibling seats)",
+  "artifacts_commit": "4a0df661cd42fa1e158d98e1a1e1b24fee263c43",
+  "committed_sha256_readback_verified": {
+    "ops55_v10_gh_full.json": "7d9c91eb9af859a078f549a3682ef2619ab7d4d92d2ff626ec271a1af359172d",
+    "ops55_v10_gaps.json": "136f2bd21e4b83da32b061e37b470f682bf68f43592d8787a5b07b229e52b8f1",
+    "ops55_v10_health.json": "15dcc469ed8cfa68f69dbb90f39d9e2facf91dde3842479838d4ba09fd443bf8",
+    "ops55_kimi_out_v10.json": "0d634deb7a67aa41a7294a6282290d792c494567f9e73be74b23e167798380d4",
+    "ops55_kimi_out_v10_verify.json": "c52b4f029822e0dbf2f392a2ea6e9293e6101b91d84b4422776b36a3e5803269",
+    "ops55_v10_receipt.json": "d2d481e05503cc13f9496c73ef653ec64b1409240062157cd25211b707b7ab5e"
+  },
+  "note": "committed blobs LF-normalized vs device CRLF; committed hashes verified by on-device download from raw.githubusercontent at artifacts_commit",
+  "gates": "READ_ONLY ZERO_STOMP NO_MERGE NO_SPEND secrets-redacted owner-gated untouched RECEIPTS_BEFORE_LEDGER",
+  "publish_path": "szl-holdings/szl-mesh wave-logs/mesh/2026-12-12/ouroboros/ops55/"
+}
