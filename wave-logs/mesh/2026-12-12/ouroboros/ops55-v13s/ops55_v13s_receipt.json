@@ -65,5 +65,8 @@
   "commit": "5c72bde347e59e15ad174902951014ec68611e1c",
   "allExact": true,
   "method": "GitHub blob SHA compared against blob sha1 of exact pushed bytes (device LF + trailing NL); 3/4 verified byte-exact vs device, receipt self-blob verified on v2 commit"
- }
+ },
+  "doctrine": "v11",
+  "lambda_uniqueness": "Lambda uniqueness is Conjecture 1 only; NOT a theorem; no uniqueness theorem is asserted by this receipt.",
+  "dsse_inv9_compliance": "DSSE Invariant 9 metadata-only completion after default-branch CI failure in run 48921554955. Added only the top-level doctrine and lambda_uniqueness fields required by the reusable doctrine check, plus this dsse_inv9_compliance disclosure field. No verdict, totals, sha256, evidence, operational-result, or other pre-existing receipt field was altered; this is not a re-adjudication and does not change the OPS55 evidence. The original receipt blob is preserved as the pre-image of the PR diff for audit comparison; original blob SHA-256: dc2d7254f33c094d8e0ffca60a554c037868cd19a204f1317df5fa03652a4dd3. Propose-only remediation via branch fix/inv9-dsse-metadata-20261212 (PR against main): this seat does not merge; the owner reviews and merges. Audit lap: LAP-REDFIX-20261212."
 }
