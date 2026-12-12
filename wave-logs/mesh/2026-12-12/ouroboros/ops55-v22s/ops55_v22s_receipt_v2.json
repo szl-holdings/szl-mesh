@@ -1,0 +1,18 @@
+{
+ "lap": "OPS55-V22S",
+ "kind": "receipt_v2_correction",
+ "date": "2026-12-12",
+ "note": "run.log self-referential; GitHub-observed blob authoritative. Readback 9/9: 8 connector EXACT, shell.log via contents-API sha d33db37f9edabf7b937229a891f221e5e54addca EXACT, run.log = github-observed below.",
+ "run_log": {
+  "hashes_entry_blob": "016a033a0716ef69611825d1407487a09d72e9bf",
+  "github_observed_blob": "a1be4515404445c5e4f7e9e7a033cc7d82efac9c",
+  "selfref_expected": true
+ },
+ "commit_v1": "d09e8514f5fd78bb8545ff3e578ae88b7676b2a0",
+ "key_findings": {
+  "nedo_pr1": "MERGED by owner 2026-12-12T15:57:51Z; main SECURITY.md blob b7d332550cc9aee5615e151c239ea27f8424b53c == PR branch blob (exact content merged); org open SECURITY.md PRs = 0",
+  "probes": "5/7 HTTP 200 (lyte, a11oy space, a-11-oy.com health, inference health, szl-portal.pages.dev); szlholdings.com SSL-EOF from device python (Edge loaded it; site repo workflows green); inventory worker 404",
+  "workflows": "0 red in last 8 runs on szl-mesh, szlholdings.com, szl-nedo, szl-repo-template",
+  "edge_browser": "msedge launched on device, 62 procs, estate URLs opened"
+ }
+}
