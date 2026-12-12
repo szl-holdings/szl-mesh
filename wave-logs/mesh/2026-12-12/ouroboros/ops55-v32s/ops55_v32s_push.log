@@ -1,0 +1,10 @@
+head e90b24c58cc5c8e9ecf6fe7b420ba45f89cc8083
+base_tree 264e1df12970445a86e615eb1abb6944c54b633e
+blob ops55_v32s_addendum.md exact=True 1ac1999cdfdf
+blob ops55_v32s_probe.log exact=True 6d11aa3151eb
+blob ops55_v32s_box_run.log exact=True 47c1cd4d11e0
+blob ops55_v32s_verify_results.json exact=True f21540f97712
+blob ops55_v32s_manifest.json exact=True 280106640035
+blob ops55_v32s_box_main.sh exact=True 987fcdedf8de
+blob ops55_v32s_pack.py exact=True 18974a1e57d1
+blob ops55_v32s_hashes.json exact=True 01b58390b093

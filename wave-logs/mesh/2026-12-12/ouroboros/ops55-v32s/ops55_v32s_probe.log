@@ -1,0 +1,4 @@
+v32s probe 2026-12-12 ~21:43Z (seat-side via github_app)
+szl-mesh HEAD e90b24c58cc5c8e9ecf6fe7b420ba45f89cc8083 "LAP214b idle-node joule ledger: energy per TFLOP, per GiB, per token" (sibling push after V31S v2 def16789)
+PR165 state=open merged=false (owner-gated; seat merges 0)
+blackwell at v32s chain-verify: 67,857 MiB free, 48% util (GREEN vs 61,440 floor)
