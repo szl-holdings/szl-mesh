@@ -1,0 +1,13 @@
+{
+ "lap": "OPS55-V21S",
+ "kind": "receipt_v2_correction",
+ "date": "2026-12-12",
+ "note": "run.log self-referential; GitHub-observed blob SHA authoritative. All 11 pushed files verified: 9/11 connector readback EXACT, count.txt + newrepos.json via contents-API sha EXACT(prefix), run.log = github-observed below.",
+ "run_log": {
+  "hashes_entry_blob": "5225b7a29a0700701c83d45d79865635034a1a76",
+  "github_observed_blob": "1526d24552583a43a3a5279f4940422a556c3d15",
+  "selfref_expected": true
+ },
+ "commit_v1": "111e78ecd5f80e8d4e4e9aaf28214c72bc95642a",
+ "readback": "11/11 confirmed on szl-mesh main"
+}
