@@ -1,0 +1,17 @@
+04:30:40 === v13s start nonce=SZL-KIMI-OPS55-V13-20261212-B64C07 remain=32
+04:30:48 chunk 0 len=18569 echo=True keys=8 good=True
+04:31:03 chunk 1 len=24698 echo=False keys=0 good=False
+04:31:11 chunk 2 len=18497 echo=True keys=8 good=True
+04:31:19 chunk 3 len=18489 echo=True keys=8 good=True
+04:31:19 v13s done ok=3/4 present=24 verify={"required": 32, "present": 24, "unique": 24, "chunksOk": 3}
+04:31:19 === v13s done ===
+04:31:44 retry g0 a0 len=9265 echo=True good=True
+04:31:49 retry g1 a0 len=9283 echo=True good=True
+04:31:49 v13s-final present=31 missing=['szl-scientific-ml-curriculum'] chunksOk=5
+04:31:49 === v13s done ===
+04:32:19 retry-single len=4836 echo=False good=False
+04:32:19 v13s-final present=31 missing=['szl-scientific-ml-curriculum']
+04:32:19 === v13s done ===
+04:32:50 retry3 a0 len=2424 echo=True good=True
+04:32:50 v13s-final present=32 missing=[]
+04:32:50 === v13s done ===

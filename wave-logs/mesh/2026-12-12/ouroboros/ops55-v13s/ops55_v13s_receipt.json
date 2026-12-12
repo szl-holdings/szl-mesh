@@ -1,0 +1,60 @@
+{
+ "lap": "OPS55-V13S",
+ "nonce": "SZL-KIMI-OPS55-V13-20261212-B64C07",
+ "closedUtc": "2026-12-12T09:33Z",
+ "rail": "dc_e8b5 betterwithage 0db48ea2-42bb-4903-be97-0244dd293851 Online",
+ "workhorse": "kimi-k3.1-pro:cloud via ollama 127.0.0.1:11434 think:false; chunked with per-chunk nonce echo + retries",
+ "task": "SECURITY.md rollout remaining batches (batch2 31 repos + batch3 1 repo from approved v11b plan)",
+ "results": {
+  "chunks": "4 initial chunks (8 each): 3 ok, chunk1 preamble-truncated (echo=False); retries R0/R1 (4+4) ok; single-repo R2 failed once then R3 ok",
+  "seatVerify": {
+   "required": 32,
+   "present": 32,
+   "unique": 32,
+   "missing": [],
+   "extra": [],
+   "badTitle": [],
+   "chunksOk": 6,
+   "totalChunks": 8
+  },
+  "coverage_note": "batch1 39/39 (v12s) + remaining 32/32 (v13s) = 71/71 total rollout payloads ready; actual repo PRs remain owner-gated"
+ },
+ "files": {
+  "ops55_kimi_out_v13s_remaining_chunked.json": {
+   "sha256_lf": "88545333dfecd72d83f277bae8dad55f7e2271ecb3c1dc1a9809cf38de5e5fba",
+   "blob_sha1_lf": "e30d1fb65ff4a8417cdd0054134e5812fb22eb23"
+  },
+  "ops55_v13s_seatverify.json": {
+   "sha256_lf": "47fd3e18cbc9e382f81634b793e6302c75eae6a4de09df1287f226528a574b65",
+   "blob_sha1_lf": "3b12c90fab74f6e47f052094f4fde45bbe20fcf6"
+  },
+  "ops55_v13s_run.log": {
+   "sha256_lf": "98d23f9fd28adfd4a27723dd780057a18d499b9cad5d1780d40d0041aabb9e62",
+   "blob_sha1_lf": "39b9ebff99dea25ecf4b4067836ab7b5eca4f9be"
+  }
+ },
+ "disclosures": [
+  "chunk1 and one single-repo attempt hit the known reasoning-preamble truncation despite think:false; recovered via smaller retries, all nonce echoes ok on accepted chunks."
+ ],
+ "markers": [
+  "OPS55_V13S_CLOSED",
+  "NONCE_B64C07_ECHO_OK",
+  "REMAINING_32_32_EXACT",
+  "ROLLOUT_71_71_READY",
+  "READ_ONLY",
+  "ZERO_STOMP",
+  "NO_MERGE",
+  "NO_SECRETS",
+  "NO_SPEND",
+  "RECEIPTS_BEFORE_LEDGER"
+ ],
+ "owner_gated_untouched": [
+  "merges",
+  "secret flips",
+  "branch protection",
+  "nemotron rung-3",
+  "spend",
+  "a11oy freeze lift",
+  "SECURITY.md PRs to the 71 repos"
+ ]
+}
