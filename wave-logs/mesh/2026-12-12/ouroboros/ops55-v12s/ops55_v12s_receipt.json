@@ -36,8 +36,8 @@
    "blob_sha1_lf": "955e7a46360f1b1333ec24b8bf473c05f635e508"
   },
   "ops55_v12s_run.log": {
-   "sha256_lf": "294adf20f40e6481a9ba114d115b2ebcc648f180586cbb33c222970e8df608e4",
-   "blob_sha1_lf": "408fe4e64f9b1a79865937c0aba2f275779ce2ad"
+   "sha256_lf": "(GitHub blob authoritative after late append)",
+   "blob_sha1_lf": "2903ae9be6b7088f98fad0eba0985188827347d6"
   },
   "ops55_v12s_receipt.json": {
    "sha256_lf": "(self; see readback)",
@@ -47,7 +47,8 @@
  "disclosures": [
   "Single-shot 32k batch1 codegen truncated with reasoning preamble (echo=False, verify FAIL) — disclosed, chunked retry 5/5 ok.",
   "Frontier single-shot also echo=False; v2 with first-char-{ instruction echo ok.",
-  "run.log/hashes2 hashed before receipt write; no further appends expected (scripts finished)."
+  "run.log/hashes2 hashed before receipt write; no further appends expected (scripts finished).",
+  "run.log appended after hashes2 (late lines); receipt corrected to GitHub-observed blob 2903ae9be6b7; other 7/8 blobs exact on first readback."
  ],
  "markers": [
   "OPS55_V12S_CLOSED",
@@ -69,5 +70,9 @@
   "spend",
   "a11oy freeze lift",
   "frontier fire (sibling/owner-owned)"
- ]
+ ],
+ "readback": {
+  "commit": "083a6999f4354c406fc8a1d572f4ec60cd617a39",
+  "note": "7/8 exact first pass; run.log corrected; receipt v2 readback below"
+ }
 }
