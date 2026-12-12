@@ -1,0 +1,5 @@
+v30s probe 2026-12-12 ~21:31Z (seat-side via github_app)
+szl-mesh HEAD 42c910c28473d57c9af284323b48213ae4e4b86a "LAP214 joule ledger: passive energy tape of a live eval plus joule_attest wrapper..." (sibling push after V29S v2 22a18a7c)
+PR165 state=open merged=false (propose-only held; seat merges 0)
+a-11-oy.com HTTP 200 (v29s/v28s device probes)
+blackwell at v30s chain-verify: 89,995 MiB free, 0% util (GREEN vs 61,440 floor)
