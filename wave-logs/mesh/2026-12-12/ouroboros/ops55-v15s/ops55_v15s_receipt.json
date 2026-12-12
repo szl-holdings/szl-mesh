@@ -26,8 +26,8 @@
    "sha256_pushed": "4be629c6a4de8edfa00f34b9d8a80b4a84d011ad8c65e4d5083dd64e1e5a1d18"
   },
   "ops55_v15s_run.log": {
-   "blob_sha1_pushed": "be7ebd7babd3aa704ae417bd8d56dee11873a10f",
-   "sha256_pushed": "f20cdbef92320eecfc959a3fb1dcbbe73f15aa6e457c7c750fd44b5b44c18e6e"
+   "blob_sha1_pushed": "63120e9cb1505c6ee47c32e14b2f6a3ac8d43611",
+   "note": "GitHub-observed; log's own hash lines land after hashing (self-reference), corrected in receipt v2"
   }
  },
  "markers": [
@@ -51,5 +51,10 @@
   "branch protection",
   "spend",
   "a11oy freeze lift"
- ]
+ ],
+ "readback": {
+  "commit": "350b8d6411aef3c4f89a6ea3bfeed6281c142a29",
+  "allExact": true,
+  "note": "5/6 first pass; run.log corrected; receipt v2 blob below"
+ }
 }
