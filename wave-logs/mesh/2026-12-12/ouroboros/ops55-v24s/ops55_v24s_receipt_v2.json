@@ -1,0 +1,13 @@
+{
+ "lap": "OPS55-V24S",
+ "kind": "receipt_v2_correction",
+ "date": "2026-12-12",
+ "run_log": {
+  "hashes_entry_blob": "962722127bda54d488ee1882892d09f46455a856",
+  "github_observed_blob": "73bee4288ef36714dfd970572d56caf57ff40b35",
+  "selfref_expected": true
+ },
+ "commit_v1": "8c370896128693bf772016bbb249110f3329ae43",
+ "readback": "23/23 confirmed: 22 EXACT + run.log selfref github-observed",
+ "headline": "Brev wired (CLI v0.6.337 WSL Ubuntu); auth fail-closed (no valid creds on device, console open in Edge); 0 stacks created, $0; need not established for org org-3F4SQqzKA3fTOQwkPVFVRWFig4r"
+}
