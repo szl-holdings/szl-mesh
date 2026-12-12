@@ -1,0 +1,71 @@
+{
+ "schema": "szl.joule-pack/1",
+ "lap": "LAP214",
+ "generated_utc": "2026-12-12T21:21:57Z",
+ "host": "brev-zaguxuqbem",
+ "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+ "files": [
+  {
+   "name": "tape.jsonl",
+   "present": true,
+   "bytes": 26286,
+   "sha256": "sha256:1cb90b0d5e1b347c4f42d3965c916d094ca06cea5117f12b6373baf1984f1425"
+  },
+  {
+   "name": "tape_summary.json",
+   "present": true,
+   "bytes": 677,
+   "sha256": "sha256:2602aae7a792101d29ddef7828d740cdecd784719e9134b39d48b71f085ceddc"
+  },
+  {
+   "name": "attribution.txt",
+   "present": true,
+   "bytes": 1068,
+   "sha256": "sha256:1b8873d25a343551fe5215dead609e5ebd39cc54adfa57e0edfd4fb4375a9422"
+  },
+  {
+   "name": "attest_gpu_smoke.json",
+   "present": true,
+   "bytes": 1536,
+   "sha256": "sha256:5bd783203bfa4d1a48be08c483556087153248f1c32830f82c38e7eb2a4bf750"
+  },
+  {
+   "name": "attest_gpu_smoke.child.log",
+   "present": true,
+   "bytes": 26,
+   "sha256": "sha256:8439199a4d86abae61d0168a3d1b7eea5fd6191f0c351a85b4de6a62c8aed92c"
+  },
+  {
+   "name": "joule_attest.py",
+   "present": true,
+   "bytes": 8957,
+   "sha256": "sha256:d26f5f34f2f12e776bef0a6b3165bb4260093a78ec94f56b492cf82256af3a09"
+  },
+  {
+   "name": "lap214_power_tape.py",
+   "present": true,
+   "bytes": 3837,
+   "sha256": "sha256:beac59e968d3aa1df5d8ac4222435c1030fa14c757926e1e762940865d158f90"
+  },
+  {
+   "name": "lap214_power_ledger.py",
+   "present": true,
+   "bytes": 13674,
+   "sha256": "sha256:f70f04240ace7563c87aedf04d6233d893545c82c08af4547bd254295dd70b4b"
+  }
+ ],
+ "headline": {
+  "tape_window_s": 299.82,
+  "tape_samples": 149,
+  "tape_mean_w": 234.15,
+  "tape_peak_w": 427.22,
+  "tape_gross_j": 70204.9,
+  "tape_gross_kwh": 0.019501,
+  "tape_node_time_usd": 0.76121,
+  "tape_mean_util_pct": 53.0,
+  "smoke_gross_j": 1180.9,
+  "smoke_net_j": 299.4,
+  "smoke_peak_w": 432.13,
+  "smoke_wall_s": 3.7908
+ }
+}

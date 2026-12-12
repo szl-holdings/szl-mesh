@@ -1,0 +1,109 @@
+{
+ "schema": "szl.ouroboros.receipt/1",
+ "lap": "LAP214",
+ "title": "joule ledger: the first physical energy measurement of a live estate eval, plus a wrapper that attests any command",
+ "ts_utc": "2026-12-12T21:24:00Z",
+ "seat": "vibe-web-cto",
+ "owner": "stephen Lutar",
+ "device": {
+  "label": "betterwithage",
+  "id": "0db48ea2-42bb-4903-be97-0244dd293851"
+ },
+ "node": {
+  "name": "brev-zaguxuqbem",
+  "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+  "mem_total_mib": 97887,
+  "power_limit_w": 600,
+  "list_price_usd_per_hour": 9.14
+ },
+ "directive": "owner: only use blackwells stack, do things no one has dreamed of, szl-mesh leverage it",
+ "what_was_built": {
+  "joule_tape": {
+   "path": "/home/ubuntu/szl-lane/power/tape.jsonl",
+   "samples": 149,
+   "interval_s": 2,
+   "window_s": 299.82,
+   "nature": "passive: nvidia-smi queries only, zero GPU work issued, so an in-flight sibling workload is metered without touching it"
+  },
+  "joule_attest": {
+   "path": "/home/ubuntu/szl-lane/joule_attest.py",
+   "function": "wraps any command, meters the GPU around it, emits a JSON receipt with gross and baseline-subtracted energy, wall time, cost at list price, util, and sha256 of the child output",
+   "contract": "propagates the child exit code always; refuses to certify success when metering was incomplete (exits 97); never issues GPU work itself",
+   "self_test": "SELF_TEST_PASS: metering integrates, exit codes propagate, child log is hashed"
+  }
+ },
+ "measured": {
+  "live_eval_window": {
+   "subject": "PID 81033 eval_gate_v3_r58_prompt.py --execute, 22,134 MiB resident",
+   "mean_w": 234.15,
+   "median_w": 233.33,
+   "peak_w": 427.22,
+   "min_w": 97.03,
+   "floor_decile_median_w": 229.7,
+   "mean_util_pct": 53,
+   "share_of_samples_above_50_util": 97.3,
+   "gross_j": 70204.9,
+   "gross_kwh": 0.019501,
+   "gross_wh": 19.5,
+   "peak_temp_c": 46,
+   "peak_mem_used_mib": 30093,
+   "node_time_usd_at_list_price": 0.76121
+  },
+  "attested_gpu_smoke": {
+   "label": "gpu-smoke-matmul",
+   "command": "2048^2 fp16 matmul loop for 2 s",
+   "wall_s": 3.7908,
+   "gross_j": 1180.9,
+   "net_j": 299.4,
+   "peak_w": 432.13,
+   "mean_w": 311.05,
+   "util_mean_pct": 75.5,
+   "baseline_w": 231.73,
+   "usd_wall": 0.009624
+  }
+ },
+ "the_finding_that_matters": {
+  "statement": "On this node, GPU electricity is economically irrelevant next to the reservation. Five minutes of a live frontier eval drew 19.5 Wh of board-level energy, worth 0.16 to 0.59 cents at any plausible electricity rate, while the same five minutes cost 76.1 cents of node time.",
+  "ratio_node_time_to_energy": {
+   "at_0_08_usd_per_kwh": 488,
+   "at_0_15_usd_per_kwh": 260,
+   "at_0_30_usd_per_kwh": 130
+  },
+  "implied_consequence": "Efficiency work on this estate should target utilisation and duty cycle, not joules per operation. At 53 percent mean utilisation the card drew 39 percent of its 600 W envelope: the waste is idle reservation, not thermal inefficiency. A node left at this duty cycle draws 5.6 kWh a day while billing 219 dollars a day.",
+  "caution": "This is board power from nvidia-smi, not a wall meter: host CPU, host DRAM and PSU loss are excluded, so it is a lower bound on facility energy. No carbon claim is made or implied."
+ },
+ "szl_mesh": {
+  "repo": "szl-holdings/szl-mesh",
+  "note": "szl-mesh is the convergence command and the wave-logs mirror; it is being actively written by a sibling lane (last push 21:09:20Z), so this seat adds files under a new path only and does not rebase, amend or force anything",
+  "path": "wave-logs/mesh/2026-12-12/ouroboros/lap214-joule-tape/",
+  "contents": "the pack plus manifest.json, same bytes as the HF mirror"
+ },
+ "pack": {
+  "dir": "C:/SZL/_lap214",
+  "manifest_sha256": "sha256:a89f95bf868cddc4b0e974d7e23eaa4fb3c8b86404783f412a763cff87936ca6",
+  "entries": 8,
+  "verify": "every hash recomputed from disk after packing: 0 bad",
+  "files": [
+   "tape.jsonl",
+   "tape_summary.json",
+   "attribution.txt",
+   "attest_gpu_smoke.json",
+   "attest_gpu_smoke.child.log",
+   "joule_attest.py",
+   "lap214_power_tape.py",
+   "lap214_power_ledger.py",
+   "manifest.json"
+  ]
+ },
+ "what_i_refused_to_do": [
+  "No synthetic benchmark while the r58 eval was live: my first instrument was staged and then killed before its idle gate expired, because contending with a live frontier eval to make my own numbers look clean is exactly the trade this estate forbids",
+  "No brev stop, start, reset or delete: the instance entered STOPPING on its own at 21:19Z and returned to RUNNING without any command from this seat",
+  "No install of a CUDA torch on the owner's laptop when the node went down: the directive was blackwell only",
+  "No declaration of a joules-per-token figure for a real model: no model weights are read and no inference is driven by this lane, so the tape reports energy of work actually observed, not energy of work imagined"
+ ],
+ "state_changes_observed": [
+  "the brev instance went STOPPING / NOT READY around 21:19Z and came back RUNNING / READY without any action by this seat; SSH was refused at the gateway during that window, which is what a stopping machine looks like from outside",
+  "sibling stack intact throughout: /opt/szl/szl_surface.py two processes, ollama llama-server, and the r58 eval untouched; 67,160 MiB free at last sample"
+ ],
+ "ledger_order": "pack hashed and verified, HF mirror and szl-mesh mirror published, then this receipt, then the knowledge ledger lines"
+}

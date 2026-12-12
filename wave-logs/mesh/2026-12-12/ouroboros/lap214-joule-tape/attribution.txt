@@ -1,0 +1,11 @@
+=== attribution snapshot ===
+Sat Dec 12 21:14:32 UTC 2026
+pid, process_name, used_gpu_memory [MiB]
+11761, /opt/szl/venv/bin/python, 3692 MiB
+11767, /opt/szl/venv/bin/python, 3692 MiB
+81033, /home/ubuntu/vibe/venv/bin/python, 22134 MiB
+88065, /usr/local/lib/ollama/llama-server, 550 MiB
+  11761    5359    5359 /opt/szl/venv/bin/python /opt/szl/szl_surface.py
+  11767    5359    5359 /opt/szl/venv/bin/python /opt/szl/szl_surface.py
+  81033     365     365 /home/ubuntu/vibe/venv/bin/python /home/stephen/szl_sims/lane_r57/eval_gate_v3_r58_prompt.py --execute --candidate /home/stephen/szl_sims/dojo/runs/r56_20261212T025902Z/lora_candidate --out /home/stephen/szl_sims/lane_r57/r58_node_receipt.json
+  88065      78      78 /usr/local/lib/ollama/llama-server --model /usr/share/ollama/.ollama/models/blobs/sha256-72253d82d21c546587139dfd12597d491c25a13c6540d2ce18ca1581967338c5 --port 45579 --host 127.0.0.1 --no-webui --offline -c 131072 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --no-jinja --chat-template chatml --flash-attn auto -b 2048 -ub 2048

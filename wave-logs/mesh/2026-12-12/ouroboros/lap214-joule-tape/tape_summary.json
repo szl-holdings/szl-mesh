@@ -1,0 +1,33 @@
+{
+ "schema": "szl.joule-tape/1",
+ "generated_utc": "2026-12-12T21:19:34Z",
+ "host": "brev-zaguxuqbem",
+ "duration_s": 299.82,
+ "samples": 149,
+ "interval_s": 2.0,
+ "watts": {
+  "mean": 234.15,
+  "median": 233.33,
+  "peak": 427.22,
+  "min": 97.03,
+  "floor_decile_median": 229.7
+ },
+ "util_pct": {
+  "mean": 53.0,
+  "median": 53.0,
+  "peak": 100.0,
+  "share_above_50": 97.3
+ },
+ "energy": {
+  "gross_j": 70204.9,
+  "gross_kwh": 0.019501,
+  "above_floor_j": 1334.5
+ },
+ "cost": {
+  "price_per_hour_usd": 9.14,
+  "usd_this_window": 0.76121
+ },
+ "temp_c_peak": 46.0,
+ "mem_used_mib_peak": 30093.0,
+ "method": "passive: nvidia-smi queries only, no GPU work issued by this process"
+}

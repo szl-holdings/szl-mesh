@@ -1,0 +1,49 @@
+{
+ "schema": "szl.joule-attest/1",
+ "metering": "ok",
+ "label": "gpu-smoke-matmul",
+ "host": "brev-zaguxuqbem",
+ "gpu": {
+  "name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+  "mem_total_mib": 97887.0,
+  "power_limit_w": "600.00"
+ },
+ "command": [
+  "/opt/szl/venv/bin/python",
+  "-c",
+  "\nimport torch, time\na=torch.randn(2048,2048,device='cuda',dtype=torch.float16)\nb=torch.randn(2048,2048,device='cuda',dtype=torch.float16)\ntorch.cuda.synchronize(); t=time.time(); n=0\nwhile time.time()-t < 2.0:\n    torch.matmul(a,b); n+=1\ntorch.cuda.synchronize()\nprint('iters',n,'tflops',round(2*2048**3*n/(time.time()-t)/1e12,2))\n"
+ ],
+ "exit_code": 0,
+ "started_utc": "2026-12-12T21:19:24Z",
+ "generated_utc": "2026-12-12T21:19:27Z",
+ "wall_s": 3.7908,
+ "baseline_w": 231.73,
+ "baseline_samples": 21,
+ "energy": {
+  "gross_j": 1180.9,
+  "net_j": 299.4,
+  "gross_kwh": 0.00032802,
+  "net_kwh": 8.317e-05,
+  "samples": 20
+ },
+ "power_w": {
+  "mean": 311.05,
+  "peak": 432.13
+ },
+ "util_pct_mean": 75.5,
+ "cost": {
+  "price_per_hour_usd": 9.14,
+  "usd_wall": 0.009624,
+  "usd_per_measured_kwh": 115.72
+ },
+ "child_log": {
+  "path": "/home/ubuntu/szl-lane/power/attest_gpu_smoke.json.child.log",
+  "sha256": "sha256:8439199a4d86abae61d0168a3d1b7eea5fd6191f0c351a85b4de6a62c8aed92c"
+ },
+ "meter": {
+  "sampler_ms": 200,
+  "source": "nvidia-smi power.draw",
+  "error": null
+ },
+ "caveat": "board-level GPU power only; host CPU, host DRAM and PSU loss excluded. cost is node list price times wall time, not a metered electricity bill."
+}
