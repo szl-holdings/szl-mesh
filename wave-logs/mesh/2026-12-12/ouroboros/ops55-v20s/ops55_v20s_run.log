@@ -1,0 +1,85 @@
+15:39:12 v20s queue start
+15:39:18 repos=258 active_without=59
+15:40:04 progress 20/59
+15:40:34 progress 40/59
+15:41:56 v20s queue v2 start (per-repo progress, 15s timeouts)
+15:42:01 repos=258 active_without=59
+15:42:03 repo 1/59 YARQA-ATTN has_now=True open=0
+15:42:04 repo 2/59 a11oy-factory has_now=True open=0
+15:42:05 repo 3/59 acoustic-validation has_now=True open=0
+15:42:06 repo 4/59 aifor-science-protocol has_now=True open=0
+15:42:07 repo 5/59 alloyscape-estate-backup has_now=True open=0
+15:42:08 repo 6/59 ayllu has_now=True open=0
+15:42:09 repo 7/59 ayllu-hf-space has_now=True open=0
+15:42:10 repo 8/59 david-leads has_now=True open=0
+15:42:11 repo 9/59 evidence-studio has_now=True open=0
+15:42:12 repo 10/59 formal-ai-underwriting has_now=True open=0
+15:42:13 repo 11/59 immune has_now=True open=0
+15:42:14 repo 12/59 khipu-sda-core has_now=True open=0
+15:42:15 repo 13/59 khipu-x1 has_now=True open=0
+15:42:17 repo 14/59 puriq-live has_now=True open=0
+15:42:18 repo 15/59 quant-curve has_now=True open=0
+15:42:19 repo 16/59 sda has_now=True open=0
+15:42:20 repo 17/59 szl-asset-registry has_now=True open=0
+15:42:21 repo 18/59 szl-atelier has_now=True open=0
+15:42:22 repo 19/59 szl-calibration has_now=True open=0
+15:42:24 repo 20/59 szl-capability-ledger has_now=True open=0
+15:42:25 repo 21/59 szl-ci-witness has_now=True open=0
+15:42:26 repo 22/59 szl-constellation has_now=True open=0
+15:42:27 repo 23/59 szl-constellation-staging has_now=True open=0
+15:42:28 repo 24/59 szl-drift has_now=True open=0
+15:42:29 repo 25/59 szl-eclipse has_now=True open=0
+15:42:30 repo 26/59 szl-energy-attest has_now=True open=0
+15:42:31 repo 27/59 szl-engine-bench has_now=True open=0
+15:42:32 repo 28/59 szl-evidence-core has_now=True open=0
+15:42:33 repo 29/59 szl-evidence-litellm has_now=True open=0
+15:42:34 repo 30/59 szl-forge has_now=True open=0
+15:42:35 repo 31/59 szl-gpu-bridge has_now=True open=0
+15:42:36 repo 32/59 szl-guardrail-receipt has_now=True open=0
+15:42:37 repo 33/59 szl-holdings.github.io has_now=True open=0
+15:42:38 repo 34/59 szl-lambda-gate has_now=True open=0
+15:42:39 repo 35/59 szl-maskmod has_now=True open=0
+15:42:40 repo 36/59 szl-microscopy-pilot has_now=True open=0
+15:42:41 repo 37/59 szl-nedo has_now=False open=0
+15:42:42 repo 38/59 szl-nemo has_now=True open=0
+15:42:44 repo 39/59 szl-openshell-receipts has_now=True open=0
+15:42:45 repo 40/59 szl-paskay has_now=True open=0
+15:42:46 repo 41/59 szl-pin has_now=True open=0
+15:42:47 repo 42/59 szl-pref-arena-private has_now=True open=0
+15:42:48 repo 43/59 szl-quant-bench has_now=True open=0
+15:42:49 repo 44/59 szl-quant-witness has_now=True open=0
+15:42:50 repo 45/59 szl-receipt has_now=True open=0
+15:42:51 repo 46/59 szl-receipt-attn has_now=True open=0
+15:42:52 repo 47/59 szl-retrieval-bench has_now=True open=0
+15:42:53 repo 48/59 szl-runbook-catalog has_now=True open=0
+15:42:54 repo 49/59 szl-second-brain has_now=True open=0
+15:42:55 repo 50/59 szl-seismic-review has_now=True open=0
+15:42:56 repo 51/59 szl-serve has_now=True open=0
+15:42:57 repo 52/59 szl-specdecode has_now=True open=0
+15:42:58 repo 53/59 szl-typesafe-triage has_now=True open=0
+15:42:59 repo 54/59 szl-vertical-forge has_now=True open=0
+15:43:00 repo 55/59 szl-warehouse has_now=True open=0
+15:43:01 repo 56/59 szl-wave1-report has_now=True open=0
+15:43:03 repo 57/59 szlholdings.com has_now=True open=0
+15:43:04 repo 58/59 the-grid has_now=True open=0
+15:43:05 repo 59/59 vertical-services has_now=True open=0
+15:44:07 v20s queue v3 start (fixed aggregation key)
+15:44:13 repos=258 active_without=59
+15:45:15 v20s queue v3 done present_now=58
+15:45:38 v20s queue rebuilt from log: present=58 missing=1 unresolved=0
+15:46:28 v20s nedo PR start
+15:46:28 kimi_nonce SZL-KIMI-OPS55-V20-20261212-1165F9
+15:46:32 kimi gen len=2448 err= echo=True
+15:46:32 content ok=False len=0
+15:47:51 v20s nedo fix start (tolerant parse of banked kimi gen)
+15:47:51 fix parse content=True echo=True
+15:47:51 content ok=True len=2089
+15:47:54 branch ready from main (43e7414da9c0)
+15:47:56 put ok commit=997e0fffe8ab
+15:47:57 PR filed {"html_url":"https://github.com/szl-holdings/szl-nedo/pull/1","number":1,"state":"open"}
+15:47:57 v20s nedo PR done
+15:49:18 v20s verify+pack start
+15:49:18 nemo_nonce SZL-NEMO-OPS55-V20-20261212-1E1D0B
+15:49:47 nemo out len=2306 echo=True err=
+15:49:47 nedo branch blob api=b7d332550cc9 local=b7d332550cc9 match=True
+15:49:47 hashed 14 artifacts, run.log last

@@ -1,0 +1,365 @@
+{
+ "source": "ops55_v20s_run.log v2 per-repo pass (contents API per repo, 15s timeouts)",
+ "active_without_count": 59,
+ "security_md_now_present": [
+  "YARQA-ATTN",
+  "a11oy-factory",
+  "acoustic-validation",
+  "aifor-science-protocol",
+  "alloyscape-estate-backup",
+  "ayllu",
+  "ayllu-hf-space",
+  "david-leads",
+  "evidence-studio",
+  "formal-ai-underwriting",
+  "immune",
+  "khipu-sda-core",
+  "khipu-x1",
+  "puriq-live",
+  "quant-curve",
+  "sda",
+  "szl-asset-registry",
+  "szl-atelier",
+  "szl-calibration",
+  "szl-capability-ledger",
+  "szl-ci-witness",
+  "szl-constellation",
+  "szl-constellation-staging",
+  "szl-drift",
+  "szl-eclipse",
+  "szl-energy-attest",
+  "szl-engine-bench",
+  "szl-evidence-core",
+  "szl-evidence-litellm",
+  "szl-forge",
+  "szl-gpu-bridge",
+  "szl-guardrail-receipt",
+  "szl-holdings.github.io",
+  "szl-lambda-gate",
+  "szl-maskmod",
+  "szl-microscopy-pilot",
+  "szl-nemo",
+  "szl-openshell-receipts",
+  "szl-paskay",
+  "szl-pin",
+  "szl-pref-arena-private",
+  "szl-quant-bench",
+  "szl-quant-witness",
+  "szl-receipt",
+  "szl-receipt-attn",
+  "szl-retrieval-bench",
+  "szl-runbook-catalog",
+  "szl-second-brain",
+  "szl-seismic-review",
+  "szl-serve",
+  "szl-specdecode",
+  "szl-typesafe-triage",
+  "szl-vertical-forge",
+  "szl-warehouse",
+  "szl-wave1-report",
+  "szlholdings.com",
+  "the-grid",
+  "vertical-services"
+ ],
+ "still_missing": [
+  "szl-nedo"
+ ],
+ "unresolved": [],
+ "queue": [
+  {
+   "name": "YARQA-ATTN",
+   "security_md_on_default_now": true,
+   "open_pr_count": "0"
+  },
+  {
+   "name": "a11oy-factory",
+   "security_md_on_default_now": true,
+   "open_pr_count": "0"
+  },
+  {
+   "name": "acoustic-validation",
+   "security_md_on_default_now": true,
+   "open_pr_count": "0"
+  },
+  {
+   "name": "aifor-science-protocol",
+   "security_md_on_default_now": true,
+   "open_pr_count": "0"
+  },
+  {
+   "name": "alloyscape-estate-backup",
+   "security_md_on_default_now": true,
+   "open_pr_count": "0"
+  },
+  {
+   "name": "ayllu",
+   "security_md_on_default_now": true,
+   "open_pr_count": "0"
+  },
+  {
+   "name": "ayllu-hf-space",
+   "security_md_on_default_now": true,
+   "open_pr_count": "0"
+  },
+  {
+   "name": "david-leads",
+   "security_md_on_default_now": true,
+   "open_pr_count": "0"
+  },
+  {
+   "name": "evidence-studio",
+   "security_md_on_default_now": true,
+   "open_pr_count": "0"
+  },
+  {
+   "name": "formal-ai-underwriting",
+   "security_md_on_default_now": true,
+   "open_pr_count": "0"
+  },
+  {
+   "name": "immune",
+   "security_md_on_default_now": true,
+   "open_pr_count": "0"
+  },
+  {
+   "name": "khipu-sda-core",
+   "security_md_on_default_now": true,
+   "open_pr_count": "0"
+  },
+  {
+   "name": "khipu-x1",
+   "security_md_on_default_now": true,
+   "open_pr_count": "0"
+  },
+  {
+   "name": "puriq-live",
+   "security_md_on_default_now": true,
+   "open_pr_count": "0"
+  },
+  {
+   "name": "quant-curve",
+   "security_md_on_default_now": true,
+   "open_pr_count": "0"
+  },
+  {
+   "name": "sda",
+   "security_md_on_default_now": true,
+   "open_pr_count": "0"
+  },
+  {
+   "name": "szl-asset-registry",
+   "security_md_on_default_now": true,
+   "open_pr_count": "0"
+  },
+  {
+   "name": "szl-atelier",
+   "security_md_on_default_now": true,
+   "open_pr_count": "0"
+  },
+  {
+   "name": "szl-calibration",
+   "security_md_on_default_now": true,
+   "open_pr_count": "0"
+  },
+  {
+   "name": "szl-capability-ledger",
+   "security_md_on_default_now": true,
+   "open_pr_count": "0"
+  },
+  {
+   "name": "szl-ci-witness",
+   "security_md_on_default_now": true,
+   "open_pr_count": "0"
+  },
+  {
+   "name": "szl-constellation",
+   "security_md_on_default_now": true,
+   "open_pr_count": "0"
+  },
+  {
+   "name": "szl-constellation-staging",
+   "security_md_on_default_now": true,
+   "open_pr_count": "0"
+  },
+  {
+   "name": "szl-drift",
+   "security_md_on_default_now": true,
+   "open_pr_count": "0"
+  },
+  {
+   "name": "szl-eclipse",
+   "security_md_on_default_now": true,
+   "open_pr_count": "0"
+  },
+  {
+   "name": "szl-energy-attest",
+   "security_md_on_default_now": true,
+   "open_pr_count": "0"
+  },
+  {
+   "name": "szl-engine-bench",
+   "security_md_on_default_now": true,
+   "open_pr_count": "0"
+  },
+  {
+   "name": "szl-evidence-core",
+   "security_md_on_default_now": true,
+   "open_pr_count": "0"
+  },
+  {
+   "name": "szl-evidence-litellm",
+   "security_md_on_default_now": true,
+   "open_pr_count": "0"
+  },
+  {
+   "name": "szl-forge",
+   "security_md_on_default_now": true,
+   "open_pr_count": "0"
+  },
+  {
+   "name": "szl-gpu-bridge",
+   "security_md_on_default_now": true,
+   "open_pr_count": "0"
+  },
+  {
+   "name": "szl-guardrail-receipt",
+   "security_md_on_default_now": true,
+   "open_pr_count": "0"
+  },
+  {
+   "name": "szl-holdings.github.io",
+   "security_md_on_default_now": true,
+   "open_pr_count": "0"
+  },
+  {
+   "name": "szl-lambda-gate",
+   "security_md_on_default_now": true,
+   "open_pr_count": "0"
+  },
+  {
+   "name": "szl-maskmod",
+   "security_md_on_default_now": true,
+   "open_pr_count": "0"
+  },
+  {
+   "name": "szl-microscopy-pilot",
+   "security_md_on_default_now": true,
+   "open_pr_count": "0"
+  },
+  {
+   "name": "szl-nedo",
+   "security_md_on_default_now": false,
+   "open_pr_count": "0"
+  },
+  {
+   "name": "szl-nemo",
+   "security_md_on_default_now": true,
+   "open_pr_count": "0"
+  },
+  {
+   "name": "szl-openshell-receipts",
+   "security_md_on_default_now": true,
+   "open_pr_count": "0"
+  },
+  {
+   "name": "szl-paskay",
+   "security_md_on_default_now": true,
+   "open_pr_count": "0"
+  },
+  {
+   "name": "szl-pin",
+   "security_md_on_default_now": true,
+   "open_pr_count": "0"
+  },
+  {
+   "name": "szl-pref-arena-private",
+   "security_md_on_default_now": true,
+   "open_pr_count": "0"
+  },
+  {
+   "name": "szl-quant-bench",
+   "security_md_on_default_now": true,
+   "open_pr_count": "0"
+  },
+  {
+   "name": "szl-quant-witness",
+   "security_md_on_default_now": true,
+   "open_pr_count": "0"
+  },
+  {
+   "name": "szl-receipt",
+   "security_md_on_default_now": true,
+   "open_pr_count": "0"
+  },
+  {
+   "name": "szl-receipt-attn",
+   "security_md_on_default_now": true,
+   "open_pr_count": "0"
+  },
+  {
+   "name": "szl-retrieval-bench",
+   "security_md_on_default_now": true,
+   "open_pr_count": "0"
+  },
+  {
+   "name": "szl-runbook-catalog",
+   "security_md_on_default_now": true,
+   "open_pr_count": "0"
+  },
+  {
+   "name": "szl-second-brain",
+   "security_md_on_default_now": true,
+   "open_pr_count": "0"
+  },
+  {
+   "name": "szl-seismic-review",
+   "security_md_on_default_now": true,
+   "open_pr_count": "0"
+  },
+  {
+   "name": "szl-serve",
+   "security_md_on_default_now": true,
+   "open_pr_count": "0"
+  },
+  {
+   "name": "szl-specdecode",
+   "security_md_on_default_now": true,
+   "open_pr_count": "0"
+  },
+  {
+   "name": "szl-typesafe-triage",
+   "security_md_on_default_now": true,
+   "open_pr_count": "0"
+  },
+  {
+   "name": "szl-vertical-forge",
+   "security_md_on_default_now": true,
+   "open_pr_count": "0"
+  },
+  {
+   "name": "szl-warehouse",
+   "security_md_on_default_now": true,
+   "open_pr_count": "0"
+  },
+  {
+   "name": "szl-wave1-report",
+   "security_md_on_default_now": true,
+   "open_pr_count": "0"
+  },
+  {
+   "name": "szlholdings.com",
+   "security_md_on_default_now": true,
+   "open_pr_count": "0"
+  },
+  {
+   "name": "the-grid",
+   "security_md_on_default_now": true,
+   "open_pr_count": "0"
+  },
+  {
+   "name": "vertical-services",
+   "security_md_on_default_now": true,
+   "open_pr_count": "0"
+  }
+ ]
+}

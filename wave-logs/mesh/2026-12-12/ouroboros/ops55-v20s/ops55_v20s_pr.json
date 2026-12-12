@@ -1,0 +1,10 @@
+{
+ "repo": "szl-nedo",
+ "branch": "chore/security-md-ops55",
+ "base": "main",
+ "commit": "997e0fffe8ab1ac103ddd579a19883862db287b1",
+ "pr": "{\"html_url\":\"https://github.com/szl-holdings/szl-nedo/pull/1\",\"number\":1,\"state\":\"open\"}",
+ "kimi_nonce": "SZL-KIMI-OPS55-V20-20261212-1165F9",
+ "content_sha256": "32edc80487f7bd973a543ffa06576e59884101ca27e5400be4ddc6382b4b2953",
+ "content_len": 2089
+}
