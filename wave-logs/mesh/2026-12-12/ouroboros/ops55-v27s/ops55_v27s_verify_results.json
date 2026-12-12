@@ -1,0 +1,73 @@
+{
+ "base": "https://raw.githubusercontent.com/szl-holdings/szl-mesh/main/wave-logs/mesh/2026-12-12/ouroboros/ops55-v26s/",
+ "files": [
+  {
+   "file": "ops55_v26s_dream.py",
+   "expected": "abfb3247d51bb95aaf8c5c753bdb1c3868a1cf11",
+   "computed": "abfb3247d51bb95aaf8c5c753bdb1c3868a1cf11",
+   "exact": true
+  },
+  {
+   "file": "ops55_v26s_dream_retry.py",
+   "expected": "5b5e57106dc65354074d7c703c369bc3fdebf034",
+   "computed": "5b5e57106dc65354074d7c703c369bc3fdebf034",
+   "exact": true
+  },
+  {
+   "file": "ops55_v26s_dream_retry3.py",
+   "expected": "ca7f6cb3e52b2503d5a0e12b949c99b73f8f311c",
+   "computed": "ca7f6cb3e52b2503d5a0e12b949c99b73f8f311c",
+   "exact": true
+  },
+  {
+   "file": "ops55_v26s_estate.txt",
+   "expected": "6358c73a55c78c7b2617064dba52f2d4090747fe",
+   "computed": "6358c73a55c78c7b2617064dba52f2d4090747fe",
+   "exact": true
+  },
+  {
+   "file": "ops55_v26s_nemo_dream.json",
+   "expected": "1dd7370046abfa87b43fe12fb359d39666c1dbb2",
+   "computed": "1dd7370046abfa87b43fe12fb359d39666c1dbb2",
+   "exact": true
+  },
+  {
+   "file": "ops55_v26s_kimi_dream.json",
+   "expected": "5bea6a9eecfa02e16483793c93e1033cd0bf4c30",
+   "computed": "5bea6a9eecfa02e16483793c93e1033cd0bf4c30",
+   "exact": true
+  },
+  {
+   "file": "ops55_v26s_dream_brief.md",
+   "expected": "f7873fc4353b7dc4259f5bf70fe8bd711197d7ff",
+   "computed": "f7873fc4353b7dc4259f5bf70fe8bd711197d7ff",
+   "exact": true
+  },
+  {
+   "file": "ops55_v26s_verify.py",
+   "expected": "be0fe395d4c8f74206971cd67ddfaf90bd121dd6",
+   "computed": "be0fe395d4c8f74206971cd67ddfaf90bd121dd6",
+   "exact": true
+  },
+  {
+   "file": "ops55_v26s_pack.py",
+   "expected": "b9886da6dd5f908947f2f0e258cca13f31d3dcd9",
+   "computed": "b9886da6dd5f908947f2f0e258cca13f31d3dcd9",
+   "exact": true
+  },
+  {
+   "file": "ops55_v26s_hashes.json",
+   "expected": "d22e3c2bc0ca0f3d9dd424095dabff45cbb72ab2",
+   "computed": "d22e3c2bc0ca0f3d9dd424095dabff45cbb72ab2",
+   "exact": true
+  },
+  {
+   "file": "ops55_v26s_run.log",
+   "expected": "813a7de8e34090a938ab8af9cd33860c2cd35806",
+   "computed": "813a7de8e34090a938ab8af9cd33860c2cd35806",
+   "exact": true
+  }
+ ],
+ "all_exact": true,
+ "receipt_sha256": "532ae6c932bf97f3266ae52cf698c4383ddba00b56bd5f333b1645c6cf0b8b83"
+}

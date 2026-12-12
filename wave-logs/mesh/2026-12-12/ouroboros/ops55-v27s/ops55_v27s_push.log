@@ -1,0 +1,11 @@
+head c49bb952d85a139b6f5b2ded5ceaebced3fac92a
+base_tree 053944b739fa47678d060d7a56e95ce025986994
+blob ops55_v27s_addendum.md exact=True 14c86a26841e
+blob ops55_v27s_receipt_verify.py exact=True 3d88e9470b73
+blob ops55_v27s_manifest.json exact=True e055565e1583
+blob ops55_v27s_verify_results.json exact=True 964709164630
+blob ops55_v27s_box_run.log exact=True 4e4cc6d7fba0
+blob ops55_v27s_box_main.sh exact=True 0509fb4a77ea
+blob ops55_v27s_box_retry_run.sh exact=True 3a9fd713b9d3
+blob ops55_v27s_pack.py exact=True 7813e0ad70ad
+blob ops55_v27s_hashes.json exact=True a38faeef6d99
