@@ -1,0 +1,22 @@
+{
+ "total_repos": 258,
+ "census_total": 258,
+ "new_since_census": [],
+ "open_security_md_prs": {
+  "items": [
+   {
+    "number": 1,
+    "repo": "https://api.github.com/repos/szl-holdings/szl-nedo",
+    "title": "chore: add SECURITY.md (ops55 rollout)"
+   }
+  ],
+  "total": 1
+ },
+ "nedo_pr1": {
+  "head": "chore/security-md-ops55",
+  "merged_at": null,
+  "number": 1,
+  "sha": "997e0fffe8ab1ac103ddd579a19883862db287b1",
+  "state": "open"
+ }
+}
