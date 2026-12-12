@@ -1,0 +1,7 @@
+=== brev (WSL read-only) 2026-12-12T23:44:09Z ===
+/mnt/c/SZL/ops55_v35s_brevbox.sh: line 5: wsl: command not found
+=== blackwell box 2026-12-12T23:44:10Z ===
+97887 MiB, 22535 MiB, 74717 MiB, 0 %, 26
+ubuntu    138327  0.0  0.0 707364 109088 ?       Ssl  21:58   0:02 /home/ubuntu/.venv/bin/python /home/ubuntu/.venv/bin/jupyter-lab --ip=0.0.0.0 --no-browser --ServerApp.allow_remote_access=True
+/dev/root       117G  111G  5.5G  96% /
+ 23:44:14 up  4:08,  0 users,  load average: 0.13, 0.44, 0.33

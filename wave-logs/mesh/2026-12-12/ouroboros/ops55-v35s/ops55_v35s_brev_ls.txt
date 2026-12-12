@@ -1,0 +1,18 @@
+=== brev ls 2026-12-12T23:45:24Z ===
+{
+  "workspaces": [
+    {
+      "name": "blackwell",
+      "id": "zaguxuqbem",
+      "status": "RUNNING",
+      "build_status": "COMPLETED",
+      "shell_status": "READY",
+      "health_status": "HEALTHY",
+      "instance_type": "g7e.8xlarge",
+      "instance_kind": "gpu",
+      "gpu": "RTX PRO Server 6000"
+    }
+  ]
+}
+ls_rc=0
+Current Version: v0.6.337
