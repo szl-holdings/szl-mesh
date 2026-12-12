@@ -1,0 +1,33 @@
+{
+ "lap": "OPS55-V23S",
+ "kind": "receipt_v2_correction",
+ "date": "2026-12-12",
+ "note": "run.log selfref; GitHub-observed authoritative. v23s readback 9/9: 7 connector EXACT, railcheck.json+wsl_list.txt via contents-API sha EXACT, run.log github-observed below.",
+ "run_log": {
+  "hashes_entry_blob": "5cd9d6f1c3e6b8ece7a0f932afb475cf913e7ea2",
+  "github_observed_blob": "52d3590045661868abedb1a7f9a50394d9e21de1",
+  "selfref_expected": true
+ },
+ "commit_v1": "46f9738a645c0dfba3531a0f29bf1a94c8cc090f",
+ "brev_wireup": {
+  "brev_before": "NO_BREV",
+  "install_rc": 2,
+  "install_tail": "on\nbash: line 1: get_release_arch: command not found\nbash: line 1: get_latest_release_tag: command not found\nFiles/nodejs/node_modules/npm/node_modules/@npmcli/run-script/lib/node-gyp-bin:/mnt/c/Program: -c: line 21: unexpected token `^v[0-9]+\\.[0-9]+\\.[0-9]+$', conditional binary operator expected\n",
+  "brev_version": "v0.6.337 (installed via official brevdev/brev-cli installer into WSL Ubuntu /root/.local/bin)",
+  "auth_state": "has_key=no in clean shell; earlier login-shell reading was unreliable; NO creds stored on device; console opened in Edge for owner login/API key",
+  "brev_ls": "skipped/hung at unauthenticated prompt; read-only only, no instances touched",
+  "edge_titles": [
+   "Course page for New York Life and Health Pre-licensing and 38 more pages - Personal - Microsoft? Edge",
+   "SZL Proof Atlas | local preview and 21 more pages - Personal - Microsoft? Edge",
+   "Multiple Choice - Personal - Microsoft? Edge",
+   "Onboarding and 2 more pages - Personal - Microsoft? Edge"
+  ],
+  "install_rc2": 0,
+  "install_tail2": "Successfully installed Brev CLI to /root/.local/bin/brev\n\nWarning: /root/.local/bin is not in your PATH.\nAdd it to your shell profile, then restart your shell:\n    export PATH=\"/root/.local/bin:$PATH\"\n",
+  "brev_run": "see ops55_v23b_brev_run_scrubbed.out",
+  "edge_console": "https://brev.nvidia.com/org/org-3F4SQqzKA3fTOQwkPVFVRWFig4r/environments launched in msedge on device (rc=0)"
+ },
+ "spend": 0,
+ "instances_touched": "none",
+ "secrets_policy": "JWT-scrubbed; no secret values read/printed; only presence booleans"
+}
