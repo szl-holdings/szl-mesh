@@ -1,0 +1,22 @@
+{
+ "jupyter": {
+  "status": 200,
+  "final_url": "https://static-login.nvidia.com/service/default/index.html?redirect_uri=https%3A%2F%2Flogin.nvidia.com%2Fcallback%2Femail&state=ajjM__XoBaovDd3Yydu9lbBJaFN_7Xv0iQMTf-2EvtryIjqzZbsBN3Kal5oDxr74ymKmPN6sLSRgYec5coh1vQ",
+  "snippet": "<!DOCTYPE html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"utf-8\" />\n    <link rel=\"icon\" href=\"https://www.nvidia.com"
+ },
+ "ssh_banner": "SSH-2.0-OpenSSH_8.9p1 Ubuntu-3ubuntu0.18",
+ "ssh_keys": [
+  "brev_blackwell_key.pub",
+  "fh_vibe_stephen.pub",
+  "id_ed25519_szl_holosign.pub",
+  "szl_massed_new_20261126.pub"
+ ],
+ "ssh_exec_rc": 142,
+ "ssh_exec_out": "Please login as the user \"ubuntu\" rather than the user \"root\".\n\n",
+ "ssh_exec_err": "Warning: Permanently added '[global.prd.ga.run.brev.nvidia.com]:16816' (ED25519) to the list of known hosts.\n",
+ "ssh_exec_ubuntu": {
+  "rc": 0,
+  "out": "brev-zaguxuqbem\n 18:39:22 up 55 min,  0 users,  load average: 1.85, 1.79, 1.31\nNVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB, 0 MiB, 97252 MiB, 0 %, 26\nGPU 0: NVIDIA RTX PRO 6000 Blackwell Server Edition (UUID: GPU-708e0efa-5126-53a8-bdc0-5366359df7c3)\n",
+  "err": ""
+ }
+}

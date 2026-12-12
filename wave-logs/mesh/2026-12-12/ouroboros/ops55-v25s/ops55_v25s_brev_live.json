@@ -1,0 +1,16 @@
+{
+ "kas_len_live": 1321,
+ "active_org": "org-3F4SQqzKA3fTOQwkPVFVRWFig4r",
+ "env_tab_title": "blackwell | Brev.dev",
+ "env_page_text": "Compute\nAgents\nLaunchables\nTeam\nBilling\n$999.89\nstephen-902dc6-ov4v\nS\nstephen-902dc6-ov4v\nblackwell\nblackwell\nCreated 12/12/2026, 12:41:37 PM\nNVIDIA RTX PRO Server 6000 (96 GB)\n1 GPUs x 32 CPUs\n256 GiB RAM\nx86_64\n120 GiB\n16.16.219.120\nStockholm, Sweden\n|\naws\n|\n$9.14/hr\nRunning\nStop\nDelete\nVM Mode\nBuilt\nOpen Notebook\nAccess\nLogs\nHistory\nHTTP Ports\n\nAccess any HTTP application protected with your login; share it with teammates or the public.\n\nHTTP port\nEndpoint\tIP Restrictions\tPublic Port\tDestination Port\tProtocol\t\nActions\n\n\nhttps://jupyter-zaguxuqbem.gobrev.dev\nAuthorizationstephen@szlholdings.com\n\t\nAnywhere\n\t443\t8888\n\tHTTP\t\nShare\nTCP/UDP Ports\n\nExpose raw TCP or UDP ports for direct access from allowed sources.\n\nTCP/UDP port\nEndpoint\tIP Restrictions\tPublic Port\tDestination Port\tService Type\t\nActions\n\n\nglobal.prd.ga.run.brev.nvidia.com:16816\n\t\nAnywhere\n\t16816\t\n22\n\tTCP\t\nCloud Firewall Ports\nAllow All IPs\nExpose Port\n22\nSSH\nNetwork\n\nIsolated\n\nCannot connect to or be reached by other compute on the organization's mesh network.\n\nEdit Network Mode\n\nLocal IP\n\n100.80.201.133\n\nPrivate DNS\n\n999d099f-dafa-4c2a-bb49-8a8e71a70938.brev.local\nShare SSH Access\n\nManage SSH access for your organizat",
+ "api": {
+  "/api/organizations": {
+   "status": null,
+   "body": "<HTTPError 401: 'Unauthorized'>"
+  },
+  "/api/me": {
+   "status": null,
+   "body": "<HTTPError 401: 'Unauthorized'>"
+  }
+ }
+}
