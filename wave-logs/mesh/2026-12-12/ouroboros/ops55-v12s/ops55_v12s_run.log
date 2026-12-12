@@ -1,0 +1,15 @@
+04:11:50 === v12s start nonce=SZL-KIMI-OPS55-V12-20261212-3D81AE
+04:11:54 health gpu=57 MiB, 8151 MiB, 0 %, 49 gh=core 4981/5000 reset 1797070019
+04:12:36 kimi batch1 len=97204 done=stop echo=False
+04:12:37 kimi batch1 verify echo=True verdict=FAIL
+04:12:59 kimi frontier len=19279 done=stop echo=False
+04:12:59 hashes {"ops55_kimi_out_v12s_batch1.json": "fea7cf47f9e0", "ops55_kimi_out_v12s_batch1_verify.json": "c13cabc6e8d1", "ops55_kimi_out_v12s_frontier.json": "3083df22992b", "ops55_v12s_run.log": "e6bcdbf5b1c5"}
+04:12:59 === v12s done ===
+04:13:34 batch1-chunked start chunks=5
+04:13:40 frontier-v2 len=2368 echo=True
+04:13:42 chunk 0 len=18493 echo=True keys=8 good=True
+04:13:51 chunk 1 len=18481 echo=True keys=8 good=True
+04:13:58 chunk 2 len=18507 echo=True keys=8 good=True
+04:14:05 chunk 3 len=18495 echo=True keys=8 good=True
+04:14:12 chunk 4 len=16242 echo=True keys=7 good=True
+04:14:12 batch1-chunked done ok=5/5 files=39

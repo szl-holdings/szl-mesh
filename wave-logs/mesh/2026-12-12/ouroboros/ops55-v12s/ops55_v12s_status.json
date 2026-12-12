@@ -1,0 +1,46 @@
+{
+ "nonce": "SZL-KIMI-OPS55-V12-20261212-3D81AE",
+ "phases": {
+  "health": {
+   "gpu": "57 MiB, 8151 MiB, 0 %, 49",
+   "gh": "core 4981/5000 reset 1797070019"
+  },
+  "kimi_batch1": {
+   "done_reason": "stop",
+   "len": 97204,
+   "echo_ok": false
+  },
+  "kimi_batch1_verify": {
+   "echo_ok": true,
+   "verdict": "FAIL"
+  },
+  "kimi_frontier": {
+   "done_reason": "stop",
+   "len": 19279,
+   "echo_ok": false
+  },
+  "hashes": {
+   "ops55_kimi_out_v12s_batch1.json": {
+    "sha256_lf": "fec245f1015a30871afc9961df6207ec9364c0ffd88ddc5c332030028c5a0ee8",
+    "blob_sha1_lf": "fea7cf47f9e0fa0ddf0d2fa83be2cb43f8393595",
+    "bytes_lf": 560
+   },
+   "ops55_kimi_out_v12s_batch1_verify.json": {
+    "sha256_lf": "d6deb52ef436d0b166f82bd0f9b140cf7333a1e00a2b10702c5ec9678c3fa429",
+    "blob_sha1_lf": "c13cabc6e8d104c7e4528ff200517791454f28ae",
+    "bytes_lf": 1203
+   },
+   "ops55_kimi_out_v12s_frontier.json": {
+    "sha256_lf": "598eb5a69c00b8e8493a1a6fff8989eed288c88fdd3295328a73b3b2f8b7d1fa",
+    "blob_sha1_lf": "3083df22992b0100f38105da130d14484606a18f",
+    "bytes_lf": 550
+   },
+   "ops55_v12s_run.log": {
+    "sha256_lf": "cd5b2a38dc796ba72c9ff0dcd386b4dfda290b1139afbac33b76dc0ee30c64f4",
+    "blob_sha1_lf": "e6bcdbf5b1c5ee4dcbcacb63e128693cbecd6e32",
+    "bytes_lf": 303
+   }
+  }
+ },
+ "done": true
+}

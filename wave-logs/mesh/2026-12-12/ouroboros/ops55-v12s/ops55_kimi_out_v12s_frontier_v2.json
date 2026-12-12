@@ -1,0 +1,63 @@
+{
+ "nonce": "SZL-KIMI-OPS55-V12-20261212-3D81AE-FR",
+ "done_reason": "stop",
+ "echo_ok": true,
+ "result": {
+  "nonce": "SZL-KIMI-OPS55-V12-20261212-3D81AE-FR",
+  "gateGreen": false,
+  "blockingGates": [
+   "frontier-console: Frontier Console Live Admission read-only red on head",
+   "szl-ops-runbook: Outside probe 5 min red",
+   "szl-quant-witness: observe red; PR #62/#63 merged 03:45Z fixed registry path; next observer ~08:13Z self-heal check",
+   "vertical-services: test/publish/probe/attest red",
+   "wink-observatory: WINK Chromium 3D canary red",
+   "pentagi: E2E never-frame; retitle frame never renders; artifact 16483156470 has trace/video"
+  ],
+  "redRemediation": [
+   {
+    "repo": "frontier-console",
+    "hypothesis": "Frontier Console Live Admission read-only probe is red on head",
+    "nextStep": "Inspect head CI admission logs and read-only probe; reproduce locally, then submit a scoped fix PR without merges or protection changes",
+    "ownerGate": true
+   },
+   {
+    "repo": "szl-ops-runbook",
+    "hypothesis": "Outside probe 5 min check is failing against the current head",
+    "nextStep": "Capture probe failure evidence and compare with last green run; prepare a runbook or probe fix for owner approval",
+    "ownerGate": true
+   },
+   {
+    "repo": "szl-quant-witness",
+    "hypothesis": "Observe red may self-heal after PR #62/#63 merged at 03:45Z corrected the registry path",
+    "nextStep": "Wait for the next observer around 08:13Z and verify self-heal; if still red, inspect observer evidence and escalate to owner",
+    "ownerGate": true
+   },
+   {
+    "repo": "vertical-services",
+    "hypothesis": "A shared build or deployment defect is causing test, publish, probe, and attest to remain red",
+    "nextStep": "Bisect the first failing stage from test through publish/probe/attest, preserve artifacts, and propose a scoped remediation for owner approval",
+    "ownerGate": true
+   },
+   {
+    "repo": "wink-observatory",
+    "hypothesis": "WINK Chromium 3D canary regression is specific to the current head or Chromium rendering path",
+    "nextStep": "Reproduce the Chromium 3D canary, compare with last green head, and attach diagnostics to a proposed fix; no unilateral rollout",
+    "ownerGate": true
+   },
+   {
+    "repo": "pentagi",
+    "hypothesis": "E2E never-frame failure means the retitle frame never renders",
+    "nextStep": "Review artifact 16483156470 trace/video, isolate the render stall, and open a diagnostic or fix PR for owner review",
+    "ownerGate": true
+   }
+  ],
+  "doNotRunUnilaterally": [
+   "merges",
+   "secret flips",
+   "branch protection",
+   "nemotron rung-3",
+   "spend",
+   "a11oy freeze lift"
+  ]
+ }
+}

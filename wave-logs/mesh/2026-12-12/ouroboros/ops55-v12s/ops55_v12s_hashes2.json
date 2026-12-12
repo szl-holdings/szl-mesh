@@ -1,0 +1,40 @@
+{
+ "nonce": "SZL-KIMI-OPS55-V12-20261212-3D81AE",
+ "files": {
+  "ops55_kimi_out_v12s_batch1_chunked.json": {
+   "sha256_lf": "2abc2e8c9cbd9fce0e2779294d405c4d90c22fd0c711175d1f055028228479f9",
+   "blob_sha1_lf": "d722c0c246b7cbee9ac864b6698f6853ccc0b501",
+   "bytes_lf": 90540
+  },
+  "ops55_v12s_batch1_seatverify.json": {
+   "sha256_lf": "5b2797ec91756f9e429e778d8a95442fff1be5c09058a9ba3bcdf6c57a24ec6a",
+   "blob_sha1_lf": "6e08b889ddd6000050925b8fa2cb48da61135e26",
+   "bytes_lf": 113
+  },
+  "ops55_kimi_out_v12s_batch1_verify.json": {
+   "sha256_lf": "d6deb52ef436d0b166f82bd0f9b140cf7333a1e00a2b10702c5ec9678c3fa429",
+   "blob_sha1_lf": "c13cabc6e8d104c7e4528ff200517791454f28ae",
+   "bytes_lf": 1203
+  },
+  "ops55_kimi_out_v12s_frontier_v2.json": {
+   "sha256_lf": "f316a74f4cf91911d335c3619501c988a00d8f2beac7525a51c129b24c1694d3",
+   "blob_sha1_lf": "b5ef81bda51dc2cd4f9d47752d96ac840f89111e",
+   "bytes_lf": 2681
+  },
+  "ops55_v12s_hashes.json": {
+   "sha256_lf": "55a683c5c3edccfed900495bf6ce4791392ad2d089b37ced08571f3bbc3bc04f",
+   "blob_sha1_lf": "e0d2043ca5cdfed852581d1b0bc180904519d97c",
+   "bytes_lf": 902
+  },
+  "ops55_v12s_status.json": {
+   "sha256_lf": "b6341444d97792a3a8e803efcd92923e1bcf6308fc5112ded08026609697d3aa",
+   "blob_sha1_lf": "955e7a46360f1b1333ec24b8bf473c05f635e508",
+   "bytes_lf": 1305
+  },
+  "ops55_v12s_run.log": {
+   "sha256_lf": "294adf20f40e6481a9ba114d115b2ebcc648f180586cbb33c222970e8df608e4",
+   "blob_sha1_lf": "408fe4e64f9b1a79865937c0aba2f275779ce2ad",
+   "bytes_lf": 941
+  }
+ }
+}

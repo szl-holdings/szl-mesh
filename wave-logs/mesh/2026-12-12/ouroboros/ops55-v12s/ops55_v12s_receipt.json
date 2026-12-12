@@ -1,0 +1,73 @@
+{
+ "lap": "OPS55-V12S",
+ "nonce": "SZL-KIMI-OPS55-V12-20261212-3D81AE",
+ "closedUtc": "2026-12-12T09:15Z",
+ "rail": "dc_e8b5 betterwithage 0db48ea2-42bb-4903-be97-0244dd293851 Online; gpu 57/8151 MiB 0% 49C; gh core 4981/5000",
+ "workhorse": "kimi-k3.1-pro:cloud via ollama 127.0.0.1:11434 think:false; chunked 16384/call after single-shot 32768 call truncated with reasoning preamble (disclosed)",
+ "results": {
+  "batch1_security_md": "5 chunks x 8 repos (last 7) all echo ok; assembled 39/39 files; seat verify: required 39 present 39 unique 39 missing [] extra [] badTitle [] chunksOk 5",
+  "batch1_single_shot": "len=97204 done=stop echo=False parse_error (reasoning preamble despite think:false) — verify call correctly FAIL; chunked retry used instead",
+  "frontier_runbook_v2": "nonce ...-3D81AE-FR echo ok; gateGreen=false; 6 blocking red-on-head repos; per-repo remediation all ownerGate=true; doNotRunUnilaterally=[merges, secret flips, branch protection, nemotron rung-3, spend, a11oy freeze lift]"
+ },
+ "frontierAnswer": "NOT green -> parallel-audit arm executed (owner directive). Frontier push stays gated: r56 RED overall (control_pass+paired_discrimination TRUE first time), 6 red-on-head CI repos; GPU gate green now. Next frontier run is owner/sibling-owned; this seat did not fire.",
+ "files": {
+  "ops55_kimi_out_v12s_batch1_chunked.json": {
+   "sha256_lf": "2abc2e8c9cbd9fce0e2779294d405c4d90c22fd0c711175d1f055028228479f9",
+   "blob_sha1_lf": "d722c0c246b7cbee9ac864b6698f6853ccc0b501"
+  },
+  "ops55_v12s_batch1_seatverify.json": {
+   "sha256_lf": "5b2797ec91756f9e429e778d8a95442fff1be5c09058a9ba3bcdf6c57a24ec6a",
+   "blob_sha1_lf": "6e08b889ddd6000050925b8fa2cb48da61135e26"
+  },
+  "ops55_kimi_out_v12s_batch1_verify.json": {
+   "sha256_lf": "d6deb52ef436d0b166f82bd0f9b140cf7333a1e00a2b10702c5ec9678c3fa429",
+   "blob_sha1_lf": "c13cabc6e8d104c7e4528ff200517791454f28ae"
+  },
+  "ops55_kimi_out_v12s_frontier_v2.json": {
+   "sha256_lf": "f316a74f4cf91911d335c3619501c988a00d8f2beac7525a51c129b24c1694d3",
+   "blob_sha1_lf": "b5ef81bda51dc2cd4f9d47752d96ac840f89111e"
+  },
+  "ops55_v12s_hashes2.json": {
+   "sha256_lf": "d706060bb763e23cea1470207eb3ae8e0893dd017d820356880b2c3e9726b98d",
+   "blob_sha1_lf": "c7c3c56d0ad6ee24f6422fa0261200b9067ef208"
+  },
+  "ops55_v12s_status.json": {
+   "sha256_lf": "b6341444d97792a3a8e803efcd92923e1bcf6308fc5112ded08026609697d3aa",
+   "blob_sha1_lf": "955e7a46360f1b1333ec24b8bf473c05f635e508"
+  },
+  "ops55_v12s_run.log": {
+   "sha256_lf": "294adf20f40e6481a9ba114d115b2ebcc648f180586cbb33c222970e8df608e4",
+   "blob_sha1_lf": "408fe4e64f9b1a79865937c0aba2f275779ce2ad"
+  },
+  "ops55_v12s_receipt.json": {
+   "sha256_lf": "(self; see readback)",
+   "blob_sha1_lf": "(self; see readback commit)"
+  }
+ },
+ "disclosures": [
+  "Single-shot 32k batch1 codegen truncated with reasoning preamble (echo=False, verify FAIL) — disclosed, chunked retry 5/5 ok.",
+  "Frontier single-shot also echo=False; v2 with first-char-{ instruction echo ok.",
+  "run.log/hashes2 hashed before receipt write; no further appends expected (scripts finished)."
+ ],
+ "markers": [
+  "OPS55_V12S_CLOSED",
+  "NONCE_3D81AE_ECHO_OK_CHUNKED",
+  "BATCH1_39_39_EXACT",
+  "FRONTIER_NOT_GREEN_PARALLEL_AUDIT",
+  "READ_ONLY",
+  "ZERO_STOMP",
+  "NO_MERGE",
+  "NO_SECRETS",
+  "NO_SPEND",
+  "RECEIPTS_BEFORE_LEDGER"
+ ],
+ "owner_gated_untouched": [
+  "merges",
+  "secret flips",
+  "branch protection",
+  "nemotron rung-3",
+  "spend",
+  "a11oy freeze lift",
+  "frontier fire (sibling/owner-owned)"
+ ]
+}
