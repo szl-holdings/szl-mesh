@@ -1,0 +1,22 @@
+05:33:12 === v14s start nonce=SZL-KIMI-OPS55-V14-20261212-E77A41
+05:33:14 health gpu=7745 MiB, 8151 MiB, 0 %, 45 coreRemaining=4135
+05:33:15 ci frontier-console head=2026-12-12T09:23:24Z runs={'err': ''}
+05:33:16 ci szl-ops-runbook head=2026-12-01T12:13:39Z runs={'err': ''}
+05:33:17 ci szl-quant-witness head=2026-12-12T08:23:30Z runs={'err': ''}
+05:33:19 ci vertical-services head=2026-12-11T16:08:11Z runs={'err': ''}
+05:33:20 ci wink-observatory head=2026-12-12T09:49:06Z runs={'err': ''}
+05:33:21 ci pentagi head=2026-12-12T09:24:17Z runs={'err': ''}
+05:33:39 kimi plan len=9911 echo=True done=stop
+05:33:40 kimi verify echo=True verdict=FAIL
+05:33:40 hashes {"ops55_v14s_ci_health.json": "fcd080f63839", "ops55_kimi_out_v14s_frontier_plan.json": "5affbf31ec5d", "ops55_kimi_out_v14s_plan_verify.json": "12e6660344ca", "ops55_v14s_run.log": "7beb0ed234b9"}
+05:33:40 === v14s done ===
+05:33:52 runs frontier-console -> [{"conclusion": "failure", "created": "2026-12-12T09:26:03Z", "head": "61df819", "name": "Frontier Console Live Admission (read-only)", "status": "completed", "url": "https://api.github.com/repos/szl-holdings/frontier-console/actions/runs/48957631833"}, {"conclusion": "success", "created": "2026-12-
+05:33:53 runs szl-ops-runbook -> [{"conclusion": "success", "created": "2026-12-12T10:30:14Z", "head": "7959635", "name": "Outside probe (5 min)", "status": "completed", "url": "https://api.github.com/repos/szl-holdings/szl-ops-runbook/actions/runs/48963483289"}, {"conclusion": "success", "created": "2026-12-12T10:23:26Z", "head": 
+05:33:53 runs szl-quant-witness -> [{"conclusion": "success", "created": "2026-12-12T08:23:19Z", "head": "49f4780", "name": "observe", "status": "completed", "url": "https://api.github.com/repos/szl-holdings/szl-quant-witness/actions/runs/48951953111"}, {"conclusion": "failure", "created": "2026-12-12T02:24:51Z", "head": "49f4780", "
+05:33:54 runs vertical-services -> [{"conclusion": "success", "created": "2026-12-12T06:36:34Z", "head": "a906280", "name": "Uptime Monitor", "status": "completed", "url": "https://api.github.com/repos/szl-holdings/vertical-services/actions/runs/48942464767"}, {"conclusion": "failure", "created": "2026-12-11T16:08:14Z", "head": "a906
+05:33:54 runs wink-observatory -> [{"conclusion": "success", "created": "2026-12-12T09:49:11Z", "head": "af4ea74", "name": "WINK Python fullstack CI", "status": "completed", "url": "https://api.github.com/repos/szl-holdings/wink-observatory/actions/runs/48959753385"}, {"conclusion": "success", "created": "2026-12-12T09:49:11Z", "hea
+05:33:55 runs pentagi -> [{"conclusion": "success", "created": "2026-12-12T09:35:56Z", "head": "caaa4e6", "name": "E2E report", "status": "completed", "url": "https://api.github.com/repos/szl-holdings/pentagi/actions/runs/48958550458"}, {"conclusion": "success", "created": "2026-12-12T09:24:49Z", "head": "6a7432b", "name": 
+05:33:55 ci-runs saved
+05:34:34 reassess len=1754 echo=True frontierGreen=False
+05:34:34 hashes2 {"ops55_v14s_ci_health.json": "fcd080f63839", "ops55_v14s_ci_runs.json": "28d539bdc49b", "ops55_kimi_out_v14s_frontier_plan.json": "5affbf31ec5d", "ops55_kimi_out_v14s_plan_verify.json": "12e6660344ca", "ops55_kimi_out_v14s_reassess.json": "7401d2062172", "ops55_v14s_run.log": "574307633655"}
+05:34:34 === v14s done ===

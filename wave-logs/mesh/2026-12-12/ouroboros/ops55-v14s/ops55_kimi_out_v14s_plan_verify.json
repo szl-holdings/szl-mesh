@@ -1,0 +1,15 @@
+{
+ "nonce": "SZL-KIMI-OPS55-V14-20261212-E77A41",
+ "echo_ok": true,
+ "verify": {
+  "nonce": "SZL-KIMI-OPS55-V14-20261212-E77A41",
+  "fieldsPresent": [
+   "nonce",
+   "frontierGreen",
+   "recommendedPush.action",
+   "recommendedPush.order"
+  ],
+  "gatesRespected": false,
+  "verdict": "FAIL"
+ }
+}

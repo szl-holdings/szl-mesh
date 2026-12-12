@@ -1,0 +1,67 @@
+{
+ "nonce": "SZL-KIMI-OPS55-V14-20261212-E77A41",
+ "gpu": "7745 MiB, 8151 MiB, 0 %, 45",
+ "coreRemaining": "4135",
+ "repos": {
+  "frontier-console": {
+   "repo": {
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-12-12T09:23:24Z"
+   },
+   "latestRuns": {
+    "err": ""
+   }
+  },
+  "szl-ops-runbook": {
+   "repo": {
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-12-01T12:13:39Z"
+   },
+   "latestRuns": {
+    "err": ""
+   }
+  },
+  "szl-quant-witness": {
+   "repo": {
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-12-12T08:23:30Z"
+   },
+   "latestRuns": {
+    "err": ""
+   }
+  },
+  "vertical-services": {
+   "repo": {
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-12-11T16:08:11Z"
+   },
+   "latestRuns": {
+    "err": ""
+   }
+  },
+  "wink-observatory": {
+   "repo": {
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-12-12T09:49:06Z"
+   },
+   "latestRuns": {
+    "err": ""
+   }
+  },
+  "pentagi": {
+   "repo": {
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-12-12T09:24:17Z"
+   },
+   "latestRuns": {
+    "err": ""
+   }
+  }
+ }
+}

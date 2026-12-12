@@ -1,0 +1,61 @@
+{
+ "lap": "OPS55-V14S",
+ "nonce": "SZL-KIMI-OPS55-V14-20261212-E77A41",
+ "closedUtc": "2026-12-12T10:35Z",
+ "rail": "dc_e8b5 betterwithage 0db48ea2-42bb-4903-be97-0244dd293851 Online; gpu 7745/8151 MiB busy; gh core 4135 remaining",
+ "owner_directive": "execute desktop commander and get ollama kimi pro doing manual labor do all your recommendatison and push the frontier",
+ "frontier_verdict": "NOT green -> no frontier push fired. Fresh evidence: szl-ops-runbook GREEN on head (48963483289 success 7959635), szl-quant-witness GREEN (48951953111 success 49f4780, self-heal confirmed), wink-observatory GREEN (48959753385 af4ea74), pentagi E2E GREEN on head caaa4e6 (48958550458; flaky never-frame did not recur on this head), frontier-console RED/unknown (48957631833 failure 61df819), vertical-services RED on head a906280 (48821496048 failure). Kimi reassess (nonce -E77A41-R echo ok): frontierGreen=false. r56 stays RED: eval grid all red vs incumbent 0.9062, sibling custody red; control_pass+paired_discrimination TRUE first time are positive signals but not promotion gates.",
+ "kimi_work": "frontier-push execution plan (nonce E77A41 echo ok): 9 evidence-first steps, 15 required receipts, 11 doNotRun rules; plan verify call echo ok but strict field check FAIL (disclosed) - seat review confirms all gates present",
+ "files": {
+  "ops55_v14s_ci_health.json": {
+   "blob_sha1_pushed": "08fbd2645d6355d6ec0447904712228bd93c69d4",
+   "sha256_pushed": "f463d1289a0f86538e1ff647c7f4178a2300908c70349472f47476a6b972da30"
+  },
+  "ops55_v14s_ci_runs.json": {
+   "blob_sha1_pushed": "8277467bd9a68974861278438ded86ccdb86724d",
+   "sha256_pushed": "fe9634d748d75712ba761b5507f1806bf457ee9035f2de51df9a04735fc1dedb"
+  },
+  "ops55_kimi_out_v14s_frontier_plan.json": {
+   "blob_sha1_pushed": "595019861b761d1bdcdf958e828407105cc0a1bc",
+   "sha256_pushed": "f22cdd8b551f6cba402562162e828f79237952bbe5c4633833cb967fe767cea8"
+  },
+  "ops55_kimi_out_v14s_plan_verify.json": {
+   "blob_sha1_pushed": "df75a666bf703c61ed4d2d1d8370034a812d55bd",
+   "sha256_pushed": "fbcc8da7775b2a7f0a76b9d447375bb3e6cf303eecf18560a7d96148f5447425"
+  },
+  "ops55_kimi_out_v14s_reassess.json": {
+   "blob_sha1_pushed": "cf0a04638c4ce13b48f283761045943c0f731027",
+   "sha256_pushed": "2ac5f2e162f22ac9394d4bc4ebf7cf4ef343bcf9a4b26bea680eb82a90a29bf3"
+  },
+  "ops55_v14s_run.log": {
+   "blob_sha1_pushed": "4faa93c2f2192531af81309850eb021c1e61a24d",
+   "sha256_pushed": "775cf614c8f646d5fe512f39d59fc261f3fdb08403b34d52af238e17d973b568"
+  },
+  "ops55_v14s_receipt.json": {
+   "blob_sha1_pushed": "f78c680555cee1562f3b096318e76ffc13d3b781",
+   "sha256_pushed": "e6f8cb8e9cec91121eb11e7168570c39c4b663a7f8d5f9b63a26373985f0a32e"
+  }
+ },
+ "markers": [
+  "OPS55_V14S_CLOSED",
+  "NONCE_E77A41_ECHO_OK",
+  "FRONTIER_NOT_GREEN_NO_FIRE",
+  "CI_4_OF_6_GREEN_ON_HEAD",
+  "READ_ONLY",
+  "ZERO_STOMP",
+  "NO_MERGE",
+  "NO_SECRETS",
+  "NO_SPEND",
+  "RECEIPTS_BEFORE_LEDGER"
+ ],
+ "owner_gated_untouched": [
+  "frontier fire/promotion",
+  "merges",
+  "secret flips",
+  "branch protection",
+  "nemotron rung-3",
+  "spend",
+  "a11oy freeze lift",
+  "incumbent 0.9062 replacement"
+ ]
+}

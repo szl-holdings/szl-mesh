@@ -1,0 +1,209 @@
+{
+ "nonce": "SZL-KIMI-OPS55-V14-20261212-E77A41",
+ "runs": {
+  "frontier-console": [
+   {
+    "conclusion": "failure",
+    "created": "2026-12-12T09:26:03Z",
+    "head": "61df819",
+    "name": "Frontier Console Live Admission (read-only)",
+    "status": "completed",
+    "url": "https://api.github.com/repos/szl-holdings/frontier-console/actions/runs/48957631833"
+   },
+   {
+    "conclusion": "success",
+    "created": "2026-12-12T09:23:38Z",
+    "head": "109186b",
+    "name": "SZL Public Experience v3 Contract",
+    "status": "completed",
+    "url": "https://api.github.com/repos/szl-holdings/frontier-console/actions/runs/48957411175"
+   },
+   {
+    "conclusion": "success",
+    "created": "2026-12-12T09:23:38Z",
+    "head": "109186b",
+    "name": "Secret Scan (Gitleaks)",
+    "status": "completed",
+    "url": "https://api.github.com/repos/szl-holdings/frontier-console/actions/runs/48957411169"
+   },
+   {
+    "conclusion": "success",
+    "created": "2026-12-12T09:23:38Z",
+    "head": "109186b",
+    "name": "Frontier Console Source Contract",
+    "status": "completed",
+    "url": "https://api.github.com/repos/szl-holdings/frontier-console/actions/runs/48957411153"
+   }
+  ],
+  "szl-ops-runbook": [
+   {
+    "conclusion": "success",
+    "created": "2026-12-12T10:30:14Z",
+    "head": "7959635",
+    "name": "Outside probe (5 min)",
+    "status": "completed",
+    "url": "https://api.github.com/repos/szl-holdings/szl-ops-runbook/actions/runs/48963483289"
+   },
+   {
+    "conclusion": "success",
+    "created": "2026-12-12T10:23:26Z",
+    "head": "7959635",
+    "name": "Outside probe (5 min)",
+    "status": "completed",
+    "url": "https://api.github.com/repos/szl-holdings/szl-ops-runbook/actions/runs/48962870923"
+   },
+   {
+    "conclusion": "success",
+    "created": "2026-12-12T10:13:39Z",
+    "head": "7959635",
+    "name": "Outside probe (5 min)",
+    "status": "completed",
+    "url": "https://api.github.com/repos/szl-holdings/szl-ops-runbook/actions/runs/48961960146"
+   },
+   {
+    "conclusion": "success",
+    "created": "2026-12-12T09:59:40Z",
+    "head": "7959635",
+    "name": "Outside probe (5 min)",
+    "status": "completed",
+    "url": "https://api.github.com/repos/szl-holdings/szl-ops-runbook/actions/runs/48960669413"
+   }
+  ],
+  "szl-quant-witness": [
+   {
+    "conclusion": "success",
+    "created": "2026-12-12T08:23:19Z",
+    "head": "49f4780",
+    "name": "observe",
+    "status": "completed",
+    "url": "https://api.github.com/repos/szl-holdings/szl-quant-witness/actions/runs/48951953111"
+   },
+   {
+    "conclusion": "failure",
+    "created": "2026-12-12T02:24:51Z",
+    "head": "49f4780",
+    "name": "observe",
+    "status": "completed",
+    "url": "https://api.github.com/repos/szl-holdings/szl-quant-witness/actions/runs/48919011504"
+   },
+   {
+    "conclusion": "success",
+    "created": "2026-12-11T20:26:26Z",
+    "head": "49f4780",
+    "name": "Secret Scan (Gitleaks)",
+    "status": "completed",
+    "url": "https://api.github.com/repos/szl-holdings/szl-quant-witness/actions/runs/48868807575"
+   },
+   {
+    "conclusion": "success",
+    "created": "2026-12-11T20:26:26Z",
+    "head": "49f4780",
+    "name": "Scorecard",
+    "status": "completed",
+    "url": "https://api.github.com/repos/szl-holdings/szl-quant-witness/actions/runs/48868807296"
+   }
+  ],
+  "vertical-services": [
+   {
+    "conclusion": "success",
+    "created": "2026-12-12T06:36:34Z",
+    "head": "a906280",
+    "name": "Uptime Monitor",
+    "status": "completed",
+    "url": "https://api.github.com/repos/szl-holdings/vertical-services/actions/runs/48942464767"
+   },
+   {
+    "conclusion": "failure",
+    "created": "2026-12-11T16:08:14Z",
+    "head": "a906280",
+    "name": "Vertical Services \u00e2\u20ac\u201d test, publish, probe, and attest",
+    "status": "completed",
+    "url": "https://api.github.com/repos/szl-holdings/vertical-services/actions/runs/48821496048"
+   },
+   {
+    "conclusion": "success",
+    "created": "2026-12-11T16:08:14Z",
+    "head": "a906280",
+    "name": "Scorecard",
+    "status": "completed",
+    "url": "https://api.github.com/repos/szl-holdings/vertical-services/actions/runs/48821495706"
+   },
+   {
+    "conclusion": "success",
+    "created": "2026-12-11T16:08:14Z",
+    "head": "a906280",
+    "name": "CodeQL",
+    "status": "completed",
+    "url": "https://api.github.com/repos/szl-holdings/vertical-services/actions/runs/48821495508"
+   }
+  ],
+  "wink-observatory": [
+   {
+    "conclusion": "success",
+    "created": "2026-12-12T09:49:11Z",
+    "head": "af4ea74",
+    "name": "WINK Python fullstack CI",
+    "status": "completed",
+    "url": "https://api.github.com/repos/szl-holdings/wink-observatory/actions/runs/48959753385"
+   },
+   {
+    "conclusion": "success",
+    "created": "2026-12-12T09:49:11Z",
+    "head": "af4ea74",
+    "name": "SBOM generation",
+    "status": "completed",
+    "url": "https://api.github.com/repos/szl-holdings/wink-observatory/actions/runs/48959753250"
+   },
+   {
+    "conclusion": "success",
+    "created": "2026-12-12T09:49:11Z",
+    "head": "af4ea74",
+    "name": "validate",
+    "status": "completed",
+    "url": "https://api.github.com/repos/szl-holdings/wink-observatory/actions/runs/48959753212"
+   },
+   {
+    "conclusion": "success",
+    "created": "2026-12-12T09:49:11Z",
+    "head": "af4ea74",
+    "name": "WINK real Chromium static 3D source canary",
+    "status": "completed",
+    "url": "https://api.github.com/repos/szl-holdings/wink-observatory/actions/runs/48959753139"
+   }
+  ],
+  "pentagi": [
+   {
+    "conclusion": "success",
+    "created": "2026-12-12T09:35:56Z",
+    "head": "caaa4e6",
+    "name": "E2E report",
+    "status": "completed",
+    "url": "https://api.github.com/repos/szl-holdings/pentagi/actions/runs/48958550458"
+   },
+   {
+    "conclusion": "success",
+    "created": "2026-12-12T09:24:49Z",
+    "head": "6a7432b",
+    "name": "Docker build and push",
+    "status": "completed",
+    "url": "https://api.github.com/repos/szl-holdings/pentagi/actions/runs/48957516362"
+   },
+   {
+    "conclusion": "failure",
+    "created": "2026-12-12T09:24:49Z",
+    "head": "6a7432b",
+    "name": "E2E",
+    "status": "completed",
+    "url": "https://api.github.com/repos/szl-holdings/pentagi/actions/runs/48957516340"
+   },
+   {
+    "conclusion": "success",
+    "created": "2026-12-12T09:24:49Z",
+    "head": "6a7432b",
+    "name": "CodeQL",
+    "status": "completed",
+    "url": "https://api.github.com/repos/szl-holdings/pentagi/actions/runs/48957516332"
+   }
+  ]
+ }
+}

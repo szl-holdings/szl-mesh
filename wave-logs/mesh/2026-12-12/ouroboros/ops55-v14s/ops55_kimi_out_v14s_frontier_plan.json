@@ -1,0 +1,168 @@
+{
+ "nonce": "SZL-KIMI-OPS55-V14-20261212-E77A41",
+ "done_reason": "stop",
+ "echo_ok": true,
+ "result": {
+  "nonce": "SZL-KIMI-OPS55-V14-20261212-E77A41",
+  "frontierGreen": false,
+  "evidence": [
+   {
+    "fact": "frontier_r56_overall",
+    "status": "RED",
+    "receipt_required": "r56 frontier aggregate report and run identifier"
+   },
+   {
+    "fact": "frontier_r56_control_pass",
+    "status": "TRUE_FIRST_TIME",
+    "interpretation": "Positive signal only; does not override RED overall"
+   },
+   {
+    "fact": "frontier_r56_paired_discrimination",
+    "status": "TRUE_FIRST_TIME",
+    "interpretation": "Requires paired-effect validation before promotion"
+   },
+   {
+    "fact": "r56_sibling_custody",
+    "status": "RED",
+    "action": "Treat as a promotion blocker and custody failure, not as a tuning failure"
+   },
+   {
+    "fact": "r56_eval_grid_vs_incumbent_0_9062",
+    "status": "ALL_RED",
+    "action": "No frontier promotion, incumbent replacement, or score-threshold weakening"
+   },
+   {
+    "fact": "gpu_gate",
+    "status": "GREEN",
+    "snapshot": "7745 MiB, 8151 MiB, 0 %, 45",
+    "caveat": "GPU admission is necessary but not sufficient"
+   },
+   {
+    "fact": "coreRemaining",
+    "value": "4135",
+    "action": "Use existing quota only; no purchases or paid escalation"
+   },
+   {
+    "fact": "CI_snapshot_completeness",
+    "status": "INSUFFICIENT_FOR_GREEN",
+    "detail": "All six repositories return latestRuns.err as an empty string but supply no runs, conclusions, commit SHAs, check names, logs, or artifact links"
+   },
+   {
+    "repo": "frontier-console",
+    "default_branch": "main",
+    "pushed_at": "2026-12-12T09:23:24Z",
+    "ci_evidence": "missing"
+   },
+   {
+    "repo": "szl-ops-runbook",
+    "default_branch": "main",
+    "pushed_at": "2026-12-01T12:13:39Z",
+    "ci_evidence": "missing"
+   },
+   {
+    "repo": "szl-quant-witness",
+    "default_branch": "main",
+    "pushed_at": "2026-12-12T08:23:30Z",
+    "ci_evidence": "missing"
+   },
+   {
+    "repo": "vertical-services",
+    "default_branch": "main",
+    "pushed_at": "2026-12-11T16:08:11Z",
+    "ci_evidence": "missing"
+   },
+   {
+    "repo": "wink-observatory",
+    "default_branch": "main",
+    "pushed_at": "2026-12-12T09:49:06Z",
+    "ci_evidence": "missing"
+   },
+   {
+    "repo": "pentagi",
+    "default_branch": "main",
+    "pushed_at": "2026-12-12T09:24:17Z",
+    "ci_evidence": "missing"
+   }
+  ],
+  "recommendedPush": {
+   "action": "PUSH_BY_EVIDENCE_NOT_PROMOTION: freeze r56 as a non-promotable diagnostic candidate, obtain immutable per-repo CI receipts, repair and independently re-verify sibling custody, then run the smallest predeclared no-spend reproduction of control_pass and paired_discrimination. Preserve incumbent 0.9062 and the complete eval grid. Advance only on explicit evidence gates; otherwise stop with a red frontier and publish receipts. Do not infer repository health from empty latestRuns objects.",
+   "order": [
+    {
+     "step": 1,
+     "operation": "Pin the r56 candidate, incumbent 0.9062, evaluation dataset/version, seeds, code SHAs, configuration digest, environment, and artifact manifest in append-only records.",
+     "gate": "No promotion or further execution until identifiers and immutable inputs are recorded"
+    },
+    {
+     "step": 2,
+     "operation": "Query default-branch and candidate-head runs for all six repos, recording run IDs, head SHAs, event, status, conclusion, required-check names, timestamps, and permalinks. Distinguish red, missing, pending, stale, and query-failure states.",
+     "gate": "The claimed six red-on-head states must be demonstrated; empty latestRuns remains unknown rather than green"
+    },
+    {
+     "step": 3,
+     "operation": "Triage failures in dependency order: szl-ops-runbook for authoritative procedure, szl-quant-witness for measurement/custody integrity, vertical-services and pentagi for execution dependencies, frontier-console for reporting, and wink-observatory for observation. Reorder only when logs prove a different dependency chain.",
+     "gate": "Use fresh logs and isolated, attributable fixes; do not use blanket reruns to erase failures"
+    },
+    {
+     "step": 4,
+     "operation": "Repair r56 sibling-custody before optimizing eval metrics. Verify unique sibling identities, immutable lineage, isolation, artifact ownership, no cross-sibling reads/writes, no shared mutable state, complete cleanup, and independent custody replay.",
+     "gate": "Custody must pass on a fresh isolated run with negative controls; failure terminates the push"
+    },
+    {
+     "step": 5,
+     "operation": "Predeclare a minimal r57 diagnostic protocol without changing the incumbent, thresholds, grid, or endpoint definitions. Test whether the two first-time TRUE signals reproduce under paired comparison and whether custody is causal. Include positive and negative controls and retain all failures.",
+     "gate": "GPU green alone cannot authorize execution; require valid inputs, available existing quota, and successful custody replay"
+    },
+    {
+     "step": 6,
+     "operation": "Run the smallest admissible paired reproduction on isolated candidate infrastructure. Preserve incumbent 0.9062 as the comparator and keep the complete eval grid visible, including every red cell.",
+     "gate": "A single control_pass or paired_discrimination TRUE is not a promotion gate"
+    },
+    {
+     "step": 7,
+     "operation": "If signals reproduce, expand only to the next predeclared evaluation slice and require r57 overall GREEN, sibling custody GREEN, complete eval-grid success against the unchanged incumbent, and independently validated paired discrimination. If any gate is red, stop and retain r56/r57 as diagnostic artifacts.",
+     "gate": "No score is declared better without the existing statistical and grid criteria"
+    },
+    {
+     "step": 8,
+     "operation": "Publish a frontier decision packet containing the candidate verdict, CI matrix, custody proof, paired results, full grid, GPU/quota receipts, artifact hashes, unresolved failures, and next smallest experiment. Mark the frontier RED until every stated gate is green.",
+     "gate": "Report only; no merge, deployment, incumbent replacement, secret change, protection change, or freeze lift"
+    },
+    {
+     "step": 9,
+     "operation": "Route any genuinely required a11oy change through the authorized freeze owner and stop pending that separate decision.",
+     "gate": "No unilateral freeze exception"
+    }
+   ],
+   "receiptsRequired": [
+    "r56 overall-RED report with run ID, candidate SHA, configuration digest, timestamp, and immutable artifact links",
+    "First-time control_pass=TRUE and paired_discrimination=TRUE raw outputs, definitions, comparator identity, and prior-run history establishing first occurrence",
+    "Incumbent 0.9062 provenance and the complete r56 all-red eval grid with cell-level logs, metrics, thresholds, seeds, and dataset version",
+    "Sibling-custody failure logs, lineage map, isolation/negative-control tests, repair diff if any, and independent fresh-run replay receipt",
+    "Per-repo run inventory for frontier-console, szl-ops-runbook, szl-quant-witness, vertical-services, wink-observatory, and pentagi with head SHA, run ID, event, status, conclusion, required checks, and permalink",
+    "Explicit unknown/missing-CI classification where latestRuns contains no evidence; no green inference from err=\"\"",
+    "Fresh failing-job logs and targeted rerun receipts showing the same head SHA or an attributable new candidate SHA",
+    "Predeclared minimal r57 protocol, hypotheses, stop conditions, unchanged comparator/grid/threshold attestation, and reviewer/operator identity",
+    "Fresh isolated-run receipt for custody, control_pass, paired_discrimination, and overall status, including negative controls and all failed attempts",
+    "Paired statistical output with pairing key, sample count, effect size, uncertainty, and predefined decision criterion",
+    "GPU before/after utilization and temperature readings, job identity, isolation evidence, and confirmation that the green gate remained valid at dispatch",
+    "Core quota before/after record using the supplied 4135 baseline where applicable, plus zero-spend attestation",
+    "Immutable artifact manifest with hashes and storage locations for logs, configurations, metrics, and decision reports",
+    "Final go/no-go packet showing every promotion gate and retaining frontier RED if any required receipt is absent or any gate fails",
+    "Separate authorized-owner decision receipt for any requested a11oy freeze change; absence means no change"
+   ]
+  },
+  "doNotRun": [
+   "Do not merge any branch or pull request",
+   "Do not promote r56, replace incumbent 0.9062, deploy the candidate, or label the frontier green",
+   "Do not treat control_pass or paired_discrimination first-time TRUE as overriding overall RED, sibling-custody RED, or the all-red eval grid",
+   "Do not flip, rotate, reveal, create, or alter secrets or secret configuration",
+   "Do not change, bypass, weaken, or request an exception to branch protection",
+   "Do not run nemotron rung-3 or prepare an indirect route to it",
+   "Do not spend money, buy quota, enable paid autoscaling, or initiate billable services",
+   "Do not lift, relax, suspend, or work around the a11oy freeze unilaterally",
+   "Do not launch broad eval sweeps, tuning searches, or repeated reruns before custody and CI evidence are resolved",
+   "Do not alter thresholds, hide red cells, drop siblings, cherry-pick seeds, or redefine metrics to obtain green",
+   "Do not infer CI health from pushed_at, default_branch, archived=false, GPU green, or empty latestRuns objects"
+  ]
+ }
+}
