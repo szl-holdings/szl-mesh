@@ -1,0 +1,23 @@
+{
+ "viewer": "ERR gh: Not Found (HTTP 404)\n",
+ "gh_core_remaining": "2004",
+ "prs": {
+  "szl-constellation-staging": {
+   "pull": "{\"head_ref\":\"chore/security-md-ops55\",\"head_sha\":\"483bb324cf387add148e86a0915a8a08ee67d9ae\",\"merged\":false,\"state\":\"open\",\"title\":\"chore: add SECURITY.md (ops55 rollout)\"}",
+   "combined_status": "{\"state\":\"pending\",\"total_count\":0}",
+   "check_runs": "{\"check_runs\":[],\"total_count\":0}",
+   "diff_sha256": "ed1a45082eee265497b58344aa0243bcd94badee7607c7a4129545c48bc57c7e",
+   "diff_len": 2453
+  },
+  "szl-pref-arena-private": {
+   "pull": "{\"head_ref\":\"chore/security-md-ops55\",\"head_sha\":\"5a2dc293a2d883be4888c242687bdf03bfbcff60\",\"merged\":false,\"state\":\"open\",\"title\":\"chore: add SECURITY.md (ops55 rollout)\"}",
+   "combined_status": "{\"state\":\"pending\",\"total_count\":0}",
+   "check_runs": "{\"check_runs\":[],\"total_count\":0}",
+   "diff_sha256": "97b8a84f63926e1236a85835dedeebd6f91e9a3a6f62e5c9cd7e49ff9e6b26f8",
+   "diff_len": 2450
+  }
+ },
+ "ollama_ps": "{\"models\":[]}",
+ "ollama_tags": "{\"models\":[{\"name\":\"nemotron-3-ultra:cloud\",\"model\":\"nemotron-3-ultra:cloud\",\"remote_model\":\"nemotron-3-ultra\",\"remote_host\":\"https://ollama.com\",\"modified_at\":\"2026-12-06T23:17:49.3942599-05:00\",\"size\":310,\"digest\":\"fc1664751465a5e51617ff404f0f9be8fd89aef8d8ce9dc32599a26e239dc100\",\"details\":{\"parent_model\":\"\",\"format\":\"\",\"family\":\"\",\"families\":null,\"parameter_size\":\"550B\",\"quantization_level\":\"\",\"context_length\":262144,\"embedding_length\":4096},\"capabilities\":[\"completion\",\"thinking\",\"tools\"]},{\"name\":\"Qwen/Qwen2.5-Coder-1.5B-Instruct:latest\",\"model\":\"Qwen/Qwen2.5-Coder-1.5B-Instruct:latest\",\"modified_at\":\"2026-12-02T07:15:03.5438505-05:00\",\"size\":986061717,\"digest\":\"a4fd5721d7fe8ecf09adb9dd6237f7272e949993c21346dea7d37e7d4e21d3fd\",\"details\":{\"parent_model\":\"qwen2.5-coder:1.5b\",\"format\":\"gguf\",\"family\":\"qwen2\",\"families\":[\"qwen2\"],\"parameter_size\":\"1.5B\",\"quantization_level\":\"Q4_K_M\",\"context_length\":32768,\"embedding_length\":1536,\"runner\":\"llamacpp\"},\"capabilities\":[\"completion\",\"tools\",\"insert\"]},{\"name\":\"hf.co/SZLHOLDINGS/SZL-Qwen2.5-7B-Instruct-GGUF:Q4_K_M\",\"model\":\"hf.co/SZLHOLDINGS/SZL-Qwen2.5-7B-Instruct-GGUF:Q4_K_M\",\"modified_at\":\"2026-12-01T21:16:36.076428-05:00\",\"size\":4683076003,\"digest\":\"09b7b50f3e890ba47bef7e78705191e7db7ea16c973eeb8368865909682e4418\",\"details\":{\"parent_model\":\"\",\"format\":\"gguf\",\"family\":\"qwen2\",\"families\":[\"qwen2\"],\"parameter_size\":\"7.62B\",\"quantization_level\":\"Q4_K_M\",\"context_length\":32768,\"embedding_length\":3584,\"runner\":\"ggml\"},\"capabilities\"",
+ "gpu_probe": "7910 MiB, 8151 MiB, 0 %"
+}
