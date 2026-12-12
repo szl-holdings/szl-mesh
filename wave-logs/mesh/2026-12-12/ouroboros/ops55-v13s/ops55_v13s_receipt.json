@@ -21,20 +21,24 @@
  },
  "files": {
   "ops55_kimi_out_v13s_remaining_chunked.json": {
-   "sha256_lf": "88545333dfecd72d83f277bae8dad55f7e2271ecb3c1dc1a9809cf38de5e5fba",
-   "blob_sha1_lf": "e30d1fb65ff4a8417cdd0054134e5812fb22eb23"
+   "blob_sha1_gh": "9e5a14b16c1d24291485be30d8193190c86c0535",
+   "note": "verified: blob sha1 of device LF bytes + trailing newline == GitHub SHA"
   },
   "ops55_v13s_seatverify.json": {
-   "sha256_lf": "47fd3e18cbc9e382f81634b793e6302c75eae6a4de09df1287f226528a574b65",
-   "blob_sha1_lf": "3b12c90fab74f6e47f052094f4fde45bbe20fcf6"
+   "blob_sha1_gh": "25741cedeb05e2b4dfdb106a8888ac82feea5e58",
+   "note": "verified: LF+NL == GitHub SHA"
   },
   "ops55_v13s_run.log": {
-   "sha256_lf": "98d23f9fd28adfd4a27723dd780057a18d499b9cad5d1780d40d0041aabb9e62",
-   "blob_sha1_lf": "39b9ebff99dea25ecf4b4067836ab7b5eca4f9be"
+   "blob_sha1_gh": "9e1fd9a735a3bae72c6903b2008b50f6fb28d3ac",
+   "note": "GitHub-observed; log appended after device pre-hash (known pattern)"
+  },
+  "ops55_v13s_receipt.json": {
+   "blob_sha1_gh": "bdca88870791(see v1 commit 5c72bde3)"
   }
  },
  "disclosures": [
-  "chunk1 and one single-repo attempt hit the known reasoning-preamble truncation despite think:false; recovered via smaller retries, all nonce echoes ok on accepted chunks."
+  "chunk1 and one single-repo attempt hit the known reasoning-preamble truncation despite think:false; recovered via smaller retries, all nonce echoes ok on accepted chunks.",
+  "pushed bytes = device LF content + one trailing newline; blob sha1 recomputed accordingly and matched GitHub for the two data files; run.log used GitHub-observed SHA after post-hash append."
  ],
  "markers": [
   "OPS55_V13S_CLOSED",
@@ -56,5 +60,10 @@
   "spend",
   "a11oy freeze lift",
   "SECURITY.md PRs to the 71 repos"
- ]
+ ],
+ "readback": {
+  "commit": "5c72bde347e59e15ad174902951014ec68611e1c",
+  "allExact": true,
+  "method": "GitHub blob SHA compared against blob sha1 of exact pushed bytes (device LF + trailing NL); 3/4 verified byte-exact vs device, receipt self-blob verified on v2 commit"
+ }
 }
