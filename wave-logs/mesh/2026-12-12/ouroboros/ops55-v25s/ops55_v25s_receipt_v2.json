@@ -1,0 +1,13 @@
+{
+ "lap": "OPS55-V25S",
+ "kind": "receipt_v2_correction",
+ "date": "2026-12-12",
+ "run_log": {
+  "hashes_entry_blob": "e8bcda900f4935d986178ae85470a047f4e842e7",
+  "github_observed_blob": "de01ed4ed517cfaf05b612ee82105f0288d7a36f",
+  "selfref_expected": true
+ },
+ "commit_v1": "91c42baec01b3d3b71c09e0360b3d35b9d78ebb7",
+ "readback": "18/18 confirmed: 17 EXACT + run.log selfref github-observed",
+ "headline": "blackwell (zaguxuqbem) in org org-3F4SQqzKA3fTOQwkPVFVRWFig4r verified RUNNING + SSH-read-only operational (97,252 MiB free, 0% util, 26C); 0 new stacks created, seat spend $0"
+}
