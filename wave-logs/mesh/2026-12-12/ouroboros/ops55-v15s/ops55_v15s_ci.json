@@ -1,0 +1,119 @@
+{
+ "nonce": "SZL-NEMO-OPS55-V15-20261212",
+ "ci": {
+  "frontier-console": {
+   "pushed_at": "2026-12-12T09:23:24Z",
+   "runs": [
+    {
+     "conclusion": "failure",
+     "created": null,
+     "head": "61df819",
+     "id": 48957631833,
+     "name": "Frontier Console Live Admission (read-only)"
+    },
+    {
+     "conclusion": "success",
+     "created": null,
+     "head": "109186b",
+     "id": 48957411175,
+     "name": "SZL Public Experience v3 Contract"
+    }
+   ]
+  },
+  "vertical-services": {
+   "pushed_at": "2026-12-11T16:08:11Z",
+   "runs": [
+    {
+     "conclusion": "success",
+     "created": null,
+     "head": "a906280",
+     "id": 48942464767,
+     "name": "Uptime Monitor"
+    },
+    {
+     "conclusion": "failure",
+     "created": null,
+     "head": "a906280",
+     "id": 48821496048,
+     "name": "Vertical Services \u00e2\u20ac\u201d test, publish, probe, and attest"
+    }
+   ]
+  },
+  "szl-ops-runbook": {
+   "pushed_at": "2026-12-01T12:13:39Z",
+   "runs": [
+    {
+     "conclusion": "success",
+     "created": null,
+     "head": "7959635",
+     "id": 48964245684,
+     "name": "Outside probe (5 min)"
+    },
+    {
+     "conclusion": "success",
+     "created": null,
+     "head": "7959635",
+     "id": 48963483289,
+     "name": "Outside probe (5 min)"
+    }
+   ]
+  },
+  "szl-quant-witness": {
+   "pushed_at": "2026-12-12T08:23:30Z",
+   "runs": [
+    {
+     "conclusion": "success",
+     "created": null,
+     "head": "49f4780",
+     "id": 48951953111,
+     "name": "observe"
+    },
+    {
+     "conclusion": "failure",
+     "created": null,
+     "head": "49f4780",
+     "id": 48919011504,
+     "name": "observe"
+    }
+   ]
+  },
+  "wink-observatory": {
+   "pushed_at": "2026-12-12T10:34:50Z",
+   "runs": [
+    {
+     "conclusion": "success",
+     "created": null,
+     "head": "4af244e",
+     "id": 48963911453,
+     "name": "Trivy filesystem scan"
+    },
+    {
+     "conclusion": "failure",
+     "created": null,
+     "head": "4af244e",
+     "id": 48963911347,
+     "name": "WINK real Chromium static 3D source canary"
+    }
+   ]
+  },
+  "pentagi": {
+   "pushed_at": "2026-12-12T10:34:46Z",
+   "runs": [
+    {
+     "conclusion": null,
+     "created": null,
+     "head": "a9356f5",
+     "id": 48963906135,
+     "name": "Docker build and push"
+    },
+    {
+     "conclusion": null,
+     "created": null,
+     "head": "a9356f5",
+     "id": 48963906111,
+     "name": "E2E"
+    }
+   ]
+  }
+ }
+}

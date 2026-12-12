@@ -1,0 +1,71 @@
+{
+ "model": "nemotron-3-ultra:cloud",
+ "nonce": "SZL-NEMO-OPS55-V15-20261212-C42F90",
+ "done_reason": "stop",
+ "echo_ok": true,
+ "result": {
+  "nonce": "SZL-NEMO-OPS55-V15-20261212-C42F90",
+  "remediation": [
+   {
+    "repo": "frontier-console",
+    "failingRun": 48957631833,
+    "head": "61df819",
+    "hypothesis": "Frontier Console Live Admission (read-only) run failing; likely transient flakiness or permission issue in read-only admission validation step.",
+    "diagnosticSteps": [
+     "Pull logs for run 48957631833 via gh api /repos/szl-holdings/frontier-console/actions/runs/48957631833/logs",
+     "Check workflow file .github/workflows/frontier-console-admission.yml for read-only permission scope",
+     "Verify GITHUB_TOKEN permissions block includes contents: read and statuses: read",
+     "Re-run failed job with debug logging enabled to capture admission decision payload"
+    ],
+    "proposedPatchSketch": "Adjust workflow permissions:\n```yaml\npermissions:\n  contents: read\n  statuses: read\n  id-token: write\n```\nAdd retry step with backoff for admission API call.",
+    "ownerGate": true
+   },
+   {
+    "repo": "vertical-services",
+    "failingRun": 48821496048,
+    "head": "a906280",
+    "hypothesis": "'Vertical Services test, publish, probe, and attest' failing on same head as passing Uptime Monitor; likely publish/probe step failure (artifact upload, registry auth, or attestation signing).",
+    "diagnosticSteps": [
+     "Fetch logs for run 48821496048 via gh api /repos/szl-holdings/vertical-services/actions/runs/48821496048/logs",
+     "Identify which job (test/publish/probe/attest) failed and its error code",
+     "Check OIDC trust configuration for registry publish step",
+     "Verify cosign/fulcio keys for attestation step are not expired",
+     "Compare workflow matrix between passing and failing runs"
+    ],
+    "proposedPatchSketch": "Add conditional retry for publish step:\n```yaml\n- name: Publish with retry\n  uses: ./.github/actions/retry-publish\n  with:\n    attempts: 3\n    backoff: 10\n```\nEnsure attest step uses keyless signing with updated fulcio root CA.",
+    "ownerGate": true
+   },
+   {
+    "repo": "szl-quant-witness",
+    "failingRun": 48919011504,
+    "head": "49f4780",
+    "hypothesis": "Duplicate 'observe' runs on same head with one success and one failure; likely race condition in observer startup or resource contention (port bind, DB lock).",
+    "diagnosticSteps": [
+     "Download logs for both runs 48919011504 (fail) and 48951953111 (success)",
+     "Diff the observer initialization sequences",
+     "Check for ephemeral port exhaustion or SQLite lock errors in failed run",
+     "Verify concurrency group settings in workflow to prevent parallel observe runs",
+     "Inspect healthcheck timeout values in docker-compose.observer.yml"
+    ],
+    "proposedPatchSketch": "Add concurrency control and healthcheck hardening:\n```yaml\nconcurrency:\n  group: observe-${{ github.ref }}\n  cancel-in-progress: true\n```\nIncrease healthcheck interval/timeout in docker-compose:\n```yaml\nhealthcheck:\n  interval: 10s\n  timeout: 5s\n  retries: 12\n```",
+    "ownerGate": true
+   },
+   {
+    "repo": "wink-observatory",
+    "failingRun": 48963911347,
+    "head": "4af244e",
+    "hypothesis": "'WINK real Chromium static 3D source canary' failing while Trivy scan passes; likely Chromium headless GPU/GL context issue in CI runner or missing shared memory (/dev/shm) for 3D rendering.",
+    "diagnosticSteps": [
+     "Get logs for run 48963911347 via gh api /repos/szl-holdings/wink-observatory/actions/runs/48963911347/logs",
+     "Search for 'GPU', 'GL', 'viz', 'shared memory', or 'oom' in logs",
+     "Check runner spec: ubuntu-latest may lack GPU; verify if using self-hosted with GPU",
+     "Inspect docker run args for --shm-size and --gpus all",
+     "Compare canary test command between local dev and CI"
+    ],
+    "proposedPatchSketch": "Add shared memory and virtual display to canary job:\n```yaml\n- name: Run 3D canary\n  run: |\n    docker run --rm \\\n      --shm-size=2g \\\n      -e DISPLAY=:99 \\\n      wink/canary:latest\n  env:\n    QT_QPA_PLATFORM: offscreen\n```\nAdd xvfb pre-step if not present.",
+    "ownerGate": true
+   }
+  ],
+  "frontierNote": "Pentagi runs (48963906135, 48963906111) show null conclusion \u2014 likely still running or queued; no remediation needed yet. szl-ops-runbook all green. Monitor pentagi for completion."
+ }
+}

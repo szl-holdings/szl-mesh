@@ -1,0 +1,55 @@
+{
+ "lap": "OPS55-V15S",
+ "nemoNonce": "SZL-NEMO-OPS55-V15-20261212-C42F90",
+ "kimiNonce": "SZL-KIMI-OPS55-V15-20261212-C42F90",
+ "closedUtc": "2026-12-12T10:41Z",
+ "rail": "dc_e8b5 betterwithage 0db48ea2-42bb-4903-be97-0244dd293851 Online; gpu 4812/8151 MiB; gh core 3651",
+ "owner_directive": "execute desktop commander and get ollama kimi pro doing manual labor do all your recommendatison and push the frontier execute on all your recommendations get nemotron to do manual labor to",
+ "nemotron_manual_labor": "nemotron-3-ultra:cloud via ollama 127.0.0.1:11434 think:false produced remediation runbook for the 4 red/pending repos (frontier-console 48957631833, vertical-services 48821496048, szl-quant-witness 48919011504, wink-observatory 48963911347) with diagnosticSteps + proposedPatchSketch, all ownerGate=true, nonce echo ok, done=stop. This is CODEGEN manual labor only - nemotron rung-3 eval NOT touched (still owner-gated).",
+ "kimi_cross_verify": "kimi-k3.1-pro:cloud verified nemotron output: echo ok, verdict PASS (gatesOk, secretsFree).",
+ "frontier_verdict": "STILL not green -> no frontier fire: frontier-console admission red (48957631833 on 61df819), vertical-services release red on head a906280 (48821496048), wink canary red on new head 4af244e (48963911347), pentagi E2E pending on new head a9356f5 (48963906111 in progress); szl-ops-runbook + szl-quant-witness green. r56 RED overall stands; control_pass+paired_discrimination TRUE are signals not gates.",
+ "files": {
+  "ops55_v15s_env.json": {
+   "blob_sha1_pushed": "2f96caf7b9cd965fdea6bf29bc09768518fa144f",
+   "sha256_pushed": "43626a058a323dde18102928633fc23da4012c842e8a082e8b172a78750d3495"
+  },
+  "ops55_v15s_ci.json": {
+   "blob_sha1_pushed": "e418f2a85b62a1bf6b3ebaf6274b3ea087b49241",
+   "sha256_pushed": "be652ccd19036df25e71eb23b5e984af36e2d6d29b14d138c1a3e2bc6487f195"
+  },
+  "ops55_nemo_out_v15s.json": {
+   "blob_sha1_pushed": "3fbe2d5d45fb3bb8e20dc8f906c3426085af2694",
+   "sha256_pushed": "d6a010db51818a5a1fed55f24b9157a08bd1a8acdfa9a41692942159f40b008e"
+  },
+  "ops55_kimi_out_v15s_verify.json": {
+   "blob_sha1_pushed": "444b93f96eaf468a4c611c536e7756448483eb50",
+   "sha256_pushed": "4be629c6a4de8edfa00f34b9d8a80b4a84d011ad8c65e4d5083dd64e1e5a1d18"
+  },
+  "ops55_v15s_run.log": {
+   "blob_sha1_pushed": "be7ebd7babd3aa704ae417bd8d56dee11873a10f",
+   "sha256_pushed": "f20cdbef92320eecfc959a3fb1dcbbe73f15aa6e457c7c750fd44b5b44c18e6e"
+  }
+ },
+ "markers": [
+  "OPS55_V15S_CLOSED",
+  "NEMO_C42F90_ECHO_OK",
+  "KIMI_VERIFY_PASS",
+  "FRONTIER_NOT_GREEN_NO_FIRE",
+  "NEMOTRON_MANUAL_LABOR_ONLY_NO_RUNG3",
+  "READ_ONLY",
+  "ZERO_STOMP",
+  "NO_MERGE",
+  "NO_SECRETS",
+  "NO_SPEND",
+  "RECEIPTS_BEFORE_LEDGER"
+ ],
+ "owner_gated_untouched": [
+  "nemotron rung-3 eval",
+  "frontier fire/promotion",
+  "merges",
+  "secret flips",
+  "branch protection",
+  "spend",
+  "a11oy freeze lift"
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "model": "kimi-k3.1-pro:cloud",
+ "nonce": "SZL-KIMI-OPS55-V15-20261212-C42F90",
+ "echo_ok": true,
+ "verify": {
+  "nonce": "SZL-KIMI-OPS55-V15-20261212-C42F90",
+  "reposChecked": 4,
+  "gatesOk": true,
+  "secretsFree": true,
+  "verdict": "PASS"
+ }
+}
