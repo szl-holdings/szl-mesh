@@ -1,0 +1,29 @@
+{
+  "schema": "szl.ops-receipt/v1",
+  "op": "OPS55-V10-EXECUTE",
+  "nonce": "SZL-KIMI-OPS55-V10-20261212-5A9C31",
+  "nonce_echo_ok": true,
+  "seat": "Vibe seat (stephenlutar2-hash); device betterwithage 0db48ea2-42bb-4903-be97-0244dd293851 (rail Online, last seen 2m at start)",
+  "utc": "2026-12-12T02:48Z",
+  "owner_order": "execute desktop commander in and handle it all now",
+  "model": "kimi-k3.1-pro:cloud via ollama 127.0.0.1:11434 think:false (codegen 18149 chars echo=true; verify echo=true: totals consistent, no anomalies)",
+  "totals": {
+    "repositories": 257,
+    "private": 34,
+    "public": 223,
+    "securityMd": 186,
+    "protected": 224,
+    "unprotected": 33,
+    "noSecurityMd": 71,
+    "openPRs": 34,
+    "openIssues": 343,
+    "workflows": 2463,
+    "fatalErrors": 0,
+    "githubErrors": 0
+  },
+  "delta_vs_v9": "protected 175->224 (+49 by sibling seats), openPRs 46->34, workflows 2455->2463; triage unchanged 0 real keys",
+  "box_health": "gpu 7745/8151 MiB used 0% 56C (as measured), disk read attempted",
+  "deliverables": "Kimi-generated remediation runbook in ops55_kimi_out_v10.json (33 unprotected + 71 no-SECURITY.md queues, owner-gated steps, no unilateral flips)",
+  "gates": "READ_ONLY ZERO_STOMP NO_MERGE NO_SPEND secrets-redacted owner-gated untouched (no protection flips, no secret flips, no freeze lifts) RECEIPTS_BEFORE_LEDGER",
+  "publish_path": "szl-holdings/szl-mesh wave-logs/mesh/2026-12-12/ouroboros/ops55/"
+}

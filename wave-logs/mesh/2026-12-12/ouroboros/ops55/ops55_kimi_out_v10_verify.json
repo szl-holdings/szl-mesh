@@ -1,0 +1,7 @@
+{
+  "status": "OK",
+  "nonce": "SZL-KIMI-OPS55-V10-20261212-5A9C31",
+  "nonce_echo_ok": true,
+  "done_reason": "stop",
+  "kimi_verdict_raw": "SZL-KIMI-OPS55-V10-20261212-5A9C31 \u2014 VERIFIED: totals consistent (34+223=257, 224+33=257, 186+71=257), echo matches, no anomalies."
+}
