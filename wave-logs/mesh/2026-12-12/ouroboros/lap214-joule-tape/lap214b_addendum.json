@@ -1,0 +1,65 @@
+{
+ "schema": "szl.joule-addendum/1",
+ "lap": "LAP214b",
+ "title": "idle-node ledger: clean energy per TFLOP, per GiB and per token on the Blackwell node",
+ "generated_utc": "2026-12-12T21:35:00Z",
+ "why_this_exists": "The LAP214 tape was taken while a sibling r58 eval held the GPU, so its baseline was that of a serving node (229.7 W floor) and its net figures are only meaningful relative to that. When the eval finished and the card fell to 87.45 W at 0 percent utilisation, the full ledger was run for the first time with nobody else on the device.",
+ "conditions": {
+  "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+  "idle_w": 87.82,
+  "idle_spread_w": 6.47,
+  "peak_w": 611.79,
+  "busy_median_w": 393.95,
+  "util_at_start_pct": 0,
+  "note": "peak 611.79 W exceeds the 600 W limit: that is a transient spike in the meter, recorded as measured, not clamped"
+ },
+ "measured": {
+  "matmul_fp16": {
+   "tflops_per_s": 382.967,
+   "j_per_tflop_net": 3.686
+  },
+  "matmul_bf16": {
+   "tflops_per_s": 390.288,
+   "j_per_tflop_net": 3.817
+  },
+  "matmul_fp32": {
+   "tflops_per_s": 43.93,
+   "j_per_tflop_net": 41.724
+  },
+  "fp32_over_fp16_energy_ratio": 11.32,
+  "copy": {
+   "gib_per_s": 805.17,
+   "j_per_gib_net": 0.25
+  },
+  "decoder_forward": {
+   "seq": 1024,
+   "layers": 8,
+   "d_model": 4096,
+   "tokens_per_s": 57970.6,
+   "j_per_token_net": 0.00574
+  },
+  "decoder_decode": {
+   "batch": 1,
+   "steps": 241,
+   "tokens_per_s": 241.3,
+   "j_per_token_net": 1.00771,
+   "kv_cache": false
+  }
+ },
+ "derived": {
+  "energy_1m_tokens_kwh": 0.27992,
+  "usd_1m_tokens_gpu_at_list_price": 2.558464,
+  "tokens_per_kwh": 3572456
+ },
+ "what_the_numbers_mean": [
+  "Precision is the biggest energy lever found so far: fp32 costs 11.3 times the energy of fp16 per TFLOP on this card, for 11.4 percent of the throughput",
+  "A decode step without kv-cache costs 1.008 J per token against 0.00574 J per token for a batched 1024-token forward pass, a factor of 176, which is the price of re-running the sequence instead of carrying state",
+  "Memory movement is cheap here: 0.25 J per GiB moved at 805 GiB/s, so a workload that is memory bound is also energy cheap",
+  "One million decode tokens is 0.28 kWh of board energy and about 2.56 dollars of node time at list price: the joules remain irrelevant next to the reservation"
+ ],
+ "provenance": {
+  "script": "lap214_power_ledger.py, time-targeted 3 s windows, trapezoid integration of nvidia-smi power.draw at 100 ms",
+  "raw": "ledger_idle.json in this same folder",
+  "manifest_note": "the LAP214 manifest.json covers the first pack only; this addendum and ledger_idle.json are hashed in addendum_hashes.json to avoid restating a manifest that is already published"
+ }
+}

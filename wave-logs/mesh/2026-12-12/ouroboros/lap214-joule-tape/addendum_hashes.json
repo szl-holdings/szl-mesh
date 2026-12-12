@@ -1,0 +1,13 @@
+{
+ "schema": "szl.joule-addendum-hashes/1",
+ "files": {
+  "lap214b_addendum.json": {
+   "bytes": 2728,
+   "sha256": "sha256:966d1adb05a6ebf22764acb9e690829a07b670448c78a8cc222afc33c89ed560"
+  },
+  "ledger_idle.json": {
+   "bytes": 3719,
+   "sha256": "sha256:f4d4dfde2cad09523e7a01497142faf8396446a60d2f970deb574663c853ded9"
+  }
+ }
+}

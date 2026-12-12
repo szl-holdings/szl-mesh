@@ -1,0 +1,165 @@
+{
+ "schema": "szl.joule-ledger/1",
+ "generated_utc": "2026-12-12T21:35:55Z",
+ "host": "brev-zaguxuqbem",
+ "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+ "gpu_mem_total_mib": 97252,
+ "torch": "2.14.1+cu130",
+ "cuda": "13.0",
+ "sampler_ms": 100,
+ "target_window_s": 3.0,
+ "price_per_hour_usd": 9.14,
+ "power_limits": {
+  "current_w": 600.0,
+  "min_w": 300.0,
+  "max_w": 600.0
+ },
+ "idle": {
+  "median_w": 87.82,
+  "spread_w": 6.47,
+  "samples": 80,
+  "median_util_pct": 0.0,
+  "kwh_per_day_at_idle": 2.1077,
+  "usd_per_day_at_idle": 19.2642
+ },
+ "load": {
+  "samples_total": 396,
+  "peak_w": 611.79,
+  "median_w_when_util_gt_50": 393.95,
+  "median_temp_c_when_util_gt_50": 44.0,
+  "median_sm_mhz_when_util_gt_50": 2355.0
+ },
+ "matmul": {
+  "fp16": {
+   "n": 4096,
+   "iterations": 9379,
+   "seconds": 3.3659,
+   "tflops_per_s": 382.967,
+   "gross_j": 1707.31,
+   "net_j": 1411.72,
+   "samples": 34,
+   "j_per_tflop_gross": 4.458,
+   "j_per_tflop_net": 3.686
+  },
+  "bf16": {
+   "n": 4096,
+   "iterations": 9669,
+   "seconds": 3.4049,
+   "tflops_per_s": 390.288,
+   "gross_j": 1788.88,
+   "net_j": 1489.86,
+   "samples": 34,
+   "j_per_tflop_gross": 4.583,
+   "j_per_tflop_net": 3.817
+  },
+  "fp32": {
+   "n": 4096,
+   "iterations": 1502,
+   "seconds": 4.6992,
+   "tflops_per_s": 43.93,
+   "gross_j": 2245.61,
+   "net_j": 1832.92,
+   "samples": 47,
+   "j_per_tflop_gross": 51.118,
+   "j_per_tflop_net": 41.724
+  }
+ },
+ "copy": {
+  "gib_per_pass": 8.0,
+  "passes": 813,
+  "gib_moved": 6504.0,
+  "seconds": 8.0778,
+  "gib_per_s": 805.17,
+  "gross_j": 2332.59,
+  "net_j": 1623.2,
+  "j_per_gib_gross": 0.359,
+  "j_per_gib_net": 0.25,
+  "samples": 81
+ },
+ "decoder_forward": {
+  "layers": 8,
+  "d_model": 4096,
+  "seq": 1024,
+  "passes": 182,
+  "tokens_processed": 186368,
+  "tokens_per_s": 57970.6,
+  "seconds": 3.2149,
+  "gross_j": 1352.03,
+  "net_j": 1069.7,
+  "j_per_token_gross": 0.00725,
+  "j_per_token_net": 0.00574,
+  "samples": 32
+ },
+ "decoder_decode": {
+  "layers": 8,
+  "d_model": 4096,
+  "steps": 740,
+  "batch": 1,
+  "seconds": 3.0667,
+  "tokens": 740,
+  "tokens_per_s": 241.3,
+  "gross_j": 1015.02,
+  "net_j": 745.7,
+  "j_per_token_gross": 1.37165,
+  "j_per_token_net": 1.00771,
+  "samples": 30,
+  "note": "synthetic weights, full sequence re-run per step so there is no kv-cache saving: this is the cost of the step shape, not a claim about any model's output quality"
+ },
+ "derived": {
+  "energy_1m_tokens_kwh": 0.27992,
+  "usd_1m_tokens_gpu": 2.558464,
+  "tokens_per_kwh": 3572456,
+  "fp16_j_per_tflop_net": 3.686,
+  "fp16_tflops_per_s": 382.967,
+  "fp32_over_fp16_energy_ratio": 11.32,
+  "j_per_gib_net": 0.25
+ },
+ "method": {
+  "energy": "trapezoid integral of nvidia-smi power.draw over each measured window",
+  "net": "gross minus the idle median watts over the same window span",
+  "caveat": "board-level power as reported by nvidia-smi, not a wall meter; excludes host CPU, host DRAM and PSU conversion loss, so these are lower bounds on facility energy",
+  "windows": "each window runs until 3.0s of wall time has elapsed, so integration sees tens of samples"
+ },
+ "samples_tail": [
+  {
+   "t": 39.1507,
+   "w": 368.67,
+   "util": 100.0,
+   "mem_mib": 29141.0,
+   "temp_c": 41.0,
+   "sm_mhz": 2347.0
+  },
+  {
+   "t": 39.2508,
+   "w": 369.06,
+   "util": 100.0,
+   "mem_mib": 29141.0,
+   "temp_c": 41.0,
+   "sm_mhz": 2347.0
+  },
+  {
+   "t": 39.3509,
+   "w": 368.62,
+   "util": 100.0,
+   "mem_mib": 29141.0,
+   "temp_c": 41.0,
+   "sm_mhz": 2347.0
+  },
+  {
+   "t": 39.451,
+   "w": 368.97,
+   "util": 100.0,
+   "mem_mib": 29141.0,
+   "temp_c": 41.0,
+   "sm_mhz": 2347.0
+  },
+  {
+   "t": 39.551,
+   "w": 365.66,
+   "util": 100.0,
+   "mem_mib": 29141.0,
+   "temp_c": 41.0,
+   "sm_mhz": 2347.0
+  }
+ ]
+}
