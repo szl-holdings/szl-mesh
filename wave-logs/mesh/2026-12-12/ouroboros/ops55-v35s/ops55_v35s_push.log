@@ -10,3 +10,9 @@ blob ops55_v35s_verify_v34s.json exact=True 6f55777f7c18
 blob ops55_v35s_manifest_v34s.json exact=True a09798783b5e
 blob ops55_v35s_pack.py exact=True ae58df05daa6
 blob ops55_v35s_hashes.json exact=True 5253a77f1201
+blob push.log LAST exact=True abd1a2f2ed95
+tree 205e6cdda3dd2c2abc93bcbc3f385a969cc18378
+commit 35f3218a61947c6e9a467652afc0fcbb9fd936f9
+patched main -> 35f3218a61947c6e9a467652afc0fcbb9fd936f9
+receipt all_exact=True
+v35s pack done
