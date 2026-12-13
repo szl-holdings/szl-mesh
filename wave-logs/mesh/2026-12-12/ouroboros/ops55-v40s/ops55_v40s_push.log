@@ -11,3 +11,10 @@ blob run_manifest_v40.json exact=True 7d142b9ac1a4
 blob launch_r30b_v40.sh exact=True 333ec29c5063
 blob gate_watch_v40.sh exact=True 102329fa5f73
 blob ops55_v40s_pack.py exact=True fffd5329b451
+blob push.log LAST exact=True c5a78b3cdb7a
+tree b5ca1215e494222a75f9daa750c37bc3817277af
+commit 287adda4a9535b0367d26618bc897db980fb881c
+patched main -> 287adda4a9535b0367d26618bc897db980fb881c
+receipt all_exact=True
+v40s pack done
+v2 head 287adda4a9535b0367d26618bc897db980fb881c
