@@ -1,0 +1,38 @@
+== v44 2026-12-13T16:39:03Z ==
+---WATCH---
+2026-12-13T16:20:21Z sha_ok=1 status=FIRE_ARMED free=70753 util=29 compete=1 sft=0 -> RED util_29
+2026-12-13T16:21:22Z sha_ok=1 status=FIRE_ARMED free=89855 util=0 compete=0 sft=0 -> READY 
+2026-12-13T16:21:22Z FIRING launcher
+2026-12-13T16:36:51Z sha_ok=1 status=FIRE_ARMED free=71599 util=41 compete=1 sft=0 -> RED util_41
+2026-12-13T16:37:51Z sha_ok=1 status=FIRE_ARMED free=71599 util=42 compete=1 sft=0 -> RED util_42
+2026-12-13T16:38:51Z sha_ok=1 status=FIRE_ARMED free=71599 util=42 compete=1 sft=0 -> RED util_42
+---LAUNCH-KEY---
+2026-12-13T16:28:47Z forge pinned 6b271f496f03665372a18fc241ad3d17be364a1a
+2026-12-13T16:28:47Z WARN main mix fetch rc=1
+2026-12-13T16:28:48Z WARN topup fetch rc=1
+MIX_FAIL empty
+2026-12-13T16:28:48Z ABORT mixture
+2026-12-13T16:32:42Z gates free=71599 util=42 compete=1 sft=0 apps=987,996,368145,
+2026-12-13T16:32:46Z forge pinned 6b271f496f03665372a18fc241ad3d17be364a1a
+MIX_FAIL frac=0.150
+2026-12-13T16:32:53Z ABORT mixture
+2026-12-13T16:34:12Z gates free=71599 util=41 compete=1 sft=0 apps=987,996,368145,
+2026-12-13T16:34:18Z forge pinned 6b271f496f03665372a18fc241ad3d17be364a1a
+MIX_OK topup_fraction=0.150 sha=1d984b371529dcf72175b7bc5cd2df94a7f20c81043473b73418af603f603d0b
+SMOKE_FAIL
+2026-12-13T16:34:22Z SMOKE_FAIL - rung NOT fired (fail-closed); see /opt/dlami/nvme/szl_estate_lane/r30b_run/runs/r30b_v41s_20261213T163412Z/smoke_receipt.json
+---RUNS---
+DIR r30b_v41s_20261213T162114Z
+DIR r30b_v41s_20261213T162122Z
+DIR r30b_v41s_20261213T162827Z
+DIR r30b_v41s_20261213T162839Z
+DIR r30b_v41s_20261213T163242Z
+DIR r30b_v41s_20261213T163412Z
+---GPU---
+71599 MiB, 42 %, 33
+987, 3692 MiB
+996, 3692 MiB
+377447, 18250 MiB
+---PROCS---
+377995 bash /home/ubuntu/szl_estate_lane/r30b_run/gate_watch_v41.sh
+377447 /opt/szl/venv/bin/python /home/ubuntu/r62/eval_gate_v5.py --execute --candidate /home/ubuntu/r62/runs/r62_full_20261213T155806Z/final
