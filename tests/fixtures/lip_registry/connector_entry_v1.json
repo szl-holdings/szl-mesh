@@ -1,0 +1,30 @@
+{
+  "type": "szl-mesh/lip-registry/entry/v1",
+  "connector_id": "org.szl.absorption.study/mindmeld-example",
+  "revision": "1",
+  "digest": "3f9d2c1a8e5b7f04d6a1c2b3e4f5a6b7c8d9e0f1a2b3c4d5e6f7a8b9c0d1e2f3a4",
+  "slot_token": "<slot>",
+  "specialist": {
+    "name": "example-specialist",
+    "version": "1.0.0",
+    "digest": null
+  },
+  "host_model": {
+    "name": "example-host-llm",
+    "version": "1.0.0"
+  },
+  "provenance": {
+    "training_authority": "none",
+    "evidence": [
+      "https://arxiv.org/abs/2610.30215"
+    ]
+  },
+  "enrolled_at": "2026-12-04T00:00:00Z",
+  "enrollment_receipt": "receipts/2026-12-04/lip-registry-enroll/1.dsse.json",
+  "_labels": {
+    "entry_schema": "proposed",
+    "upstream_behavior": "observed",
+    "upstream_conformance": "not-claimed",
+    "payload_executed_on_mesh": "never"
+  }
+}

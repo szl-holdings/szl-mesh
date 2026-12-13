@@ -1,0 +1,23 @@
+{
+  "type": "szl-mesh/lip-registry/byzantine-conflict-fixture/v1",
+  "scenario": "same (connector_id, revision) with different digests; entries must coexist and be escalated per Spec 04; last-write-wins resolution is prohibited",
+  "entries": [
+    {
+      "connector_id": "org.szl.absorption.study/mindmeld-example",
+      "revision": "2",
+      "digest": "aa11bb22cc33dd44ee55ff6677889900aabbccddeeff00112233445566778899",
+      "enrolled_by": "node-alpha"
+    },
+    {
+      "connector_id": "org.szl.absorption.study/mindmeld-example",
+      "revision": "2",
+      "digest": "99887766554433221100ffeeddccbbaa99887766554433221100ffeeddccbbaa",
+      "enrolled_by": "node-bravo"
+    }
+  ],
+  "resolution": "byzantine-evidence-both-retained",
+  "_labels": {
+    "conflict_semantics": "proposed",
+    "lww_permitted": "never"
+  }
+}
