@@ -1,0 +1,53 @@
+== v43 2026-12-13T16:32:57Z ==
+---WATCH---
+2026-12-13T16:15:21Z sha_ok=1 status=FIRE_ARMED free=70753 util=27 compete=1 sft=0 -> RED util_27
+2026-12-13T16:16:21Z sha_ok=1 status=FIRE_ARMED free=70753 util=27 compete=1 sft=0 -> RED util_27
+2026-12-13T16:17:21Z sha_ok=1 status=FIRE_ARMED free=70753 util=30 compete=1 sft=0 -> RED util_30
+2026-12-13T16:18:21Z sha_ok=1 status=FIRE_ARMED free=70753 util=27 compete=1 sft=0 -> RED util_27
+2026-12-13T16:19:21Z sha_ok=1 status=FIRE_ARMED free=70753 util=26 compete=1 sft=0 -> RED util_26
+2026-12-13T16:20:21Z sha_ok=1 status=FIRE_ARMED free=70753 util=29 compete=1 sft=0 -> RED util_29
+2026-12-13T16:21:22Z sha_ok=1 status=FIRE_ARMED free=89855 util=0 compete=0 sft=0 -> READY 
+2026-12-13T16:21:22Z FIRING launcher
+---LAUNCH---
+[90mHint: A new version of huggingface_hub (2.7.0) is available! You are using version 1.33.0.
+To update, run: hf update[0m
+[90mHint: The `hf-cli` skill is not installed. Run `hf skills add -g` to teach your AI agents how to use the `hf` CLI.[0m
+[1m[31mError: Model 'SZLHOLDINGS/frontier-mix-v6-rebalanced' not found.
+If the repo is private, make sure you are authenticated and your token has the required permissions.
+If the repo does not exist, create it with: hf repos create SZLHOLDINGS/frontier-mix-v6-rebalanced[0m
+[90mHint: set HF_DEBUG=1 as environment variable for full traceback.[0m
+2026-12-13T16:28:47Z WARN main mix fetch rc=1
+[1m[31mError: Model 'SZLHOLDINGS/szl-frontier-sft-mix-v4' not found.
+If the repo is private, make sure you are authenticated and your token has the required permissions.
+If the repo does not exist, create it with: hf repos create SZLHOLDINGS/szl-frontier-sft-mix-v4[0m
+[90mHint: set HF_DEBUG=1 as environment variable for full traceback.[0m
+2026-12-13T16:28:48Z WARN topup fetch rc=1
+MIX_FAIL empty
+2026-12-13T16:28:48Z ABORT mixture
+2026-12-13T16:32:42Z launcher v41 start RUN=/opt/dlami/nvme/szl_estate_lane/r30b_run/runs/r30b_v41s_20261213T163242Z
+MANIFEST_OK
+2026-12-13T16:32:42Z gates free=71599 util=42 compete=1 sft=0 apps=987,996,368145,
+2026-12-13T16:32:46Z forge pinned 6b271f496f03665372a18fc241ad3d17be364a1a
+[90mHint: A new version of huggingface_hub (2.7.0) is available! You are using version 1.33.0.
+To update, run: hf update[0m
+[90mHint: The `hf-cli` skill is not installed. Run `hf skills add -g` to teach your AI agents how to use the `hf` CLI.[0m
+Fetching 15 files:   0%|          | 0/15 [00:00<?, ?it/s]Fetching 15 files:   7%|▋         | 1/15 [00:00<00:02,  4.85it/s]Fetching 15 files:  13%|█▎        | 2/15 [00:00<00:02,  4.50it/s]Fetching 15 files:  60%|██████    | 9/15 [00:00<00:00, 18.14it/s]Fetching 15 files:  73%|███████▎  | 11/15 [00:00<00:00, 13.81it/s]Fetching 15 files: 100%|██████████| 15/15 [00:01<00:00, 15.35it/s]Fetching 15 files: 100%|██████████| 15/15 [00:01<00:00, 13.73it/s]
+[32m✓ Downloaded[0m
+  path: /opt/dlami/nvme/szl_estate_lane/r30b_run/runs/r30b_v41s_20261213T163242Z/data/main
+Fetching 16 files:   0%|          | 0/16 [00:00<?, ?it/s]Fetching 16 files:   6%|▋         | 1/16 [00:00<00:07,  2.12it/s]Fetching 16 files:  50%|█████     | 8/16 [00:00<00:00, 10.38it/s]Fetching 16 files:  81%|████████▏ | 13/16 [00:00<00:00, 16.58it/s]Fetching 16 files: 100%|██████████| 16/16 [00:03<00:00,  3.15it/s]Fetching 16 files: 100%|██████████| 16/16 [00:03<00:00,  4.19it/s]
+[32m✓ Downloaded[0m
+  path: /opt/dlami/nvme/szl_estate_lane/r30b_run/runs/r30b_v41s_20261213T163242Z/data/topup
+MIX_FAIL frac=0.150
+2026-12-13T16:32:53Z ABORT mixture
+---RUNS---
+r30b_v41s_20261213T162114Z
+r30b_v41s_20261213T162122Z
+r30b_v41s_20261213T162827Z
+r30b_v41s_20261213T162839Z
+r30b_v41s_20261213T163242Z
+---GPU---
+71599 MiB, 41 %, 33
+987, 3692 MiB
+996, 3692 MiB
+368145, 18250 MiB
+---PROCS---

@@ -1,0 +1,32 @@
+{
+ "smoke_utc": "2026-12-13T16:34:22Z",
+ "run": "/opt/dlami/nvme/szl_estate_lane/r30b_run/runs/r30b_v41s_20261213T163412Z",
+ "checks": {
+  "imports": {
+   "ok": false,
+   "detail": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\nModuleNotFoundError: No module named 'torch'\n"
+  },
+  "mix": {
+   "ok": true,
+   "detail": "{'main_rows': 7005, 'topup_rows': 1237, 'total': 8242, 'topup_fraction': 0.15008493084202865, 'mix_sha256': '1d984b371529dcf72175b7bc5cd2df94a7f20c81043473b73418af603f603d0b', 'abstention_topup_ok': True}"
+  },
+  "smoke_train_train_szl.py": {
+   "ok": false,
+   "detail": "Traceback (most recent call last):\n  File \"/opt/dlami/nvme/szl_estate_lane/r30b_run/runs/r30b_v41s_20261213T163412Z/forge/train_szl.py\", line 20, in <module>\n    from unsloth import FastLanguageModel\nModuleNotFoundError: No module named 'unsloth'\n"
+  },
+  "smoke_train_training/train_wave.py": {
+   "ok": false,
+   "detail": "FAIL-CLOSED: LAUNCH_CONTRACT_REJECTED: LAUNCH_CONFIG_INVALID,LAUNCH_PIN_NOT_IMMUTABLE,LAUNCH_HOLDOUT_MISSING,LAUNCH_CORPUS_FLOOR,LAUNCH_ADMISSION_MISSING\n"
+  },
+  "smoke_any_entrypoint": {
+   "ok": false,
+   "detail": ""
+  },
+  "ckpt_written": {
+   "ok": false,
+   "detail": ""
+  }
+ },
+ "pass": false,
+ "smoke_green": false
+}
