@@ -1,0 +1,22 @@
+push.log - OPS55-V50S receipts push 2026-12-13T21:32:46.475Z
+mesh_head_before = 16421fc65c20465fda4bacbfe8d60e7bb625c50a
+commit[0] = 77e4f32be334ad41a106fa133a5e16acdfaafc37 (ops55-v50s)
+commit[1] = 1b3ba59d9495849d378ce6200e4c12742afd33b7 (ops55-v50s)
+commit[2] = 714480b77a399d404757dbed364ba6940099d98e (ops55-v50s)
+blob addendum_v50s.md = 50e98c45298f756bf8b594ede09064697d8810b5
+blob bak_diff_out.txt = 59aba59c3f1e0c57c3dd636a04e910e03e5bfd93
+blob crash_out.txt = 0b1fe044753e663a1b2e3ac4c46451178f78ab48
+blob deploy_out.txt = 14b7b6d61594f7e99600ec2e1ab651f42af5a5b4
+blob detach_out.txt = 349f1d391d39523acefa8b12f904453ebc289f06
+blob edit_v4_out.txt = 841263ed941c91e7f8c2ad34ecb6b1e066d04eb8
+blob fin_out.txt = a5ce40be4d9d8cdd711dd0f6ce075e0f0a5a32dd
+blob fixup_out.txt = 0a89041609a28fa1cd15fe9d10f6cbc2ea58fcd6
+blob kimi_v50.json = 15710a78629488799c8429e975e153576ee505a5
+blob launch_r30b_v46_v4.sh = 437df1953c9f0c919292aba0d62843f8918e6b24
+blob oomr_out.txt = 716143faa316e6bccc2fa86e04cc70d432277c48
+blob plant_out.txt = 86643606e5f1f2a2a6658d157003387022d59397
+blob receipt_v50s.json = fa9924b5115c593f035f81e2c70efc8b2f9a4b9a
+blob recon_out.txt = 115d979035edfc5b32e21d3e51a3c32f816ae5d2
+blob status_out.txt = 7ddf2bbe9b1a66e3db1760cbcf8de819be4e642c
+push.log blob sha = <PUSHLOG_BLOB> (placeholder literal; as-pushed blob sha recorded in ledger)
+readback = per-file content sha1(blob) vs dir-listing sha, must be EXACT 100%
