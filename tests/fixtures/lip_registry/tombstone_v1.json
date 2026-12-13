@@ -1,0 +1,13 @@
+{
+  "type": "szl-mesh/lip-registry/tombstone/v1",
+  "connector_id": "org.szl.absorption.study/mindmeld-example",
+  "revision": "1",
+  "reason": "example fixture: demonstration of grow-only revocation, not a real revocation",
+  "revoked_at": "2026-12-04T00:00:00Z",
+  "revocation_receipt": "receipts/2026-12-04/lip-registry-revoke/1.dsse.json",
+  "_labels": {
+    "entry_schema": "proposed",
+    "deletion_of_entry_bytes": "never",
+    "re_revocation": "undefined-in-v1"
+  }
+}

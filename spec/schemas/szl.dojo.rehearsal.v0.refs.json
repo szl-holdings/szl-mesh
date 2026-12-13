@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "szl.dojo.rehearsal.v0.refs",
+  "title": "References to szl.dojo.rehearsal/v0 receipts (propose-only, see PR #151)",
+  "type": "object",
+  "required": [
+    "schema",
+    "receipts"
+  ],
+  "properties": {
+    "schema": {
+      "const": "szl.dojo.rehearsal.v0.refs"
+    },
+    "receipts": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "receipt_sha256",
+          "wave_logs_path",
+          "commit_sha"
+        ],
+        "properties": {
+          "receipt_sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "wave_logs_path": {
+            "type": "string",
+            "pattern": "^mesh/[0-9]{4}-[0-9]{2}-[0-9]{2}/"
+          },
+          "commit_sha": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{40}$"
+          }
+        }
+      }
+    }
+  }
+}
