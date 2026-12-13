@@ -1,0 +1,22 @@
+== v42 check 2026-12-13T16:13:31Z ==
+---WATCH---
+2026-12-13T16:07:18Z sha_ok=1 status=FIRE_ARMED free=89855 util=0 compete=1 sft=0 -> RED compete_apps_987,996,
+2026-12-13T16:08:18Z sha_ok=1 status=FIRE_ARMED free=89855 util=0 compete=1 sft=0 -> RED compete_apps_987,996,
+2026-12-13T16:09:18Z sha_ok=1 status=FIRE_ARMED free=89855 util=0 compete=1 sft=0 -> RED compete_apps_987,996,
+2026-12-13T16:10:18Z sha_ok=1 status=FIRE_ARMED free=89855 util=0 compete=1 sft=0 -> RED compete_apps_987,996,
+2026-12-13T16:11:18Z sha_ok=1 status=FIRE_ARMED free=89855 util=0 compete=1 sft=0 -> RED compete_apps_987,996,
+2026-12-13T16:12:19Z sha_ok=1 status=FIRE_ARMED free=89855 util=0 compete=1 sft=0 -> RED compete_apps_987,996,
+---LAUNCH---
+2026-12-13T16:13:19Z launcher v41 start RUN=/opt/dlami/nvme/szl_estate_lane/r30b_run/runs/r30b_v41s_20261213T161319Z
+Traceback (most recent call last):
+  File "<stdin>", line 8, in <module>
+AssertionError
+2026-12-13T16:13:19Z ABORT manifest invalid
+---RUNS---
+---GPU---
+70755 MiB, 26 %, 29
+987, 3692 MiB
+996, 3692 MiB
+346851, 19094 MiB
+---TRAINPROC---
+346851 /opt/szl/venv/bin/python phase_learn_r62_brev.py --execute
