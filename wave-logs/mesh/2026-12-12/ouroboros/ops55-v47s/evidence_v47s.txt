@@ -1,0 +1,19 @@
+OPS55-V47S evidence (seat-side, device rail down) — collected 2026-12-13 18:18-18:27Z UTC
+
+[1] dc_e8b5.list_devices polls (verbatim status lines):
+18:18Z   -> betterwithage  Status: Offline  ID: 0db48ea2-42bb-4903-be97-0244dd293851  Last seen: 24m ago  App version: 0.3.6
+18:19:51Z-> betterwithage  Status: Offline  Last seen: 25m ago
+18:21:06Z-> betterwithage  Status: Offline  Last seen: 27m ago
+18:21:06Z dc_e8b5.list_sessions -> ToolError: "No Desktop Commander device is currently online. Registered devices: - betterwithage (id: 0db48ea2-42bb-4903-be97-0244dd293851, last seen 27m ago). Start or restart Desktop Commander Remote on the computer you want to use, then try again."
+18:22:41Z-> betterwithage  Status: Offline  Last seen: 28m ago
+18:26:31Z-> betterwithage  Status: Offline  Last seen: 32m ago
+
+[2] Seat sandbox path check (bash): `which ssh` -> none; `ls ~/.ssh` -> No such file or directory; `ls /mnt/c` -> absent. No direct seat->brev route; DC device is the only path.
+
+[3] szl-mesh main HEAD re-check (github_app.list_commits per_page=3, 18:18Z):
+HEAD 6afd0818745783ad2fd9d670516a889c13ca94df "ops55-v46s (5/5): push.log ... (2026-12-13)" 18:16:26Z <- unchanged, no sibling commits atop
+prior d9f6cae6 (receipt_v46s.json) / 256c7ab1 (evidence_v46s.txt) / b053427d (kimi_v46_summary.json) / f5318793 (addendum)
+
+[4] Ledger markers (18:26:50Z): grep -cF 'OPS55-V46S' program-state.md = 1 ; decisions-3.md = 1
+
+[5] Standing state carried from V46S (banked on mesh, EXACT-readbacked): r30b NOT fired; manifest STAGED_NOT_FIRED; FIRE_DIGEST a44d4b3fac28eee6914013ff6b05a5daefd53596ad0cf82d58f22e6575214c61; stage_v46c corpus_sha256 9a92d640f1ffceaffc1828e457a160c12e70dcb071c7d7481aa585da90dca035 holdout_sha256 eda15169a05760e04567bb2b261306e60d554eded8cee8be0bddb49a0f75922a; smoke rc=0 3/3 steps loss 2.42; Kimi V46S HOLD (SZL-KIMI-V46S-R30B-CONTRACT, 763 evals) guards addressed; V46S2-ARM fired, verdict unread; spend $0.
