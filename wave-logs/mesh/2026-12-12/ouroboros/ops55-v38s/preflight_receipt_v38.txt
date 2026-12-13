@@ -1,0 +1,7 @@
+97887 MiB, 25055 MiB, 72198 MiB, 0 %, 27
+2026-12-13T14:21:23Z
+total 12
+drwxrwxr-x 2 ubuntu ubuntu 4096 Dec 13 14:21 .
+drwxrwxr-x 3 ubuntu ubuntu 4096 Dec 13 14:21 ..
+-rwxrwxr-x 1 ubuntu ubuntu 2312 Dec 13 14:21 r30b_preflight_manifest.json
+PREFLIGHT_DONE 2026-12-13T14:21:20Z

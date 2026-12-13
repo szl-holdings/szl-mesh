@@ -1,0 +1,10 @@
+﻿== forever-home v38 2026-12-13T09:19:10Z
+97887 MiB, 70639 MiB, 26611 MiB, 62 %, 43
+
+-- sft procs --
+
+-- watcher/flag --
+TRAINING_DONE_READY_ABSENT
+2026-12-06T05:29:30Z training finished free=66810 util=0
+2026-12-06T05:29:30Z TRAINING_DONE_READY
+

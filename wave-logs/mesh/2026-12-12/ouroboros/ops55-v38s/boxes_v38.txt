@@ -1,0 +1,19 @@
+== v38s 2026-12-13T14:19:09Z ==
+-- brev GPU --
+97887 MiB, 7673 MiB, 89579 MiB, 0 %, 27
+-- brev top procs by gpu --
+987, 3552 MiB
+996, 3552 MiB
+219342, 550 MiB
+219457, 3516 MiB
+ubuntu       861    03:11:59 /home/ubuntu/.venv/bin/python /home/ubuntu/.venv/bin/jupyter-lab --ip=0.0.0.0 --no-browser --ServerApp.allow_remote_access=True
+root         863    03:11:59 /usr/bin/python3 /usr/bin/networkd-dispatcher --run-startup-triggers
+ubuntu       979    03:11:59 /usr/bin/python3 /home/ubuntu/vibe169u/receipt_gateway_v2.py
+root         987    03:11:59 /opt/szl/venv/bin/python /opt/szl/szl_surface.py
+root         996    03:11:59 /opt/szl/venv/bin/python /opt/szl/szl_surface.py
+ubuntu      1189    03:11:59 /usr/bin/python3 /home/ubuntu/szl-lane/bin/meter_daemon.py
+-- brev estate lane gate --
+2026-12-13T14:19:17Z gate_check_v36
+free_mib=86022 util=0 owner_sft_procs=0 training_done_ready=no
+VERDICT=HOLD (owner pipeline active or resources not clear)
+BOXES_DONE 2026-12-13T14:19:13Z

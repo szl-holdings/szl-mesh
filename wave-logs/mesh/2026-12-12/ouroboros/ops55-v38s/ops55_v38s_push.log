@@ -1,0 +1,11 @@
+head be713051c2af55a1ebe93363d28072fc4e453bfb
+base_tree 583e8366779d9ddd4075fcd6ebd262f0869b07e0
+blob ops55_v38s_addendum.md exact=True 4394a68e6c3a
+blob boxes_v38.txt exact=True fc881ccf41bc
+blob foreverhome_v38.txt exact=True 8449d0ef1b75
+blob salad_census_v38.json exact=True 92af8fdb9ad7
+blob kimi_v38.json exact=True 662d9bf7e6ed
+blob surface_health_v38.txt exact=True ab08483160a8
+blob r30b_preflight_manifest.json exact=True 9e07d82e8695
+blob preflight_receipt_v38.txt exact=True 9efb4afa727a
+blob ops55_v38s_pack.py exact=True d816a2de7350

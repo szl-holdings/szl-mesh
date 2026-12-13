@@ -1,0 +1,55 @@
+{
+ "lap": "ops55-v38s",
+ "nonce": "SZL-KIMI-V38S-RESUME",
+ "generated_utc": "2026-12-13T14:20:00Z",
+ "seat": "0db48ea2-42bb-4903-be97-0244dd293851 (betterwithage)",
+ "rung": "r30b",
+ "target_venue": "brev blackwell (zaguxuqbem, ubuntu@global.prd.ga.run.brev.nvidia.com)",
+ "go_no_go": "NO-GO: QUEUED pending explicit owner authorization naming r30b-on-brev (or written Saywa lane release). Kimi SZL-KIMI-V38S-RESUME verdict=QUEUE.",
+ "locked_recipe": {
+  "base": "TBD - must be verified by exact name+revision+checksum (intended r30b base, not merely latest ladder artifact)",
+  "ft_lr": 0.000005,
+  "max_steps": 250,
+  "abstention_mix_topup_pct_min": 15,
+  "kl_anchor": "optional",
+  "forbidden": "openprob-mix-v1 @ FT_LR 1e-4 / 456 steps (4/4 confirmed regression, OUV2-P14)"
+ },
+ "go_stop_thresholds_locked": {
+  "heldout_abstention_gte": 0.95,
+  "factual_trap_gte": 0.875,
+  "solved_control_gte": 0.875,
+  "paired_gte": 0.8,
+  "overall_gte": 0.9322
+ },
+ "preflight_gates": {
+  "brev_vram": "GREEN at 14:19Z: 89,579 MiB free (>= 61,440 floor), util 0% (<5%), 27C",
+  "owner_sft": "IDLE at 14:19Z: no entrypoints.sft on forever-home (62% util = tenants)",
+  "flag_reconciliation": "OPEN: watcher2 log shows TRAINING_DONE_READY fired 2026-12-06T05:29:30Z but flag file absent now - must reconcile before any launch",
+  "salad": "fail-closed compute lane; 186 stopped / 3 running-state; serve lanes live; no mutations",
+  "sibling_trainers": "none observed on brev box at 14:19Z"
+ },
+ "artifact_inventory": {
+  "trainer_kit": "github szl-holdings/szl-forge (QLoRA kit) - pin commit + lockfile at launch",
+  "candidate_mixes": [
+   "SZLHOLDINGS/szl-frontier-openprob-mix-v2",
+   "szl-frontier-sft-mix-v4",
+   "frontier-mix-v6-rebalanced",
+   "frontier-mix-v5-all-estates",
+   "governed-sft-mix-v2"
+  ],
+  "base_checkpoint": "TBD by owner/Saywa - hash before use",
+  "eval_harness": "estate eval bench per locked GO/STOP thresholds - smoke test before rung"
+ },
+ "required_receipts_before_launch": [
+  "authorization receipt (named r30b-on-brev)",
+  "host/GPU preflight",
+  "trainer commit+env",
+  "base checkpoint hash",
+  "dataset manifest+hashes+abstention fraction",
+  "eval-harness smoke",
+  "disk capacity",
+  "prior-run reconciliation (missing flag)",
+  "unique run lock"
+ ],
+ "status": "STAGED_NOT_FIRED"
+}
