@@ -1,0 +1,33 @@
+{
+ "alert_line1": "raised_at: 2026-12-13T16:30:01+00:00",
+ "crontab": [
+  "# lap215: passive joule meter and health probe, supervised by cron",
+  "# lap216: alert latch plus weekly bounded retention",
+  "# lap230 daily seat: bucket janitor retention sweep (owner stack directive 2026-12-13; receipts to wave-logs bucket-janitor)",
+  "SHELL=/bin/bash",
+  "@reboot /bin/bash /home/ubuntu/szl-lane/bin/run_meter.sh >> /home/ubuntu/szl-lane/power/cron.log 2>&1",
+  "*/5 * * * * /bin/bash /home/ubuntu/szl-lane/bin/run_meter.sh >> /home/ubuntu/szl-lane/power/cron.log 2>&1",
+  "*/5 * * * * /bin/bash /home/ubuntu/szl-lane/bin/run_health.sh >> /home/ubuntu/szl-lane/health/cron.log 2>&1",
+  "*/5 * * * * /usr/bin/python3 /home/ubuntu/szl-lane/bin/alert.py >> /home/ubuntu/szl-lane/health/alert.cron.log 2>&1",
+  "17 4 * * 0 /bin/bash /home/ubuntu/szl-lane/bin/retention.sh --apply >> /home/ubuntu/szl-lane/power/retention.cron.log 2>&1",
+  "0 9 * * * /opt/szl/venv/bin/python /home/ubuntu/szl_bucket_janitor.py >> /home/ubuntu/szl_bucket_janitor_cron.log 2>&1"
+ ],
+ "df_nvme": "/dev/mapper/vg.01-lv_ephemeral  1.7T  9.8G  1.7T   1% /opt/dlami/nvme",
+ "df_root": "/dev/root       117G  108G  8.5G  93% /",
+ "failed_units": [
+  "apply_instance_tag_service.service",
+  "szl-health.service"
+ ],
+ "generated_at": "2026-12-13T17:20:10+00:00",
+ "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition, 193.66 W, 600.00 W, 34, 25521 MiB, 97887 MiB",
+ "gpu_apps": "987, /opt/szl/venv/bin/python, 3692 MiB\n996, /opt/szl/venv/bin/python, 3776 MiB\n413406, /opt/szl/venv/bin/python, 18034 MiB",
+ "health_status": "DEGRADED",
+ "hostname": "brev-zaguxuqbem",
+ "kernel": "6.8.0-1073-aws",
+ "meter_pids": [
+  "1189"
+ ],
+ "tape_1212_lines": "3787",
+ "tape_now_lines": "17134",
+ "uptime": "17:20:10 up  6:13,  0 users,  load average: 1.34, 1.53, 1.34"
+}

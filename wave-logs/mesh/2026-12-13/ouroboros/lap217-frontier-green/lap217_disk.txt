@@ -1,0 +1,41 @@
+# disk
+utc=2026-12-13T19:28:38Z
+Filesystem        1B-blocks         Used  Available Use% Mounted on
+/dev/root      124678225920 117125373952 7536074752  94% /
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root       117G  110G  7.1G  94% /
+Filesystem                      Size  Used Avail Use% Mounted on
+/dev/mapper/vg.01-lv_ephemeral  1.7T   38G  1.6T   3% /opt/dlami/nvme
+--- top dirs /
+113051580	/
+48572396	/usr
+44289240	/home
+16086656	/opt
+2182592	/ephemeral
+1775412	/var
+135368	/boot
+6832	/etc
+3016	/tmp
+28	/snap
+16	/lost+found
+4	/srv
+--- top dirs home
+44247868	/home/ubuntu
+18938020	/home/ubuntu/szl_models
+9619980	/home/ubuntu/vibe
+7286836	/home/ubuntu/.venv
+2072984	/home/ubuntu/szl_nedo
+1466444	/home/ubuntu/szl_state_archive_20261213
+1366684	/home/ubuntu/r62
+423504	/home/ubuntu/.claude-server-commander
+369984	/home/ubuntu/szl
+369312	/home/ubuntu/szl_sims
+278056	/home/ubuntu/.npm
+277192	/home/ubuntu/lap230_brev
+--- nvme top
+39735464	/opt/dlami/nvme
+38968532	/opt/dlami/nvme/szl_estate_lane
+749468	/opt/dlami/nvme/szl
+17376	/opt/dlami/nvme/hf
+68	/opt/dlami/nvme/szl_artifacts
+16	/opt/dlami/nvme/lost+found

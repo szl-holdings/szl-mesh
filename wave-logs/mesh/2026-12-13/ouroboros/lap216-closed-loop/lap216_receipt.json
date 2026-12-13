@@ -1,0 +1,131 @@
+{
+ "artifacts": {
+  "lap216_ALERT.txt": {
+   "bytes": 520,
+   "sha256": "19bd518c57ffc25eb6108f5df9243b2a66b612810b5e83380a29cdc2d3a69f0c"
+  },
+  "lap216_alert_log.txt": {
+   "bytes": 2917,
+   "sha256": "bc8978c2376cf3b8abb0bcff24eec61b16abd87b7c8b64d2085d188367bdd021"
+  },
+  "lap216_disk_attr.txt": {
+   "bytes": 587,
+   "sha256": "e057ff6983ea22bc7b11318264c46a2e7ee6d2ef73b108979e1bc01ec3b16abf"
+  },
+  "lap216_failover.txt": {
+   "bytes": 249,
+   "sha256": "a9983be0d358dfad0e1f5e52d1ccf54dd525ad5b210c02e64675c327fda3bcb7"
+  },
+  "lap216_health.json": {
+   "bytes": 1769,
+   "sha256": "ba12cec9839e4a27ba086571b18298c7cb7aa7f6f6ea20261f8bc64453e733a2"
+  },
+  "lap216_inventory.json": {
+   "bytes": 1827,
+   "sha256": "932fabb4ea5d8ff68378ee4a3cc84bc6fd935d45c7e89f3e6c14883de2b9bbbd"
+  },
+  "lap216_reclaim.log": {
+   "bytes": 2886,
+   "sha256": "de9825f16918c0e9a7b300611e75763217072be32b649bf9c987ec868c4a25f1"
+  },
+  "lap216_scripts.sha256": {
+   "bytes": 1825,
+   "sha256": "2d4eee0639d67173caa2d2aaee7bb994162027693174c01e459102c1e8920806"
+  },
+  "lap216_state.json": {
+   "bytes": 987,
+   "sha256": "84f394c410ae3a37cb710c8773df6fe6723afaf6f184a69b8a5db17ed34d3df8"
+  }
+ },
+ "claims": [
+  {
+   "evidence": "tape_20261212.jsonl 3787 lines, tape_20261213.jsonl 17105 lines, state.json generated_at matching probe time",
+   "id": "C1",
+   "text": "the meter ran unattended for 20,892 samples across two UTC days and survived an instance reboot: uptime 6h12m, meter pid 1189, state age under one second"
+  },
+  {
+   "evidence": "idle_floor at 2026-12-13T11:07:53Z with 34.17 W, the lowest sample of the day",
+   "id": "C2",
+   "text": "@reboot supervision works: after the reboot at about 11:07Z the meter is running again without a human"
+  },
+  {
+   "evidence": "logs/lap216_failover.txt: new pid 161285, watchdog log line, tape resumed 683 to 690 lines",
+   "id": "C3",
+   "text": "failover is measured, not assumed: deliberate kill at 22:12:19Z, cron restored at 22:15:02Z, downtime 163 s"
+  },
+  {
+   "evidence": "22:15:01Z CRITICAL, meter_state FAIL state age 162.6s",
+   "id": "C4",
+   "text": "the health probe caught the outage one second before the repair"
+  },
+  {
+   "evidence": "ALERT.txt raised_at 2026-12-13T16:30:01Z raised_count 10",
+   "id": "C5",
+   "text": "the alert latch raised ten times and holds the first-raised timestamp so duration is visible"
+  },
+  {
+   "evidence": "unexpected szl-health.service alongside allowlisted apply_instance_tag_service.service",
+   "id": "C6",
+   "text": "the systemd allowlist earned its keep: a genuinely new failed unit appeared and was named rather than absorbed"
+  },
+  {
+   "evidence": "crontab carries the lap230 bucket janitor line unchanged",
+   "id": "C7",
+   "text": "the installer fix holds and does not stomp siblings: a sibling seat added a bucket janitor cron line and it survived my crontab rebuild"
+  },
+  {
+   "evidence": "reclaim.log freed_bytes=366837760, pip cache purge rc=1 so it contributed nothing",
+   "id": "C8",
+   "text": "cache reclaim applied for the first time, 349.8 MiB freed, nothing outside the allowlist touched"
+  },
+  {
+   "evidence": "logs/lap216_disk_attr.txt T0 to T1 delta 77824 bytes",
+   "id": "C9",
+   "text": "my 33 minute to empty extrapolation was wrong and is corrected here: the 61 second window measured plus 78 KB, so the drop was a completed burst"
+  }
+ ],
+ "constraints_honored": [
+  "zero spend",
+  "no instance stop, start, restart or reset by this seat",
+  "no deletion of sibling model, run or checkpoint data",
+  "no merge, no PR opened",
+  "loopback only, nothing served publicly",
+  "sibling cron entries and units preserved"
+ ],
+ "device": {
+  "desktop_commander": "dc_e8b5 betterwithage",
+  "node": "brev-zaguxuqbem RTX PRO 6000 Blackwell"
+ },
+ "economics": {
+  "energy_usd_per_kwh": 0.12,
+  "node_usd_per_hour": 9.14,
+  "statement": "node time dominates energy by 682.9x over the window, so duty cycle is the lever, and the idle share of node spend is the number worth managing"
+ },
+ "generated_at": "2026-12-13T17:20:10+00:00",
+ "known_limits": [
+  "pull only, no paging transport unless an alert_webhook file is supplied",
+  "cron granularity five minutes, proven worst case 163 s",
+  "the tape lives on the tight root volume, bounded to 30 days by retention.sh"
+ ],
+ "lap": "LAP216",
+ "tape": {
+  "energy_kwh": 1.5029,
+  "energy_usd": 0.1803,
+  "first": "2026-12-12T21:49:12+00:00",
+  "idle_node_usd": 121.07,
+  "last": "2026-12-13T17:20:10+00:00",
+  "node_over_energy": 989.1,
+  "node_usd": 178.38,
+  "samples": 20921,
+  "share_util_ge10_pct": 31.8,
+  "share_util_lt5_pct": 67.9,
+  "span_hours": 19.516,
+  "util_mean": 16.15,
+  "w_mean": 127.2,
+  "w_min": 34.17,
+  "w_p50": 88.64,
+  "w_p95": 237.55,
+  "w_peak": 471.59
+ },
+ "title": "closed loop proven: 19 hour survival, reboot recovery, measured failover, alert latch, sibling-unit catch"
+}

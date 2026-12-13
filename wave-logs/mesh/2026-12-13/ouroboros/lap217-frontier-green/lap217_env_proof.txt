@@ -1,0 +1,15 @@
+# item2 profile.d cache routing
+utc=2026-12-13T19:28:33Z
+-rw-r--r-- 1 root root 642 Dec 13 19:26 /etc/profile.d/zz-szl-nvme.sh
+7cb2d2f016c22ff363a3546d6b128c7f517af000b0001d2ff03f1c5387d2e928  /etc/profile.d/zz-szl-nvme.sh
+--- login shell env (bash -lc)
+/opt/dlami/nvme/szl/hf
+/opt/dlami/nvme/szl/tmp
+/opt/dlami/nvme/szl/hf/hub
+/opt/dlami/nvme/szl/torchinductor
+/opt/dlami/nvme/szl/triton
+--- nvme fs
+/dev/mapper/vg.01-lv_ephemeral  1.7T   38G  1.6T   3% /opt/dlami/nvme
+--- cache path before migration
+drwxrwxr-x 4 ubuntu ubuntu 4096 Dec 13 16:31 /home/ubuntu/.cache/huggingface
+/ephemeral/cache/huggingface

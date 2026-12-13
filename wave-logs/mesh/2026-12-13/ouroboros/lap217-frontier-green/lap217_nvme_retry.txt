@@ -1,0 +1,22 @@
+# item2 nvme cache migration retry
+utc=2026-12-13T19:28:33Z
+START 2026-12-13T19:28:33Z
+df_before_root=/dev/root       117G  110G  7.1G  94% /
+cache_realpath=/ephemeral/cache/huggingface
+cache_du=732M
+nvme_free=1.6T
+copying 732M to /opt/dlami/nvme/szl/hf
+verify files src=1176 dst=1176
+swap done target=/opt/dlami/nvme/szl/hf
+probe=/home/ubuntu/.cache/huggingface True /opt/dlami/nvme/szl/hf True
+PROBE_OK
+freed_kb=749460 old_copy_removed=yes
+df_after_root=/dev/root       117G  110G  7.1G  94% /
+df_after_hf=/dev/mapper/vg.01-lv_ephemeral  1.7T   38G  1.6T   3% /opt/dlami/nvme
+DONE 2026-12-13T19:28:38Z
+rc=0
+--- after
+lrwxrwxrwx 1 ubuntu ubuntu 22 Dec 13 19:28 /home/ubuntu/.cache/huggingface -> /opt/dlami/nvme/szl/hf
+/opt/dlami/nvme/szl/hf
+/dev/root       117G  110G  7.1G  94% /
+/dev/mapper/vg.01-lv_ephemeral  1.7T   38G  1.6T   3% /opt/dlami/nvme

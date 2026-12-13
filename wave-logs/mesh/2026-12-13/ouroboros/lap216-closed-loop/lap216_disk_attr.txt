@@ -1,0 +1,17 @@
+T0 2026-12-12T22:18:27Z /dev/root      124678225920 118796869632 5864579072  96% /
+T1 2026-12-12T22:19:28Z /dev/root      124678225920 118796947456 5864501248  96% /
+---DELTA_KB_BY_SUBTREE (positive means grew)
+---TOP_ABSOLUTE
+56525056	/home/ubuntu
+18938440	/home/ubuntu/szl
+18938440	/home/ubuntu/szl
+18938020	/home/ubuntu/szl_models
+18938020	/home/ubuntu/szl_models
+18907312	/home/ubuntu/szl/szl_models
+18876516	/home/ubuntu/szl_models/Qwen3.5-9B
+18876432	/home/ubuntu/szl/szl_models/Qwen3.5-9B
+15786440	/opt
+12149388	/opt/szl
+10019452	/home/ubuntu/vibe
+10019452	/home/ubuntu/vibe
+DONE

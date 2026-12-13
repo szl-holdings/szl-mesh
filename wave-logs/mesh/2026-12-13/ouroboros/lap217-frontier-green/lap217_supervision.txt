@@ -1,0 +1,118 @@
+# supervision
+utc=2026-12-13T19:28:39Z
+# lap215: passive joule meter and health probe, supervised by cron
+# lap216: alert latch plus weekly bounded retention
+# lap230 daily seat: bucket janitor retention sweep (owner stack directive 2026-12-13; receipts to wave-logs bucket-janitor)
+SHELL=/bin/bash
+@reboot /bin/bash /home/ubuntu/szl-lane/bin/run_meter.sh >> /home/ubuntu/szl-lane/power/cron.log 2>&1
+*/5 * * * * /bin/bash /home/ubuntu/szl-lane/bin/run_meter.sh >> /home/ubuntu/szl-lane/power/cron.log 2>&1
+*/5 * * * * /bin/bash /home/ubuntu/szl-lane/bin/run_health.sh >> /home/ubuntu/szl-lane/health/cron.log 2>&1
+*/5 * * * * /usr/bin/python3 /home/ubuntu/szl-lane/bin/alert.py >> /home/ubuntu/szl-lane/health/alert.cron.log 2>&1
+17 4 * * 0 /bin/bash /home/ubuntu/szl-lane/bin/retention.sh --apply >> /home/ubuntu/szl-lane/power/retention.cron.log 2>&1
+0 9 * * * /opt/szl/venv/bin/python /home/ubuntu/szl_bucket_janitor.py >> /home/ubuntu/szl_bucket_janitor_cron.log 2>&1
+
+--- procs
+   1189    08:21:23 13416 /usr/bin/python3 /home/ubuntu/szl-lane/bin/meter_daemon.py
+--- meter state
+{"day": {"gross_j": 4191919.1, "hours": 8.3559, "kwh": 1.164422, "peak_w": 471.59, "samples": 14804, "utc_date": "20261213", "util_mean_pct": 23.333}, "disk": {"free_gib": 7.0, "total_gib": 116.12, "used_pct": 94.0}, "generated_at": "2026-12-13T19:28:38+00:00", "gpu_processes": [{"mib": 3692.0, "name": "python", "pid": "987"}, {"mib": 3776.0, "name": "python", "pid": "996"}, {"mib": 18034.0, "name": "python", "pid": "538833"}, {"mib": 18034.0, "name": "python", "pid": "538951"}, {"mib": 6964.0, "name": "llama-server", "pid": "584013"}], "idle_floor": {"at": "2026-12-13T11:07:53+00:00", "w_mean_today": 139.257, "w_min_today": 34.17}, "interval_s": 2.0, "invoice": {"energy_usd_per_kwh": 0.12, "energy_usd_today": 0.139731, "node_over_energy": 546.6, "node_usd_per_hour": 9.14, "node_usd_today": 76.3726}, "live": {"mem_total_mib": 97887.0, "mem_used_mib": 50530.0, "sm_mhz": 2347.0, "temp_c": 43.0, "util_pct": 100.0, "watts": 315.84}, "means": {"n_15m": 442, "n_1h": 1769, "util_15m": 97.586, "w_15m": 310.25, "w_1h": 247.231}, "pid": 1189, "session": 1797160037, "tape": "tape_20261213.jsonl"}
+--- health json
+{
+ "checks": [
+  {
+   "critical": true,
+   "detail": "NVIDIA RTX PRO 6000 Blackwell Server Edition, 301.75, 44, 50530",
+   "name": "gpu",
+   "ok": true
+  },
+  {
+   "critical": true,
+   "detail": "free 7.00 GiB, used 94.0%, critical threshold 3 GiB",
+   "name": "disk_root",
+   "ok": true
+  },
+  {
+   "critical": false,
+   "detail": "free 7.00 GiB, warn below 10 GiB: route new caches and downloads to /opt/dlami/nvme (1.7 TB) via szl_env.sh",
+   "name": "disk_headroom",
+   "ok": false
+  },
+  {
+   "critical": true,
+   "detail": "state age 1.4s, pid 1189",
+   "name": "meter_state",
+   "ok": true
+  },
+  {
+   "critical": false,
+   "detail": "live watts 313.16",
+   "name": "meter_live_watts",
+   "ok": true
+  },
+  {
+   "critical": true,
+   "detail": "listening [22, 53, 5555, 8082, 8083, 8086, 8443, 8444, 8888, 11434, 11501, 13000, 44167, 52228, 53794]; missing none",
+   "name": "ports",
+   "ok": true
+  },
+  {
+   "critical": false,
+   "detail": "1 failed: ['apply_instance_tag_service.service']; unexpected none; benign allowlist seen ['apply_instance_tag_service.service']",
+   "name": "systemd_failed",
+   "ok": true
+  },
+  {
+   "critical": false,
+   "detail": "/opt/dlami/nvme writable=True free_gib=1615.0",
+   "name": "nvme_workspace",
+   "ok": true
+  },
+  {
+   "critical": false,
+   "detail": "Python 3.11.18",
+   "name": "venv_python",
+   "ok": true
+  },
+  {
+   "critical": false,
+   "detail": "5 compute app(s): ['python', 'python', 'python', 'python', 'llama-server']",
+   "name": "gpu_siblings",
+   "ok": true
+  }
+ ],
+ "critical_failed": [],
+ "free_gib": 7.0,
+ "generated_at": "2026-12-13T19:25:01+00:00",
+ "gpu_apps": 5,
+ "probe_seconds": 0.08,
+ "soft_failed": [
+  "disk_headroom"
+ ],
+ "status": "DEGRADED",
+ "used_pct": 94.0
+}
+--- alert log tail
+2026-12-13T18:20:01+00:00 RAISED status=DEGRADED n=23 reasons=1
+2026-12-13T18:25:01+00:00 RAISED status=DEGRADED n=24 reasons=1
+2026-12-13T18:30:01+00:00 RAISED status=DEGRADED n=25 reasons=1
+2026-12-13T18:35:01+00:00 RAISED status=DEGRADED n=26 reasons=1
+2026-12-13T18:40:01+00:00 RAISED status=DEGRADED n=27 reasons=1
+2026-12-13T18:45:01+00:00 RAISED status=DEGRADED n=28 reasons=1
+2026-12-13T18:50:01+00:00 RAISED status=DEGRADED n=29 reasons=1
+2026-12-13T18:55:01+00:00 RAISED status=DEGRADED n=30 reasons=1
+2026-12-13T19:00:01+00:00 RAISED status=DEGRADED n=31 reasons=1
+2026-12-13T19:05:02+00:00 RAISED status=DEGRADED n=32 reasons=1
+2026-12-13T19:10:01+00:00 RAISED status=DEGRADED n=33 reasons=1
+2026-12-13T19:15:01+00:00 RAISED status=DEGRADED n=34 reasons=1
+2026-12-13T19:20:01+00:00 RAISED status=DEGRADED n=35 reasons=1
+2026-12-13T19:25:01+00:00 RAISED status=DEGRADED n=36 reasons=1
+2026-12-13T19:26:01+00:00 RAISED status=DEGRADED n=37 reasons=1
+--- failed units
+● apply_instance_tag_service.service loaded failed failed apply_instance_tag_service AWS Helper Service
+--- loopback listeners
+LISTEN 0      512                                 127.0.0.1:44167      0.0.0.0:*                                        
+LISTEN 0      5                                   127.0.0.1:8082       0.0.0.0:*                                        
+LISTEN 0      5                                   127.0.0.1:8083       0.0.0.0:*                                        
+LISTEN 0      6                                   127.0.0.1:5555       0.0.0.0:*                                        
+LISTEN 0      5                                   127.0.0.1:11501      0.0.0.0:*    users:(("python3",pid=979,fd=3))    
+LISTEN 0      4096                                127.0.0.1:11434      0.0.0.0:*                                        
+LISTEN 0      4096                                127.0.0.1:13000      0.0.0.0:*                                        

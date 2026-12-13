@@ -1,0 +1,11 @@
+# item1 alert transport proof
+utc=2026-12-13T19:28:39Z
+START 2026-12-13T19:28:39Z
+hook_file_written len=28
+RAISED 2026-12-13T19:28:41+00:00 status=DEGRADED reasons=1 webhook=200
+RECEIVED bytes=228
+hook_file_removed=yes
+DONE 2026-12-13T19:28:42Z
+rc=0
+--- hook file after test (must be absent)
+ls: cannot access '/home/ubuntu/szl-lane/power/alert_webhook': No such file or directory

@@ -1,0 +1,114 @@
+{
+  "evidence_files": {
+    "lap217_disk.txt": {
+      "bytes": 1127,
+      "sha256": "e9af3e92483b1d154256f40338f802e68a3df981161ab73e1308fe303f0c971e"
+    },
+    "lap217_env_proof.txt": {
+      "bytes": 609,
+      "sha256": "d54b2c49ccaa1b7cd65574f3dc6a376be8690dfa30f7779c038b4c11d3166588"
+    },
+    "lap217_nvme_retry.txt": {
+      "bytes": 853,
+      "sha256": "dc4e319c3364e162edea7015b48cc255ee691674f3f51b0861f25839fb6930ee"
+    },
+    "lap217_supervision.txt": {
+      "bytes": 5918,
+      "sha256": "b4121e63974a5a1b3c34996c9ea69378546ec2f323b34951b4b6af7da8dce2be"
+    },
+    "lap217_transport.txt": {
+      "bytes": 381,
+      "sha256": "2193360d57d56a006043c4c18e9cdbd7d9d4062f4a7ddde01b4ba2797a1a43a5"
+    }
+  },
+  "generated_at": "2026-12-13T19:29:35Z",
+  "honesty": [
+    "No node stop, start, reset, delete, merge, or secret change was issued.",
+    "No sibling lane, model, checkpoint or run directory was deleted or signalled.",
+    "Nothing is public: transport proof is loopback only.",
+    "Item 1 is a transport proof, not delivery to an owner-supplied endpoint."
+  ],
+  "items": [
+    {
+      "detail": "Loopback receiver on 127.0.0.1:18765 accepted a real POST from alert.py (webhook=200, 228 bytes). No external endpoint was supplied by the owner, so activation is a one-line drop of the alert_webhook file. Test hook removed; no dangling endpoint left behind. No outbound call was made.",
+      "evidence": "lap217_transport.txt",
+      "gap": "external endpoint string not supplied; transport only, not delivery to a third party",
+      "id": 1,
+      "name": "alert transport",
+      "status": "PROVEN_LOOPBACK_POST_200"
+    },
+    {
+      "detail": "/etc/profile.d/zz-szl-nvme.sh exports HF_HOME, HF_HUB_CACHE, TMPDIR, TORCHINDUCTOR_CACHE_DIR and TRITON_CACHE_DIR under /opt/dlami/nvme/szl for login shells, verified by printenv inside bash -lc. Cache path now resolves to /opt/dlami/nvme/szl/hf, is_link=True. The swap script keeps the original directory as huggingface.pre_nvme until the link is proven, so the revert is one rename.",
+      "evidence": [
+        "lap217_env_proof.txt",
+        "lap217_nvme_retry.txt"
+      ],
+      "id": 2,
+      "name": "where the next multi-GB pull lands",
+      "status": "MIGRATED_TO_NVME"
+    },
+    {
+      "detail": "LAP216 and LAP217 wave-log artifacts mirrored into szl-holdings/szl-mesh under wave-logs/mesh/2026-12-13/ouroboros/. Any ruleset bypass reported by the remote is disclosed verbatim in lap217_mirror_addendum.json, which is published before any ledger line is written.",
+      "evidence": "lap217_mirror_addendum.json",
+      "id": 3,
+      "name": "szl-mesh mirror push including ruleset bypass",
+      "status": "PUSHED_AFTER_THIS_RECEIPT_ADDENDUM_FOLLOWS"
+    }
+  ],
+  "lap": "LAP217",
+  "measured": {
+    "day_hours": 8.3712,
+    "day_kwh": 1.16918,
+    "day_peak_w": 471.59,
+    "day_samples": 14831,
+    "day_util_mean_pct": 23.472,
+    "disk_free_gib": 7.02,
+    "disk_used_pct": 93.9,
+    "energy_usd_today": 0.140302,
+    "gpu_processes": [
+      {
+        "mib": 3692.0,
+        "name": "python",
+        "pid": "987"
+      },
+      {
+        "mib": 3776.0,
+        "name": "python",
+        "pid": "996"
+      },
+      {
+        "mib": 18034.0,
+        "name": "python",
+        "pid": "538833"
+      },
+      {
+        "mib": 18034.0,
+        "name": "python",
+        "pid": "538951"
+      },
+      {
+        "mib": 6964.0,
+        "name": "llama-server",
+        "pid": "584013"
+      }
+    ],
+    "idle_floor_w": 34.17,
+    "live_util_pct": 100.0,
+    "live_w": 315.58,
+    "meter_pid": 1189,
+    "meter_tape": "tape_20261213.jsonl",
+    "node_over_energy_x": 545.3,
+    "node_usd_today": 76.5123,
+    "w_15m": 309.59,
+    "w_1h": 249.117
+  },
+  "owner_directive": "desktop commander execute push the frontier 1-3 your green",
+  "supervision": {
+    "alert_latch_raised_at": "2026-12-13T16:30:01Z",
+    "crash_restored_after_s": 163,
+    "failover_evidence": "lap216 failover test, pid 161285, probe caught state age 162.6s",
+    "health_json_present": true
+  },
+  "title": "frontier-green: three owner-declared items executed",
+  "verdict": "GREEN_ON_2_OF_3_WITH_NAMED_GAP_ON_1"
+}

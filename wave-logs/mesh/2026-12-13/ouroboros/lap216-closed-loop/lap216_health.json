@@ -1,0 +1,75 @@
+{
+ "checks": [
+  {
+   "critical": true,
+   "detail": "NVIDIA RTX PRO 6000 Blackwell Server Edition, 193.07, 34, 25521",
+   "name": "gpu",
+   "ok": true
+  },
+  {
+   "critical": true,
+   "detail": "free 8.40 GiB, used 92.8%, critical threshold 3 GiB",
+   "name": "disk_root",
+   "ok": true
+  },
+  {
+   "critical": false,
+   "detail": "free 8.40 GiB, warn below 10 GiB: route new caches and downloads to /opt/dlami/nvme (1.7 TB) via szl_env.sh",
+   "name": "disk_headroom",
+   "ok": false
+  },
+  {
+   "critical": true,
+   "detail": "state age 1.5s, pid 1189",
+   "name": "meter_state",
+   "ok": true
+  },
+  {
+   "critical": false,
+   "detail": "live watts 194.51",
+   "name": "meter_live_watts",
+   "ok": true
+  },
+  {
+   "critical": true,
+   "detail": "listening [22, 53, 5555, 8082, 8083, 8086, 8443, 8444, 8888, 11434, 11501, 13000, 52228, 53794]; missing none",
+   "name": "ports",
+   "ok": true
+  },
+  {
+   "critical": false,
+   "detail": "2 failed: ['apply_instance_tag_service.service', 'szl-health.service']; unexpected ['szl-health.service']; benign allowlist seen ['apply_instance_tag_service.service']",
+   "name": "systemd_failed",
+   "ok": false
+  },
+  {
+   "critical": false,
+   "detail": "/opt/dlami/nvme writable=True free_gib=1642.4",
+   "name": "nvme_workspace",
+   "ok": true
+  },
+  {
+   "critical": false,
+   "detail": "Python 3.11.18",
+   "name": "venv_python",
+   "ok": true
+  },
+  {
+   "critical": false,
+   "detail": "3 compute app(s): ['python', 'python', 'python']",
+   "name": "gpu_siblings",
+   "ok": true
+  }
+ ],
+ "critical_failed": [],
+ "free_gib": 8.4,
+ "generated_at": "2026-12-13T17:20:01+00:00",
+ "gpu_apps": 3,
+ "probe_seconds": 0.07,
+ "soft_failed": [
+  "disk_headroom",
+  "systemd_failed"
+ ],
+ "status": "DEGRADED",
+ "used_pct": 92.8
+}

@@ -1,0 +1,10 @@
+raised_at: 2026-12-13T16:30:01+00:00
+raised_count: 11
+status: DEGRADED
+checked_at: 2026-12-13T17:20:01+00:00
+free_gib: 8.4
+gpu_apps: 4
+reasons:
+  - disk_headroom (soft): free 8.40 GiB, warn below 10 GiB: route new caches and downloads to /opt/dlami/nvme (1.7 TB) via szl_env.sh
+  - systemd_failed (soft): 2 failed: ['apply_instance_tag_service.service', 'szl-health.service']; unexpected ['szl-health.service']; benign allowlist seen ['apply_instance_tag_service.service']
+next: bash /home/ubuntu/szl-lane/bin/status.sh

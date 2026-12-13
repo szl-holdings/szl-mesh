@@ -1,0 +1,7 @@
+T0 2026-12-12T22:12:19Z old_pids=[127488 ] tape_lines=683
+after_kill pids=[]
+RESTORED 2026-12-12T22:15:02Z new_pids=[161285 ] downtime_s=163 polls=16
+post pids=[161285 ] tape_lines=690 state_age_s=1
+watchdog_log_tail:
+meter started pid 161285 
+DONE

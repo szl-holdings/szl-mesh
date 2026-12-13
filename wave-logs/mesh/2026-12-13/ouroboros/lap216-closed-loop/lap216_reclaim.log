@@ -1,0 +1,41 @@
+2026-12-12T21:51:08Z start apply=0 used_bytes_before=114445004800
+2026-12-12T21:51:08Z inventory: npm=470M triton=25M hf=728M torchind=4.0K aptcache=12K journal=Archived and active journals take up 64.0M in the file system.
+2026-12-12T21:51:08Z dryrun would run: npm cache clean --force
+2026-12-12T21:51:08Z dryrun would run: /opt/szl/venv/bin/python -m pip cache purge
+2026-12-12T21:51:08Z dryrun would run: rm -rf /tmp/torchinductor_ubuntu
+2026-12-12T21:51:08Z skip /tmp/torchinductor_root: owned by root, not ours to clear
+2026-12-12T21:51:08Z dryrun would run: sudo -n apt-get clean
+2026-12-12T21:51:08Z dryrun would run: sudo -n journalctl --vacuum-size=200M
+2026-12-12T21:51:08Z dryrun would run: rm -rf /home/ubuntu/szl-lane/__pycache__
+2026-12-12T21:51:08Z dryrun would run: rm -rf /home/ubuntu/szl-lane/bin/__pycache__
+2026-12-12T21:51:08Z dryrun would run: rm -rf /home/ubuntu/szl-lane/r60/__pycache__
+2026-12-12T21:51:08Z done used_bytes_after=114445008896 freed_bytes=-4096 freed_human=-0.0 MiB
+/dev/root       117G  107G  9.6G  92% /
+2026-12-12T22:17:26Z start apply=1 used_bytes_before=119163654144
+2026-12-12T22:17:26Z inventory: npm=470M triton=25M hf=728M torchind=4.0K aptcache=152M journal=Archived and active journals take up 64.0M in the file system.
+2026-12-12T22:17:26Z apply npm-cache
+npm warn using --force Recommended protections disabled.
+2026-12-12T22:17:26Z apply npm-cache rc=0
+2026-12-12T22:17:26Z apply pip-cache
+/opt/szl/venv/bin/python: No module named pip
+2026-12-12T22:17:26Z apply pip-cache rc=1
+2026-12-12T22:17:26Z apply torchinductor-tmp
+2026-12-12T22:17:27Z apply torchinductor-tmp rc=0
+2026-12-12T22:17:27Z skip /tmp/torchinductor_root: owned by root, not ours to clear
+2026-12-12T22:17:27Z apply apt-cache
+2026-12-12T22:17:27Z apply apt-cache rc=0
+2026-12-12T22:17:27Z apply journal-vacuum-200M
+Vacuuming done, freed 0B of archived journals from /run/log/journal.
+Vacuuming done, freed 0B of archived journals from /var/log/journal/ec28969e0409869ce54722cf71d060d0.
+Vacuuming done, freed 0B of archived journals from /var/log/journal.
+2026-12-12T22:17:27Z apply journal-vacuum-200M rc=0
+2026-12-12T22:17:27Z apply pycache /home/ubuntu/szl-lane/mesh/szl_mesh/__pycache__
+2026-12-12T22:17:27Z apply pycache /home/ubuntu/szl-lane/mesh/szl_mesh/__pycache__ rc=0
+2026-12-12T22:17:27Z apply pycache /home/ubuntu/szl-lane/__pycache__
+2026-12-12T22:17:27Z apply pycache /home/ubuntu/szl-lane/__pycache__ rc=0
+2026-12-12T22:17:27Z apply pycache /home/ubuntu/szl-lane/bin/__pycache__
+2026-12-12T22:17:27Z apply pycache /home/ubuntu/szl-lane/bin/__pycache__ rc=0
+2026-12-12T22:17:27Z apply pycache /home/ubuntu/szl-lane/r60/__pycache__
+2026-12-12T22:17:27Z apply pycache /home/ubuntu/szl-lane/r60/__pycache__ rc=0
+2026-12-12T22:17:27Z done used_bytes_after=118796816384 freed_bytes=366837760 freed_human=349.8 MiB
+/dev/root       117G  111G  5.5G  96% /
