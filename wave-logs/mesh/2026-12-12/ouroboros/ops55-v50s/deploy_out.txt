@@ -1,0 +1,52 @@
+DEPLOY 2026-12-13T21:29:57Z
+== pre md5 ==
+c035e1baedce875595cd12c414010cd9  /home/ubuntu/szl_estate_lane/r30b_run/launch_r30b_v41.sh
+== deploy v4 ==
+e9e863cd248db195f7c826807fbc7104  /home/ubuntu/szl_estate_lane/r30b_run/launch_r30b_v41.sh
+e9e863cd248db195f7c826807fbc7104  /home/ubuntu/szl_estate_lane/r30b_run/launch_r30b_v46.sh
+== quarantine CTO finisher plant ==
+sha256sum: /home/ubuntu/szl_estate_lane/r30b_run/finisher_v46.py: No such file or directory
+mv: cannot stat '/home/ubuntu/szl_estate_lane/r30b_run/finisher_v46.py'finisher_v46.py.sha256
+== quarantine stale aborted run dirs (receipted in ops55-v49s) ==
+quarantined 20261213T195000Z
+quarantined 20261213T195506Z
+quarantined 20261213T200207Z
+quarantined 20261213T200723Z
+quarantined 20261213T201223Z
+quarantined 20261213T201723Z
+quarantined failed real run T202224Z
+== runs now ==
+.
+..
+.quarantined_r30b_v46s_20261213T195000Z
+.quarantined_r30b_v46s_20261213T195506Z
+.quarantined_r30b_v46s_20261213T200207Z
+.quarantined_r30b_v46s_20261213T200723Z
+.quarantined_r30b_v46s_20261213T201223Z
+.quarantined_r30b_v46s_20261213T201723Z
+.quarantined_r30b_v46s_20261213T202224Z.FAILED-EMPTY-CKPT
+r30b_v41s_20261213T162114Z
+r30b_v41s_20261213T162122Z
+r30b_v41s_20261213T162827Z
+r30b_v41s_20261213T162839Z
+r30b_v41s_20261213T163242Z
+r30b_v41s_20261213T163412Z
+r30b_v41s_20261213T173337Z
+r30b_v41s_20261213T173843Z
+stage_v46
+stage_v46b
+stage_v46c
+== kill detach-test leftovers ==
+TEST_CLEAN
+== digest still armed ==
+34719f1a28f695079b27b0b806b4ceef2d18d219c9f23be3d80de663c82ac656  /home/ubuntu/szl_estate_lane/r30b_run/run_manifest_v40.json
+34719f1a28f695079b27b0b806b4ceef2d18d219c9f23be3d80de663c82ac656
+== restore watcher detached ==
+: No such file or directory
+759290 bash gate_watch_v41.sh
+== wait 70s for first ticks ==
+2026-12-13T20:40:38Z sha_ok=1 status=FIRE_ARMED free=68494 util=100 compete=1 sft=0 -> RED util_100
+2026-12-13T21:29:58Z sha_ok=1 status=FIRE_ARMED free=52979 util=100 compete=1 sft=0 -> RED util_100
+2026-12-13T21:30:01Z sha_ok=1 status=FIRE_ARMED free=52979 util=100 compete=1 sft=0 -> RED util_100
+2026-12-13T21:30:58Z sha_ok=1 status=FIRE_ARMED free=68284 util=99 compete=1 sft=0 -> RED util_99
+/tmp/deploy_v50.sh: line 37: DEPLOY_DONE: command not found

@@ -1,0 +1,25 @@
+FIXUP 2026-12-13T21:31:05Z
+== quarantine finisher plant (NV path) ==
+e23c457e881ad46ec611f73201f4434497e7bc8bddf445d4679627a4cfc74a34  /opt/dlami/nvme/szl_estate_lane/r30b_run/finisher_v46.py
+finisher_v46.cpython-311.pyc
+finisher_v46.cpython-311.pyc
+finisher_v46.nohup
+finisher_v46.py.CTO-R30B-V46-ADJUDICATE
+finisher_v46.py.CTO.sha256
+FINISHER_GONE_FROM_NV
+== bak md5 ==
+c035e1baedce875595cd12c414010cd9  /home/ubuntu/szl_estate_lane/r30b_run/launch_r30b_v41.sh.bak-v4
+== watcher alive + ticks ==
+759290 bash gate_watch_v41.sh
+2026-12-13T20:39:38Z sha_ok=1 status=FIRE_ARMED free=40761 util=100 compete=1 sft=0 -> RED free_40761
+2026-12-13T20:40:38Z sha_ok=1 status=FIRE_ARMED free=68494 util=100 compete=1 sft=0 -> RED util_100
+2026-12-13T21:29:58Z sha_ok=1 status=FIRE_ARMED free=52979 util=100 compete=1 sft=0 -> RED util_100
+2026-12-13T21:30:01Z sha_ok=1 status=FIRE_ARMED free=52979 util=100 compete=1 sft=0 -> RED util_100
+2026-12-13T21:30:58Z sha_ok=1 status=FIRE_ARMED free=68284 util=99 compete=1 sft=0 -> RED util_99
+== gpu/gates now ==
+68284 MiB, 72 %
+987
+996
+698908
+735164
+/tmp/fixup_v50.sh: line 15: FIXUP_DONE: command not found

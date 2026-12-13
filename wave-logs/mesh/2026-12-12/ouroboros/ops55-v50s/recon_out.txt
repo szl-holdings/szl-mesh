@@ -1,0 +1,79 @@
+RECON 2026-12-13T21:23:18Z
+== uptime/dmesg ==
+ 21:23:18 up 10:16,  0 users,  load average: 3.49, 2.55, 2.44
+== lane link ==
+lrwxrwxrwx  1 ubuntu ubuntu        49 Dec 12 22:13 SZL_ESTATE_OPS.ipynb -> /home/ubuntu/szl-ops-console/SZL_ESTATE_OPS.ipynb
+drwxrwxr-x  4 ubuntu ubuntu      4096 Dec 12 19:24 szl
+drwxrwxr-x 16 ubuntu ubuntu      4096 Dec 13 19:28 szl-lane
+lrwxrwxrwx  1 ubuntu ubuntu        28 Dec 12 22:13 szl-ops -> /home/ubuntu/szl-ops-console
+drwxrwxr-x  5 ubuntu ubuntu      4096 Dec 13 00:40 szl-ops-console
+drwxrwxr-x  3 ubuntu ubuntu      4096 Dec 13 19:24 szl-orchestration
+drwxrwxr-x  3 ubuntu ubuntu      4096 Dec 13 16:16 szl_artifacts
+-rw-rw-r--  1 ubuntu ubuntu       167 Dec 13 16:20 szl_bucket_janitor.log
+-rw-rw-r--  1 ubuntu ubuntu      3720 Dec 13 16:20 szl_bucket_janitor.py
+-rw-rw-r--  1 ubuntu ubuntu      3628 Dec 13 16:20 szl_bucket_janitor_cron.log
+drwxrwxr-x  2 ubuntu ubuntu      4096 Dec 13 16:20 szl_bucket_janitor_receipts
+drwxrwxr-x  3 ubuntu ubuntu      4096 Dec 13 16:58 szl_data
+drwxrwxr-x  5 ubuntu ubuntu      4096 Dec 13 20:35 szl_estate_lane
+drwxrwxr-x  4 ubuntu ubuntu      4096 Dec 13 19:55 szl_eval
+drwxrwxr-x  3 ubuntu ubuntu      4096 Dec 13 20:56 szl_eval_v63
+drwxrwxr-x  4 ubuntu ubuntu      4096 Dec 13 20:14 szl_models
+drwxrwxr-x 12 ubuntu ubuntu      4096 Dec 13 21:11 szl_nedo
+drwxrwxr-x  4 ubuntu ubuntu      4096 Dec 13 17:23 szl_ops55
+drwxrwxr-x  4 ubuntu ubuntu      4096 Dec 13 20:11 szl_sims
+-rw-rw-r--  1 ubuntu ubuntu       218 Dec 13 16:00 szl_state_archive.log
+-rwxrwxr-x  1 ubuntu ubuntu      1598 Dec 13 16:00 szl_state_archive.py
+drwxrwxr-x  4 ubuntu ubuntu      4096 Dec 13 16:00 szl_state_archive_20261213
+drwx---rwx  3 ubuntu ubuntu      4096 Dec 13 20:31 szl_verdict
+/home/ubuntu/szl_estate_lane
+frontier_queue_manifest_v36.json
+gate_check_v36.log
+gate_check_v36.sh
+r30b_preflight
+r30b_run
+== nvme lane ==
+hf
+lost+found
+ollama
+szl
+szl_artifacts
+szl_estate_lane
+szl_models
+fix_env.log
+fix_env.sh
+fla.log
+fla.sh
+r30b_run
+r30b_venv
+venv_build.log
+== nvme r30b runs ==
+r30b_v46s_20261213T202224Z
+r30b_v46s_20261213T201723Z
+r30b_v46s_20261213T201223Z
+r30b_v46s_20261213T200723Z
+r30b_v46s_20261213T200207Z
+r30b_v46s_20261213T195506Z
+r30b_v46s_20261213T195000Z
+r30b_v41s_20261213T163412Z
+== find r30b_v46s run ==
+/opt/dlami/nvme/szl_estate_lane/r30b_run/runs/r30b_v46s_20261213T202224Z
+== run dir ==
+668270
+    PID     ELAPSED CMD
+== train tail ==
+ 38%|███▊      | 94/250 [16:07<23:29,  9.03s/it]
+ 38%|███▊      | 95/250 [16:15<22:06,  8.56s/it]
+ 38%|███▊      | 96/250 [16:27<24:32,  9.56s/it]
+ 39%|███▉      | 97/250 [16:33<21:34,  8.46s/it]== rung ckpt ==
+NO_RUNG_RECEIPT
+== watcher ==
+== gpu holders ==
+987, 3692 MiB
+996, 3776 MiB
+698908, 18034 MiB
+735164, 3442 MiB
+== disk ==
+/dev/mapper/vg.01-lv_ephemeral  1.7T  207G  1.5T  13% /opt/dlami/nvme
+/dev/root                       117G   92G   25G  80% /
+== manifest ==
+/tmp/recon_v50.sh: line 15: RECON_DONE: command not found

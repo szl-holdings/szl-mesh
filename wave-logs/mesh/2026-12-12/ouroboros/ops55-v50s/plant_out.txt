@@ -1,0 +1,41 @@
+PLANT 2026-12-13T21:31:47Z
+== watcher md5 now ==
+8bb24c457f883c5f1199d448d38c98c8  /home/ubuntu/szl_estate_lane/r30b_run/gate_watch_v41.sh
+== rung_runner.sh? ==
+-rwxrwxr-x 1 ubuntu ubuntu 298 Dec 13 21:29 /home/ubuntu/szl_estate_lane/r30b_run/rung_runner.sh
+b94d0cbf956c37164934a771ad890ffe5996cb5e46d05454bf0022f6c3136d37  /home/ubuntu/szl_estate_lane/r30b_run/rung_runner.sh
+#!/bin/bash
+set -u
+RUN="$1"; shift
+PY="$1"; shift
+"$PY" "$@" > "$RUN/train_r30b.log" 2>&1
+rc=$?
+sig=0
+if [ "$rc" -ge 128 ]; then sig=$((rc-128)); fi
+printf '%s TRAIN_RC=%s signal=%s cmd=%s\n' "$(date -u +%FT%TZ)" "$rc" "$sig" "$*" >> "$RUN/train_events.log"
+echo "$rc" > "$RUN/train.rc"
+exit "$rc"
+QUARANTINED_RUNNER
+LANE_CLEAN_OF_PLANTS
+== quarantine inventory ==
+total 28
+drwxrwxr-x 2 ubuntu ubuntu 4096 Dec 13 21:31 .
+drwxrwxr-x 6 ubuntu ubuntu 4096 Dec 13 21:31 ..
+-rw-rw-r-- 1 ubuntu ubuntu 6553 Dec 13 20:29 finisher_v46.cpython-311.pyc
+-rw-rw-r-- 1 ubuntu ubuntu    0 Dec 13 20:29 finisher_v46.nohup
+-rw-rw-r-- 1 ubuntu ubuntu 2657 Dec 13 20:29 finisher_v46.py.CTO-R30B-V46-ADJUDICATE
+-rw-rw-r-- 1 ubuntu ubuntu  123 Dec 13 21:31 finisher_v46.py.CTO.sha256
+-rwxrwxr-x 1 ubuntu ubuntu  298 Dec 13 21:29 rung_runner.sh.FOREIGN
+== watcher ticks ==
+759290 bash gate_watch_v41.sh
+2026-12-13T21:29:58Z sha_ok=1 status=FIRE_ARMED free=52979 util=100 compete=1 sft=0 -> RED util_100
+2026-12-13T21:30:01Z sha_ok=1 status=FIRE_ARMED free=52979 util=100 compete=1 sft=0 -> RED util_100
+2026-12-13T21:30:58Z sha_ok=1 status=FIRE_ARMED free=68284 util=99 compete=1 sft=0 -> RED util_99
+== gpu ==
+52987 MiB, 100 %
+987
+996
+698908
+735164
+761539
+/tmp/plant_v50.sh: line 11: PLANT_DONE: command not found
