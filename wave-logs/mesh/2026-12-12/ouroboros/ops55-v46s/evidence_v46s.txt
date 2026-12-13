@@ -1,0 +1,90 @@
+OPS55-V46S verbatim evidence excerpts (seat-side tool outputs, 2026-12-13 17:29-18:10Z)
+================================================================================
+
+--- brev box state 17:29Z (pre-compaction capture, C:/SZL/ops55_v46s/brev_v46.txt) ---
+2026-12-13T17:25:36Z sha_ok=1 status=FIRE_ARMED free=56234 util=42 compete=1 sft=0 -> RED util_42
+2026-12-13T17:28:36Z sha_ok=1 status=FIRE_ARMED free=71729 util=46 compete=1 sft=0 -> RED util_46
+2026-12-13T16:32:53Z ABORT mixture
+MIX_OK topup_fraction=0.150 sha=1d984b371529dcf72175b7bc5cd2df94a7f20c81043473b73418af603f603d0b
+SMOKE_FAIL
+2026-12-13T16:34:22Z SMOKE_FAIL - rung NOT fired (fail-closed); see /opt/dlami/nvme/szl_estate_lane/r30b_run/runs/r30b_v41s_20261213T163412Z/smoke_receipt.json
+---GPU---
+71729 MiB, 47 %
+987, 3692 MiB
+996, 3776 MiB
+436383, 18034 MiB
+---PROCS---
+428140 bash /home/ubuntu/szl_estate_lane/r30b_run/gate_watch_v41.sh
+436383 /opt/szl/venv/bin/python eval_gate_v5.py --execute --candidate /opt/dlami/nvme/szl_estate_lane/r30b_run/runs/r30b_v41s_2026...
+
+--- recon 17:39:39Z (recon_v46.txt) ---
+---gpu---
+97887 MiB, 7482 MiB, 89771 MiB, 0 %, 26
+987, 3692 MiB
+996, 3776 MiB
+---watcherlog---
+2026-12-13T17:37:43Z sha_ok=1 status=FIRE_ARMED free=89771 util=0 compete=0 sft=0 -> READY
+2026-12-13T17:38:43Z FIRING launcher (last fire 1797183217)
+---launchlog---
+/home/ubuntu/szl_estate_lane/r30b_run/launch_r30b_v41.sh: line 41: huggingface-cli: command not found
+2026-12-13T17:38:47Z WARN topup rc=127
+2026-12-13T17:38:47Z WARN base rc=127
+MIX_FAIL empty
+2026-12-13T17:38:47Z ABORT mixture
+---hftoken---
+TOKEN_PRESENT
+---disk---
+/dev/root 117G 109G 8.1G 94% /
+/dev/mapper/vg.01-lv_ephemeral 1.7T 11G 1.7T 1% /opt/dlami/nvme
+---forge---
+NO_FORGE_CLONE
+--- shas ---
+7e86161bff7685b6151a876e1e2e858e9aadfb1ed7e5a941b219e4f0d0e601fc  gate_watch_v41.sh
+bbeeb58559698b4323e0d267c876a3220d55fa28b5a5c45604f3d4f9623faa2e  launch_r30b_v41.sh
+
+--- disarm 17:41Z (disarm_v46.py run) ---
+DISARMED digest=a44d4b3fac28eee6914013ff6b05a5daefd53596ad0cf82d58f22e6575214c61
+status=STAGED_NOT_FIRED
+2026-12-13T17:41:48Z sha_ok=1 status=FIRE_ARMED free=89771 util=0 compete=0 sft=0 -> READY
+2026-12-13T17:41:48Z READY but cooldown (last fire 1797183523)
+(next ticks:) 2026-12-13T17:48:48Z sha_ok=1 status=STAGED_NOT_FIRED free=64572 util=42 compete=1 sft=0 -> RED status
+
+--- venv46 install (venv_install_v46.log tail) ---
+accelerate 1.16.0 / bitsandbytes 0.51.0 / datasets 5.2.0 / numpy 2.4.6 / peft 0.21.2 / torch 2.11.0+cu128 / transformers 5.22.2 / trl 1.17.1 / ALL_DONE
+
+--- stage_v46c build 17:55Z (BUILD_OK) ---
+STACK_OK 2.11.0+cu128 cuda True tf 5.22.2 trl 1.17.1 peft 0.21.2 ds 5.2.0 hub 2.7.0
+2026-12-13T17:55:28Z forge pinned 6b271f496f03665372a18fc241ad3d17be364a1a
+BUILD_OK {"merged_rows": 7799, "topup_fraction": 0.15001923323503014, "corpus_sha256": "9a92d640f1ffceaffc1828e457a160c12e70dcb071c7d7481aa585da90dca035", "holdout_sha256": "eda15169a05760e04567bb2b261306e60d554eded8cee8be0bddb49a0f75922a", "holdout_overlap": 0, "steps_per_epoch": 488, "epochs": 0.5122950819672131, "contract_wave_ok": true, "contract_smoke_ok": true}
+
+--- earlier failed build (stage_v46, 17:52Z) contract report ---
+rc 1
+codes ['LAUNCH_CORPUS_INVALID']
+errors ["line 6659: duplicate model input with a different response (same canonical input as line 1759)", "line 6671: duplicate conversation content ...", ...]
+accepted 7665, records 7665, overlaps 0
+(fixed by input-fp + full-fp dedupe of merged corpus incl. topup; rebuild green)
+
+--- smoke green 17:56Z (stage_v46c/smoke_train.log tail) ---
+100%|██████████| 3/3 [00:19<00:00, 6.62s/it]
+{'train_runtime': '19.86', 'train_samples_per_second': '2.417', 'train_steps_per_second': '0.151', 'train_loss': '2.42', 'entropy': '1.253', 'mean_token_accuracy': '0.6171', 'num_tokens': '9960', 'epoch': '1'}
+receipt written: /opt/dlami/nvme/szl_estate_lane/r30b_run/runs/stage_v46c/smoke_ckpt/train-receipt.json
+wave complete
+2026-12-13T17:56:27Z STAGE_V46C_DONE rc=0
+(smoke receipt fields: rows 48, enable_thinking false, launch_contract szl.forge.launch-contract/v1, training_authorization THIS_RECEIPT_IS_A_RUN_RECORD_NOT_A_PROMOTION)
+
+--- pins verified seat-side 17:4xZ (HF API / commits) ---
+SZLHOLDINGS/frontier-mix-v6-rebalanced @ 13ea16866f0437c574e1f93a29f1d39facc219d5 (public); train.jsonl card sha256 4431851eb7ee205101e91f5a4abb017729132fde1b15a6f06b40e8acaa1db0ca, 7005 rows, LICENSE Apache-2.0 Copyright 2026 SZL Holdings
+SZLHOLDINGS/szl-frontier-sft-mix-v4 @ 33836e6f7bb89d0ec5c9e41f3ddf69d586ac5b28 (public); data/sft_train.jsonl + data/eval_repo.jsonl
+Qwen/Qwen3.5-9B commit c202236235762e1c871ad0ccb60c8ee5ba337b9a
+SZLHOLDINGS/salad-frontier-9b-champion-r20shrink25-lora @ 80e4112b22ed16a8afa780aa80111cfc85b523ba (public)
+
+--- szl-mesh main HEAD seat-side 18:0xZ (github_app.list_commits) ---
+84b1455cbbf1b4c1191b99a490adff6381d877b9 ops55-v45s: watcher restarted pid 428140 after silent death, gate RED sibling r62 eval 413406, r30b ARMED, spend $0 (2026-12-13)
+7e8a02f9c678aa3f08e69e1e2f572e1a34a40707 ops55-v44s: ...
+ba18091b71d4687908cfdd2eb4665bce580bdfab ops55-v43s: ...
+9ca777518ffa865161674bb57ecd94faa125aad7 ops55-v42s: ...
+1b417e494880fbe70eb8b96c7e23711b71839c8d ops55-v41s: Kimi V41S FIRE_ARMED_OK, r30b manifest armed on brev ...
+
+--- device outage ~18:04-18:10Z ---
+dc list_devices: betterwithage Status: Online, "Last seen: 14m ago" (17:54Z heartbeat), later: "No Desktop Commander device is currently online."
+pending calls dropped with ToolError; nothing further reachable on device/brev box from this seat.
