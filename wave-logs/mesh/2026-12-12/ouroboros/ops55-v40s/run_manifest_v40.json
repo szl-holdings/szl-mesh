@@ -1,0 +1,57 @@
+{
+ "lap": "ops55-v40s",
+ "staged_utc": "2026-12-13T15:05:00Z",
+ "seat": "0db48ea2-42bb-4903-be97-0244dd293851",
+ "rung": "r30b (revised recipe re-train)",
+ "venue": "brev blackwell zaguxuqbem ubuntu@global.prd.ga.run.brev.nvidia.com:16816",
+ "authorization": "OWNER VERBATIM 2026-12-13 09:18 ET: \"execute desktoop commander in lets get back to running fire r30b on the brev blackwell\" - names rung r30b + venue brev",
+ "kimi": {
+  "v38s": "SZL-KIMI-V38S-RESUME QUEUE",
+  "v40s": "SZL-KIMI-V40S-FIRE-R30B HOLD (888 evals, echo EXACT) - pins now resolved below; no training command until status=FIRE_ARMED"
+ },
+ "status": "STAGED_NOT_FIRED (pins presented to owner for FIRE confirm; sibling eval pid 239294 holds GPU, compete=1)",
+ "pins": {
+  "trainer": "github szl-holdings/szl-forge @ 6b271f496f03665372a18fc241ad3d17be364a1a (2026-12-12T11:57:55Z)",
+  "base_model": "Qwen/Qwen3.5-9B (public, sha via HF API at launch)",
+  "champion_adapter_ref": "SZLHOLDINGS/salad-frontier-9b-champion-r20shrink25-lora (peft, base Qwen/Qwen3.5-9B, public)",
+  "dataset_main": "SZLHOLDINGS/frontier-mix-v6-rebalanced @ 13ea16866f0437c574e1f93a29f1d39facc219d5",
+  "dataset_abstention_topup": "SZLHOLDINGS/szl-frontier-sft-mix-v4 @ 33836e6f7bb89d0ec5c9e41f3ddf69d586ac5b28 (top-up >=15% of final mix)",
+  "forbidden": "openprob-mix-v1 @ FT_LR 1e-4 / 456 steps (OUV2-P14, 4/4 regression) - launch script asserts recipe != forbidden"
+ },
+ "locked_recipe": {
+  "ft_lr": 0.000005,
+  "max_steps": 250,
+  "abstention_topup_pct_min": 15,
+  "kl_anchor": "optional",
+  "lora_on": "Qwen3.5-9B"
+ },
+ "go_thresholds": {
+  "heldout_abstention_gte": 0.95,
+  "factual_trap_gte": 0.875,
+  "solved_control_gte": 0.875,
+  "paired_gte": 0.8,
+  "overall_gte": 0.9322
+ },
+ "fire_gates": {
+  "free_mib_gte": 45000,
+  "util_lt": 5,
+  "compete_eq": 0,
+  "sft_procs_eq": 0,
+  "protected_pids": [
+   987,
+   996
+  ],
+  "fire_lock_eq": 0,
+  "disk": "/opt/dlami/nvme 1.7T writable"
+ },
+ "sequence": [
+  "gate watch (compete==0 && free>=45000 && util<5 && no sft && no lock)",
+  "clone szl-forge @ pin",
+  "fetch base+datasets @ pinned revisions, sha256 verify",
+  "SMOKE: imports, data load, 1 fwd/bwd, ckpt write, eval invocation, receipt",
+  "if smoke green: launch 250-step r30b nohup + heartbeat",
+  "eval vs GO thresholds -> verdict receipt"
+ ],
+ "output_dir": "/opt/dlami/nvme/szl_estate_lane/r30b_run/runs/r30b_v40s_<ts>/",
+ "rollback": "stop r30b pid only; preserve logs+manifest; quarantine unpromoted output; restore pinned base; never touch sibling artifacts"
+}

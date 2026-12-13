@@ -1,0 +1,13 @@
+head b1c6c5ef4ffed2d3d51cf024870cf9cf6bcb6507
+base_tree 9fb70290860601c6e3296c73be34920ef5cc585e
+blob ops55_v40s_addendum.md exact=True ad64791ec31b
+blob kimi_v40.json exact=True 06d4d2fd558b
+blob boxenv_v40.txt exact=True 777b824aacf0
+blob recon_v40.txt exact=True 969e9bd3eab7
+blob recon3_brev.txt exact=True d077575fe71a
+blob recon4_brev.txt exact=True d1dbf5aa3405
+blob recon5_foreverhome.txt exact=True 091858903901
+blob run_manifest_v40.json exact=True 7d142b9ac1a4
+blob launch_r30b_v40.sh exact=True 333ec29c5063
+blob gate_watch_v40.sh exact=True 102329fa5f73
+blob ops55_v40s_pack.py exact=True fffd5329b451

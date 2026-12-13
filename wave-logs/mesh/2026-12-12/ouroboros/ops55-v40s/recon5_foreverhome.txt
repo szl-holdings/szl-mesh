@@ -1,0 +1,28 @@
+﻿-rw-rw-r--  1 stephen stephen    1466 Dec  6 23:27 stage_mhd64.log
+-rw-rw-r--  1 stephen stephen       0 Dec  7 23:46 status_probe_p26.out
+-rw-rw-r--  1 stephen stephen   86093 Dec 13 14:40 supervisor_lap146.log
+-rw-rw-r--  1 stephen stephen     295 Dec  6 11:54 TRAINING_DONE_READY2.stale_pre_r30c_20261206T1154_lap132
+-rw-rw-r--  1 stephen stephen      99 Dec 12 22:20 v4as_lap160.log
+-rw-rw-r--  1 stephen stephen     815 Dec  6 23:49 verify_well_load.log
+-rw-rw-r--  1 stephen stephen 7833736 Dec 13 14:44 vllm_blackwell_11434.log
+-rw-rw-r--  1 stephen stephen 7565748 Dec 13 14:44 vllm_khipu_11437.log
+-rw-rw-r--  1 stephen stephen       0 Dec  7 02:39 VRAM_FLOOR_BREACH_FLAG
+-rw-rw-r--  1 stephen stephen   71915 Dec  7 14:17 vram_guard.log
+-rw-rw-r--  1 stephen stephen    1522 Dec  6 23:57 walrus_smoke.log
+-rw-rw-r--  1 stephen stephen     158 Dec  6 15:36 webops21_clear_refresh.log
+ssh : bash: line 1: ready: command not found
+At C:\SZL\ops55_v40s\recon5.ps1:1 char:6
++ $o = ssh -o BatchMode=yes -i C:\Users\steph\.ssh\fh_vibe_stephen step ...
++      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (bash: line 1: ready: command not found:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+---WATCHLOG---
+2026-12-06T05:25:30Z watch2 start (waits for real SFT training, not validate-rows)
+2026-12-06T05:29:30Z training finished free=66810 util=0
+2026-12-06T05:29:30Z TRAINING_DONE_READY
+---FLAGS---
+ls: cannot access '/home/stephen/szl_sims/logs/TRAINING_DONE_READY': No such file or directory
+---PROCS---
+2
+43807 MiB, 0 %

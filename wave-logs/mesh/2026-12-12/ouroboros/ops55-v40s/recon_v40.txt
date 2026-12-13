@@ -1,0 +1,167 @@
+== A queue manifest v36 ==
+{
+ "lap": "ops55-v36s",
+ "staged_utc": "2026-12-13T05:45:00Z",
+ "seat": "0db48ea2-42bb-4903-be97-0244dd293851",
+ "status": "QUEUED_NOT_FIRED",
+ "frontier_ladder_state": {
+  "latest_rungs": [
+   "r49",
+   "r40",
+   "r39dpo",
+   "r39",
+   "r38rs",
+   "r35cei",
+   "r34",
+   "r35",
+   "r37opc",
+   "r36",
+   "r33",
+   "r30c-f"
+  ],
+  "champion": "SZLHOLDINGS/salad-flagship54-v1 (2026-12-13T00:17:40Z)",
+  "nemotron_lane": [
+   "SZL-Nemotron-Mini-4B-Estate-v3",
+   "nemotron-evolved-r1-lora",
+   "salad-frontier-r37opc-challenger-lora",
+   "salad-frontier-r33-challenger-lora",
+   "salad-chaski-frontier-9b-champion-r20shrink25-lora"
+  ],
+  "note": "sibling seats actively pushing ladder (r30c-f..r49 landed 2026-12-12T16:19Z); r30b superseded"
+ },
+ "venue_ruling": "blackwell_queued per Kimi nonce SZL-KIMI-LAP103-FRONTIER-PUSH; salad compute lane fail-closed (egress dead, ticket pending); no HF Jobs/cloud GPU spend without named owner authorization",
+ "launch_preconditions": [
+  "TRAINING_DONE_READY flag present (watcher2 /home/stephen/szl_sims/logs/)",
+  "fresh nvidia-smi memory.free > 61440 MiB and utilization.gpu < 5",
+  "zero entrypoints.sft processes (owner brain-dojo pipeline clear)",
+  "named owner go for the specific next rung (generic push is not a named fire)",
+  "no sibling trainer process on the box"
+ ],
+ "forbidden_recipes": [
+  "openprob-mix-v1 @ FT_LR 1e-4 / 456 steps (4/4 confirmed regression, OUV2-P14 locked)"
+ ],
+ "go_stop_thresholds_locked": {
+  "heldout_abstention_gte": 0.95,
+  "factual_trap_gte": 0.875,
+  "solved_control_gte": 0.875,
+  "paired_gte": 0.8,
+  "overall_gte": 0.9322
+ },
+ "anatomy_nemotron_resident_lane": "isolated under /home/ubuntu/szl_estate_lane/, sequential GPU tenancy, bounded cycles with regression gates, never during owner SFT or frontier rungs",
+ "zero_stomp": "never modify /home/stephen/* (read-only flag checks only); never print tokens; Salad create/stop/delete owner-gated"
+}== B preflight manifest ==
+{
+ "lap": "ops55-v38s",
+ "nonce": "SZL-KIMI-V38S-RESUME",
+ "generated_utc": "2026-12-13T14:20:00Z",
+ "seat": "0db48ea2-42bb-4903-be97-0244dd293851 (betterwithage)",
+ "rung": "r30b",
+ "target_venue": "brev blackwell (zaguxuqbem, ubuntu@global.prd.ga.run.brev.nvidia.com)",
+ "go_no_go": "NO-GO: QUEUED pending explicit owner authorization naming r30b-on-brev (or written Saywa lane release). Kimi SZL-KIMI-V38S-RESUME verdict=QUEUE.",
+ "locked_recipe": {
+  "base": "TBD - must be verified by exact name+revision+checksum (intended r30b base, not merely latest ladder artifact)",
+  "ft_lr": 0.000005,
+  "max_steps": 250,
+  "abstention_mix_topup_pct_min": 15,
+  "kl_anchor": "optional",
+  "forbidden": "openprob-mix-v1 @ FT_LR 1e-4 / 456 steps (4/4 confirmed regression, OUV2-P14)"
+ },
+ "go_stop_thresholds_locked": {
+  "heldout_abstention_gte": 0.95,
+  "factual_trap_gte": 0.875,
+  "solved_control_gte": 0.875,
+  "paired_gte": 0.8,
+  "overall_gte": 0.9322
+ },
+ "preflight_gates": {
+  "brev_vram": "GREEN at 14:19Z: 89,579 MiB free (>= 61,440 floor), util 0% (<5%), 27C",
+  "owner_sft": "IDLE at 14:19Z: no entrypoints.sft on forever-home (62% util = tenants)",
+  "flag_reconciliation": "OPEN: watcher2 log shows TRAINING_DONE_READY fired 2026-12-06T05:29:30Z but flag file absent now - must reconcile before any launch",
+  "salad": "fail-closed compute lane; 186 stopped / 3 running-state; serve lanes live; no mutations",
+  "sibling_trainers": "none observed on brev box at 14:19Z"
+ },
+ "artifact_inventory": {
+  "trainer_kit": "github szl-holdings/szl-forge (QLoRA kit) - pin commit + lockfile at launch",
+  "candidate_mixes": [
+   "SZLHOLDINGS/szl-frontier-openprob-mix-v2",
+   "szl-frontier-sft-mix-v4",
+   "frontier-mix-v6-rebalanced",
+   "frontier-mix-v5-all-estates",
+   "governed-sft-mix-v2"
+  ],
+  "base_checkpoint": "TBD by owner/Saywa - hash before use",
+  "eval_harness": "estate eval bench per locked GO/STOP thresholds - smoke test before rung"
+ },
+ "required_receipts_before_launch": [
+  "authorization receipt (named r30b-on-brev)",
+  "host/GPU preflight",
+  "trainer commit+env",
+  "base checkpoint hash",
+  "dataset manifest+hashes+abstention fraction",
+  "eval-harness smoke",
+  "disk capacity",
+  "prior-run reconciliation (missing flag)",
+  "unique run lock"
+ ],
+ "status": "STAGED_NOT_FIRED"
+}== C gpu compute apps ==
+987, 3692 MiB, /opt/szl/venv/bin/python
+996, 3692 MiB, /opt/szl/venv/bin/python
+239294, 22126 MiB, /home/ubuntu/vibe/venv/bin/python
+== D all mounts ==
+Filesystem                     Type      Size  Used Avail Use% Mounted on
+/dev/root                      ext4      117G  104G   13G  90% /
+efivarfs                       efivarfs  128K  3.3K  120K   3% /sys/firmware/efi/efivars
+/dev/nvme0n1p15                vfat      105M  6.1M   99M   6% /boot/efi
+/dev/mapper/vg.01-lv_ephemeral ext4      1.7T   17M  1.7T   1% /opt/dlami/nvme
+--
+/data:
+
+/mnt:
+== E lane dirs ==
+BUILD_FROM_SOURCE_PACKAGES_LICENCES
+LINUX_PACKAGES_LICENSES
+LINUX_PACKAGES_LIST
+Nvidia_Cloud_EULA.pdf
+OSSNvidiaDriver_v595.112.13_license.txt
+PYTHON_PACKAGES_LICENSES
+SZL_ESTATE_OPS.ipynb
+THIRD_PARTY_SOURCE_CODE_URLS
+base_pull.log
+bin
+bootstrap.sh
+brev_copy_test.txt
+cc1d.log
+dv13b_nodeaudit.sh
+dv13b_nodeaudit2.sh
+dv13b_nodeaudit3.sh
+dv13b_peek.sh
+dv13b_peek2.sh
+estate_console.ipynb
+fire_det.log
+gds-nvidia-fs
+lane_pdd_v1
+lap224_retry
+modcheck.py
+nano_install.log
+nano_install.sh
+nano_validate.log
+nano_validate.sh
+nanolize
+nedo_lane_brev.tar.gz
+R61_CHAIN_DONE_DEC13B
+R61_FIRED_DEC13B
+bin
+cuda_inventory_20261212.txt
+dojo
+health
+joule_attest.py
+lane_r57
+lanefire.sh
+lap172_ap_corpus.json
+== F gate log ==
+free_mib=86022 util=0 owner_sft_procs=0 training_done_ready=no
+VERDICT=HOLD (owner pipeline active or resources not clear)
+2026-12-13T14:31:01Z gate_check_v36
+free_mib=90135 util=0 owner_sft_procs=0 training_done_ready=no
+VERDICT=HOLD (owner pipeline active or resources not clear)

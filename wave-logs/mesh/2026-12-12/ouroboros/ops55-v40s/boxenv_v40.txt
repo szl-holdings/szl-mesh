@@ -1,0 +1,35 @@
+== v40s env recon 2026-12-13T14:38:22Z ==
+97887 MiB, 29255 MiB, 67997 MiB, 49 %, 37
+/dev/root       117G  104G   13G  90% /
+/dev/root       117G  104G   13G  90% /
+               total        used        free      shared  buff/cache   available
+Mem:             249           7         192           0          49         240
+-- internet --
+HTTP/2 200 
+HTTP/2 200 
+-- python/torch --
+/usr/local/bin/python3
+ModuleNotFoundError: No module named 'torch'
+activate
+activate.bat
+activate.csh
+activate.fish
+activate.nu
+SyntaxError: '(' was never closed
+-- lane --
+/home/ubuntu/szl_estate_lane/:
+total 24
+drwxrwxr-x  3 ubuntu ubuntu 4096 Dec 13 14:21 .
+drwxrwxr-x 36 ubuntu ubuntu 4096 Dec 13 14:33 ..
+-rwxrwxr-x  1 ubuntu ubuntu 1938 Dec 13 00:29 frontier_queue_manifest_v36.json
+-rw-rw-r--  1 ubuntu ubuntu  638 Dec 13 14:31 gate_check_v36.log
+-rwxrwxr-x  1 ubuntu ubuntu  790 Dec 13 00:29 gate_check_v36.sh
+drwxrwxr-x  2 ubuntu ubuntu 4096 Dec 13 14:21 r30b_preflight
+
+/home/ubuntu/szl_estate_lane/r30b_preflight/:
+total 12
+drwxrwxr-x 2 ubuntu ubuntu 4096 Dec 13 14:21 .
+drwxrwxr-x 3 ubuntu ubuntu 4096 Dec 13 14:21 ..
+-rwxrwxr-x 1 ubuntu ubuntu 2312 Dec 13 14:21 r30b_preflight_manifest.json
+0
+ENV_DONE 2026-12-13T14:38:28Z

@@ -1,0 +1,20 @@
+== G sibling pid 239294 ==
+    PID    PPID USER         ELAPSED COMMAND
+ 239294  239291 ubuntu         09:36 /home/ubuntu/vibe/venv/bin/python szl_sims/lane_r57/eval_gate_v3_r58_prompt.py --execute --candidate szl_sims/dojo/runs/r56_20261212T025902Z/lora_candidate --out szl_sims/lane_r57/r58
+--
+ubuntu    239294 78.7  0.8 51816892 2188244 ?    Rl   14:33   7:33 /home/ubuntu/vibe/venv/bin/python szl_sims/lane_r57/eval_gate_v3_r58_prompt.py --execute --candidate szl_sims/dojo/runs/r56_20261212T
+== H nvme writable ==
+NVME_WRITABLE
+/dev/mapper/vg.01-lv_ephemeral  1.7T   17M  1.7T   1% /opt/dlami/nvme
+== I lane dirs detail ==
+ops62_dbg3.py
+ops62_dbg4.py
+pdd_corpus_final.json
+pdd_probe.py
+pdd_probe_brev.py
+pdd_probe_live.log
+pdd_probe_live2.log
+pdd_probe_live3.log
+pdd_probe_live4.log
+pdd_probe_live5.log
+venv
