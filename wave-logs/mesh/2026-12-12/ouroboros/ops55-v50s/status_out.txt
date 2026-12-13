@@ -1,0 +1,21 @@
+STATUS 2026-12-13T21:22:55Z
+== train pid ==
+== train tail ==
+== rung_ckpt ==
+NO_RUNG_RECEIPT
+== watcher ==
+    PID     ELAPSED
+2026-12-13T20:38:37Z sha_ok=1 status=FIRE_ARMED free=40763 util=100 compete=1 sft=0 -> RED free_40763
+2026-12-13T20:39:38Z sha_ok=1 status=FIRE_ARMED free=40761 util=100 compete=1 sft=0 -> RED free_40761
+2026-12-13T20:40:38Z sha_ok=1 status=FIRE_ARMED free=68494 util=100 compete=1 sft=0 -> RED util_100
+== manifest ==
+ "status": "FIRE_ARMED",
+34719f1a28f695079b27b0b806b4ceef2d18d219c9f23be3d80de663c82ac656
+== FIRE_LOCK ==
+NO_LOCK
+== gpu ==
+29185 MiB, 97887 MiB, 100 %
+== runs ==
+== procs ==
+ls: cannot access '/home/ubuntu/szl_estate_lane/r30b_run/runs': No such file or directory
+/tmp/status_v50.sh: line 19: STATUS_DONE: command not found

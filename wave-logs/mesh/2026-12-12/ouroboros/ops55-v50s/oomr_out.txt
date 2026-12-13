@@ -1,0 +1,44 @@
+OOMR 2026-12-13T21:25:04Z
+== pid 212 ==
+
+lrwxrwxrwx 1 root root 0 Dec 13 20:30 /proc/212/cwd
+lrwxrwxrwx 1 root root 0 Dec 13 20:30 /proc/212/exe
+    PID    PPID     ELAPSED CMD
+    212       2    10:17:52 [oom_reaper]
+== oom_reaper files ==
+total 88
+drwxr-xr-x 12 ubuntu ubuntu 4096 Dec 13 20:14 .
+drwxr-xr-x 12 root   root   4096 Dec 12 18:24 ..
+drwxrwxr-x  2 ubuntu ubuntu 4096 Dec 13 20:14 __pycache__
+-rw-------  1 ubuntu ubuntu   49 Dec 12 18:37 api_key
+drwxrwxr-x  2 ubuntu ubuntu 4096 Dec 13 20:14 bin
+drwxrwxr-x  2 ubuntu ubuntu 4096 Dec 13 16:39 brain_dojo
+drwxrwxr-x  2 ubuntu ubuntu 4096 Dec 12 19:38 env
+drwxr-xr-x  4 ubuntu ubuntu 4096 Dec 12 19:45 hf_cache
+drwxr-xr-x  2 ubuntu ubuntu 4096 Dec 13 16:23 logs
+drwxr-xr-x  4 ubuntu ubuntu 4096 Dec 12 18:39 models
+drwxrwxr-x  2 ubuntu ubuntu 4096 Dec 12 18:41 receipts
+-rw-rw-r--  1 ubuntu ubuntu 5434 Dec 12 18:27 serve_receipts.py
+-rwxrwxr-x  1 ubuntu ubuntu 1208 Dec 12 18:25 serve_up.sh
+-rw-rw-r--  1 ubuntu ubuntu 1085 Dec 12 18:29 smoke.py
+-rwxrwxr-x  1 ubuntu ubuntu 4181 Dec 13 20:14 szl_hf_router.py
+-rw-rw-r--  1 ubuntu ubuntu 6866 Dec 12 18:39 szl_surface.py
+drwxr-xr-x  2 ubuntu ubuntu 4096 Dec 12 18:24 tmp
+-rwxrwxr-x  1 ubuntu ubuntu  491 Dec 12 18:39 up_surface.sh
+drwxrwxr-x  5 ubuntu ubuntu 4096 Dec 12 18:24 venv
+== reaper config/log ==
+212 oom_reaper
+== reaper log tail ==
+== syslog ==
+== kills around 20:41 ==
+Dec 13 20:41:56 brev-zaguxuqbem systemd[1]: szl-khipu-serve.service: Failed with result 'exit-code'.
+Dec 13 20:41:56 brev-zaguxuqbem systemd[1]: Failed to start SZL Khipu-1.5B governed serve (receipt chain, port 8082).
+Dec 13 20:41:56 brev-zaguxuqbem systemd[1]: session-11116.scope: Deactivated successfully.
+Dec 13 21:20:40 brev-zaguxuqbem systemd[1]: session-11848.scope: Deactivated successfully.
+Dec 13 21:20:41 brev-zaguxuqbem systemd[1]: szl-khipu-serve.service: Scheduled restart job, restart counter is at 830.
+Dec 13 21:20:41 brev-zaguxuqbem systemd[1]: Stopped SZL Khipu-1.5B governed serve (receipt chain, port 8082).
+Dec 13 21:20:41 brev-zaguxuqbem systemd[1]: Starting SZL Khipu-1.5B governed serve (receipt chain, port 8082)...
+Dec 13 21:20:41 brev-zaguxuqbem systemd[1]: szl-khipu-serve.service: Control process exited, code=exited, status=1/FAILURE
+Dec 13 21:20:41 brev-zaguxuqbem systemd[1]: szl-khipu-serve.service: Failed with result 'exit-code'.
+Dec 13 21:20:41 brev-zaguxuqbem systemd[1]: Failed to start SZL Khipu-1.5B governed serve (receipt chain, port 8082).
+/tmp/oomr_v50.sh: line 10: OOMR_DONE: command not found

@@ -1,0 +1,44 @@
+FIN 2026-12-13T21:24:08Z
+== finish_v46.log ==
+2026-12-13T20:29:45Z FINISHER_START
+2026-12-13T20:29:45Z WATCHING train_pid=668270
+2026-12-13T20:41:00Z TRAIN_EXITED
+2026-12-13T20:41:00Z CKPT_FILES 0
+2026-12-13T20:41:00Z FINISHER_ABORT empty_rung_ckpt
+== launch_v46.log tail 30 ==
+== any r30b launcher/watcher alive ==
+NONE_ALIVE
+== rung_ckpt contents ==
+total 8
+drwxrwxr-x 2 ubuntu ubuntu 4096 Dec 13 20:23 .
+drwxrwxr-x 8 ubuntu ubuntu 4096 Dec 13 20:29 ..
+== who has gpu now ==
+PID 987:
+/opt/szl/venv/bin/python /opt/szl/szl_surface.py 
+
+PID 996:
+/opt/szl/venv/bin/python /opt/szl/szl_surface.py 
+
+PID 698908:
+/opt/szl/venv/bin/python /home/ubuntu/r62/eval_gate_v6.py --execute --candidate /home/ubuntu/r62/runs/r62_full_20261213T155806Z/final --incumbent /home/ubuntu/s
+
+PID 735164:
+/opt/szl/venv/bin/python train_nedo_v2_tel.py --pool pool_dryrun --steps 20000 --schedule-steps 500000 --seed 88013 --base-config /home/ubuntu/szl_nedo/nedo/con
+
+PID 749380:
+/usr/local/lib/ollama/llama-server --model /usr/share/ollama/.ollama/models/blobs/sha256-72253d82d21c546587139dfd12597d491c25a13c6540d2ce18ca1581967338c5 --port
+
+== recent lane log mtimes ==
+total 72
+drwxrwxr-x  5 ubuntu ubuntu  4096 Dec 13 20:29 .
+-rw-rw-r--  1 ubuntu ubuntu     0 Dec 13 20:29 finisher_v46.nohup
+drwxrwxr-x  2 ubuntu ubuntu  4096 Dec 13 20:29 __pycache__
+-rw-rw-r--  1 ubuntu ubuntu  2657 Dec 13 20:29 finisher_v46.py
+drwxrwxr-x 20 ubuntu ubuntu  4096 Dec 13 20:22 runs
+lrwxrwxrwx  1 ubuntu ubuntu    59 Dec 13 19:49 hf_shared -> /opt/dlami/nvme/szl_estate_lane/r30b_run/runs/stage_v46c/hf
+-rwxrwxr-x  1 ubuntu ubuntu  1305 Dec 13 18:49 v2_queue.sh
+-rw-rw-r--  1 ubuntu ubuntu 10783 Dec 13 17:51 venv_install_v46.log
+drwxrwxr-x  6 ubuntu ubuntu  4096 Dec 13 17:50 venv46
+-rw-rw-r--  1 ubuntu ubuntu  8076 Dec 13 17:20 train_r30b_t1.py
+-rw-rw-r--  1 ubuntu ubuntu  4890 Dec 13 16:50 train_receipt_fire1.json
+/tmp/fin_v50.sh: line 11: FIN_DONE: command not found
