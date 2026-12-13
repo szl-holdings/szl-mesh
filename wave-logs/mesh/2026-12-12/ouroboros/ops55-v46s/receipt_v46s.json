@@ -1,0 +1,16 @@
+{
+ "lap": "ops55-v46s",
+ "utc": "2026-12-13T18:10:00Z",
+ "seat": "0db48ea2-42bb-4903-be97-0244dd293851",
+ "summary": "r30b-on-brev contract-compliant restage: forge launch_contract wave-config + operator admission built and GREEN on brev (contract_wave_ok=true, contract_smoke_ok=true), isolated smoke via train_wave.py rc=0 3/3 steps loss 2.42, manifest DISARMED to STAGED_NOT_FIRED (digest a44d4b3fac28eee6914013ff6b05a5daefd53596ad0cf82d58f22e6575214c61), Kimi V46S HOLD (763 evals) addressed guard-by-guard, Kimi V46S2-ARM fired, DC device agent went offline ~18:04Z so r30b NOT fired. Receipts pushed seat-side via github_app.push_files (device channel down); blob SHAs verified EXACT by seat readback in push.log (final commit).",
+ "files": [
+  {"path": "wave-logs/mesh/2026-12-12/ouroboros/ops55-v46s/addendum_v46s.md", "bytes": 5395, "expected_sha": "1efc8f34a3c3145d33428f4efc95b8ac05fa4f34"},
+  {"path": "wave-logs/mesh/2026-12-12/ouroboros/ops55-v46s/kimi_v46_summary.json", "bytes": 4182, "expected_sha": "1996c05c15d06fdf77ac8605099be7cd68e9e1c4"},
+  {"path": "wave-logs/mesh/2026-12-12/ouroboros/ops55-v46s/evidence_v46s.txt", "bytes": 5572, "expected_sha": "e703ba895c3b1f196abb55110da58422d5fbd0d6"},
+  {"path": "wave-logs/mesh/2026-12-12/ouroboros/ops55-v46s/receipt_v46s.json", "bytes": 1535, "expected_sha": "2d4d804db128f4ddef49a64c33bdb0faf0822475"}
+ ],
+ "mesh_head_before": "84b1455cbbf1b4c1191b99a490adff6381d877b9",
+ "commit_chain": ["f53187937122dd7502e1796f6cb2f29b40f6fc79 (addendum)", "b053427dd22b7e3b902b8b1309d1cd67ef6d7c1d (kimi summary)", "256c7ab1ec3f71933ebe550a1eff6bb77c9e69b0 (evidence)", "THIS COMMIT (receipt_v46s.json)", "NEXT COMMIT (push.log with EXACT readback)"],
+ "spend_usd": 0,
+ "fire_status": "NOT_FIRED (held: Kimi V46S2 unread + device offline; manifest disarmed; watcher RED-by-status)"
+}
