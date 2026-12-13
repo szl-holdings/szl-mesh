@@ -1,0 +1,8 @@
+push.log - OPS55-V49S receipts push 2026-12-13T20:34:56.941Z
+mesh_head_before = 8f25c7ad17d82ee40936111fd050f94a682bff46
+commit[0] = d62d694c847f506e6e359ee97525892337226269 (ops55-v49s)
+commit[1] = fd91af5e3e096b3a9e9810311a9c39cb56f96274 (ops55-v49s)
+commit[2] = 688afb583b03577f680ddb0ad8c93269b05f9bb7 (ops55-v49s)
+commit[3] = 84a42b2e795af1e029bec0df42e0cdefd6ab9b11 (ops55-v49s)
+push.log blob sha = <PUSHLOG_BLOB> (placeholder literal; as-pushed blob sha recorded in ledger)
+readback method = per-file get_file_contents content -> sha1(blob <len>\0 content) compared to dir-listing blob sha
