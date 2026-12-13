@@ -1,0 +1,9 @@
+== v39s 2026-12-13T14:30:53Z ==
+97887 MiB, 7118 MiB, 90135 MiB, 0 %, 26
+987, 3552 MiB
+996, 3552 MiB
+1
+r30b_preflight_manifest.json
+free_mib=90135 util=0 owner_sft_procs=0 training_done_ready=no
+VERDICT=HOLD (owner pipeline active or resources not clear)
+BOXES_DONE 2026-12-13T14:30:57Z

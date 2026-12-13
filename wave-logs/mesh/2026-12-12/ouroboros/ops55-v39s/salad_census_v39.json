@@ -1,0 +1,27 @@
+﻿{
+    "token_present":  true,
+    "groups_total":  189,
+    "state_counts":  [
+                         {
+                             "state":  "stopped",
+                             "n":  186
+                         },
+                         {
+                             "state":  "running",
+                             "n":  3
+                         }
+                     ],
+    "serve_live":  [
+                       {
+                           "replicas":  1,
+                           "name":  "SZL serve Ternary Bonsai 2 27B PQ2 0 mouth v2"
+                       },
+                       {
+                           "replicas":  1,
+                           "name":  "szl-serve-flagship54-v2-v1"
+                       }
+                   ],
+    "errors":  [
+
+               ]
+}
