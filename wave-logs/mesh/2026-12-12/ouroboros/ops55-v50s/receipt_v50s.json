@@ -1,0 +1,46 @@
+{
+ "lap": "OPS55-V50S",
+ "utc": "2026-12-13T21:32:46.475Z",
+ "order": "desktop commander get it all operational now; kimi pro manual labor, Vibe orchestrates, clean up (~2026-12-13T21:20Z); standing named auth r30b/brev 2026-12-13 09:18 ET",
+ "kimi": {
+  "nonce": "SZL-KIMI-V50S-OPS",
+  "verdict": "FIRE",
+  "evals": 1339,
+  "utc": "2026-12-13T21:26:13Z",
+  "nonce_ack": "EXACT"
+ },
+ "crash": {
+  "run": "r30b_v46s_20261213T202224Z",
+  "train_pid": 668270,
+  "died": "2026-12-13T20:41:00Z",
+  "at": "97/250",
+  "rung_ckpt": "EMPTY",
+  "cause_hypothesis": "session-scope teardown (session-11116.scope 20:41:56Z) killed bare nohup rung; setsid survives (detach test)",
+  "watcher_pid_428140": "dead"
+ },
+ "launcher_v4": {
+  "md5": "e9e863cd248db195f7c826807fbc7104",
+  "sha256": "3c8785a885059d0939cc742787c31e2bf953bab5f7df331ec13f8ad28f45b88d",
+  "base_v3_md5": "9b3ca9f7e30c350b8878f895ea87ef02",
+  "change": "setsid-detached rung wrapper + 60s heartbeat + train_exit.txt"
+ },
+ "watcher": {
+  "restored_pid": 759290,
+  "script_md5": "8bb24c457f883c5f1199d448d38c98c8",
+  "status": "ticking 60s RED util/compete, sha_ok=1"
+ },
+ "digest_armed": "34719f1a28f695079b27b0b806b4ceef2d18d219c9f23be3d80de663c82ac656",
+ "quarantined_foreign": {
+  "finisher_v46_py_sha256": "e23c457e881ad46ec611f73201f4434497e7bc8bddf445d4679627a4cfc74a34",
+  "rung_runner_sh_sha256": "b94d0cbf956c37164934a771ad890ffe5996cb5e46d05454bf0022f6c3136d37",
+  "foreign_launcher_md5": "c035e1baedce875595cd12c414010cd9 (line 66 rung_runner swap, preserved .bak-v4)"
+ },
+ "cleanup": "6 aborted run dirs + failed T202224Z quarantined-rename under runs/.quarantined_*; detach-test leftovers killed; seat temps removed",
+ "gates_now": "RED (util 100%, compete pids 698908/735164/761539, protected 987/996) - waiting, no preempt",
+ "mesh_head_before": "16421fc65c20465fda4bacbfe8d60e7bb625c50a",
+ "spend_usd": 0,
+ "secrets": "none printed",
+ "owner_gated": "not touched",
+ "sibling_lanes": "untouched",
+ "next": "V51S: await watcher FIRING -> v4 run; 250/250 + rung_ckpt + train_exit.txt -> GO eval vs 0.95/0.875/0.875/0.80/0.9322; receipts ops55-v51s + ledger"
+}

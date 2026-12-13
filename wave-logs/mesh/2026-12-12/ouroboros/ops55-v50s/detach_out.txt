@@ -1,0 +1,17 @@
+DETACH_TEST 2026-12-13T21:28:23Z
+== tools ==
+/usr/bin/systemd-run
+/usr/bin/sudo
+/usr/bin/loginctl
+SUDO_N_OK
+cat: /tmp/detach_T: No such file or directory
+AFTER_DROP 2026-12-13T21:28:37Z
+baseline:     PID STAT CMD
+ 756954 Ss   sleep 240
+scope MainPID=
+SCOPE_PROC_DEAD
+756954 sleep 240
+756955 sudo -n systemd-run --scope --unit=szl-detach-1797197303 bash -c sleep 240
+756956 sleep 240
+757252 bash -c T=$(cat /tmp/detach_T); echo "AFTER_DROP $(date -u +%FT%TZ)"; echo "baseline: $(ps -o pid,stat,cmd -p $(cat /tmp/detach_baseline.pid) 2>/dev/null || echo DEAD)"; MP=$(systemctl show -p MainPID --value szl-detach-$T.scope 2>/dev/null); echo "scope MainPID=$MP"; ps -o pid,stat,cmd -p $MP 2>/dev/null || echo SCOPE_PROC_DEAD; pgrep -af "sleep 240" || echo NO_SLEEP_PROCS
+DRIVER_DONE

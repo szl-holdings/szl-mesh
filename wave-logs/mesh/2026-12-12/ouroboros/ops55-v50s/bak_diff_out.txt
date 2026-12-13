@@ -1,0 +1,13 @@
+DIFF_RC=1
+66c66
+<   nohup $PY training/train_wave.py --config "$RUN/wave_r30b.json" > "$RUN/train_r30b.log" 2>&1 < /dev/null &
+---
+>   nohup bash "$LANE/rung_runner.sh" "$RUN" "$PY" training/train_wave.py --config "$RUN/wave_r30b.json" < /dev/null &
+9b3ca9f7e30c350b8878f895ea87ef02  /tmp/v3_ref.sh
+finisher_v46.cpython-311.pyc
+finisher_v46.nohup
+finisher_v46.py.CTO-R30B-V46-ADJUDICATE
+finisher_v46.py.CTO.sha256
+2026-12-13T21:29:58Z sha_ok=1 status=FIRE_ARMED free=52979 util=100 compete=1 sft=0 -> RED util_100
+2026-12-13T21:30:01Z sha_ok=1 status=FIRE_ARMED free=52979 util=100 compete=1 sft=0 -> RED util_100
+2026-12-13T21:30:58Z sha_ok=1 status=FIRE_ARMED free=68284 util=99 compete=1 sft=0 -> RED util_99
