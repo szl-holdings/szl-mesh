@@ -1,0 +1,31 @@
+{
+  "lap": "OPS55-V48S",
+  "date": "2026-12-13",
+  "window_utc": "18:49:00Z-18:54:00Z",
+  "orders_verbatim": ["execute use desktop commnader and push the frontier and make us do things no one has dreamd of i want full cutting edge wiring jsut doo aread test"],
+  "scope": "READ-ONLY test lap per governing clause 'just do a read test'; generic 'push the frontier' is not a named rung+venue authorization",
+  "rail": "dc_e8b5.list_devices 18:49Z: betterwithage 0db48ea2-42bb-4903-be97-0244dd293851 ONLINE (last seen 2m)",
+  "verdict": "READ_TEST_GREEN",
+  "device_reads": {
+    "kimi_v46.json": "nonce SZL-KIMI-V46S-R30B-CONTRACT, HOLD, eval_count 763 (matches mesh copy)",
+    "kimi_v46b.json": "ABSENT (ENOENT) - V46S2 consult result never persisted; fresh pre-fire consult still required"
+  },
+  "box_recon_readonly": {
+    "watcher": "pid 428140 gate_watch_v41.sh alive, 60s ticks",
+    "gpu": "25521/97887 MiB used, util 47-48% -> RED",
+    "compete": "sibling r62 eval pid 463389 (LAP231-WEB) running -> compete=1 RED; protected pids 987/996 untouched",
+    "manifest": "STAGED_NOT_FIRED; FIRE_DIGEST a44d4b3fac28eee6914013ff6b05a5daefd53596ad0cf82d58f22e6575214c61; sha_ok=1; no FIRE_LOCK",
+    "watcher_log": "18:40-18:51Z all 'RED status' -> fail-closed hold",
+    "stage_v46c": "intact (contract waves, smoke_ckpt, hf, corpus, forge)",
+    "venv46": "present"
+  },
+  "fired": false,
+  "armed": false,
+  "writes_to_box": 0,
+  "mesh_head_before": "4bb22485bfa83b4a7349307c206a95419059ee14",
+  "spend_usd": 0,
+  "secrets_printed": false,
+  "stomp": "none",
+  "next": "v49s: re-run Kimi V46S2 consult (SZL-KIMI-V46S2-ARM) on device with stage_v46c artifact hashes; if FIRE -> arm (FIRE_ARMED + new FIRE_DIGEST + arm_audit) -> watcher fires when gates green (needs util<5, i.e. sibling eval 463389 done) -> smoke -> real r30b -> receipts -> ledger",
+  "dest": "wave-logs/mesh/2026-12-12/ouroboros/ops55-v48s/"
+}
