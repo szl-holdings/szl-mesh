@@ -1,0 +1,32 @@
+utc=2026-12-13T22:35:40Z
+--- paths
+drwxrwxrwx 3 root   root   4096 Dec 12 17:45 /ephemeral
+drwxr-xr-x 5 ubuntu ubuntu 4096 Dec 13 22:31 /ephemeral/cache
+lrwxrwxrwx 1 ubuntu ubuntu   22 Dec 13 19:28 /ephemeral/cache/huggingface -> /opt/dlami/nvme/szl/hf
+lrwxrwxrwx 1 ubuntu ubuntu   22 Dec 13 19:28 /home/ubuntu/.cache/huggingface -> /opt/dlami/nvme/szl/hf
+--- resolve
+home_cache_realpath=/opt/dlami/nvme/szl/hf
+ephemeral_cache_realpath=/opt/dlami/nvme/szl/hf
+--- mounts
+/dev/mapper/vg.01-lv_ephemeral ext4   /opt/dlami/nvme
+--- sizes
+19G	/opt/dlami/nvme/szl/hf
+19G	/opt/dlami/nvme/szl/hf/hub
+Filesystem                      Size  Used Avail Use% Mounted on
+/dev/root                       117G  108G  8.5G  93% /
+/dev/mapper/vg.01-lv_ephemeral  1.7T   26G  1.6T   2% /opt/dlami/nvme
+--- login env via bash -lc
+HF_HUB_CACHE=/opt/dlami/nvme/szl/hf/hub
+TORCHINDUCTOR_CACHE_DIR=/opt/dlami/nvme/szl/torchinductor
+TMPDIR=/opt/dlami/nvme/szl/tmp
+TRITON_CACHE_DIR=/opt/dlami/nvme/szl/triton
+HF_HOME=/opt/dlami/nvme/szl/hf
+--- profile.d
+-rw-r--r-- 1 root root 642 Dec 13 19:26 /etc/profile.d/zz-szl-nvme.sh
+2
+--- python login env
+HF_HOME=/opt/dlami/nvme/szl/hf
+TMPDIR=/opt/dlami/nvme/szl/tmp
+--- cron
+crontab_lines=18
+outbox_lines=3

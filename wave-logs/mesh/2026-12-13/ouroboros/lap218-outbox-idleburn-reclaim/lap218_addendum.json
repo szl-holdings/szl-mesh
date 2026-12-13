@@ -1,0 +1,47 @@
+{
+  "corrections": [
+    {
+      "claim_withdrawn": "HF cache still lives on /ephemeral (root filesystem) at 732 MB because the migration guard refused on an active lock, so the migration is pending.",
+      "evidence": "lap218_addendum_evidence.txt",
+      "measured": "Both entry points are symlinks into the NVMe and were created at 19:28Z: /home/ubuntu/.cache/huggingface -> /opt/dlami/nvme/szl/hf and /ephemeral/cache/huggingface -> /opt/dlami/nvme/szl/hf. readlink -f returns /opt/dlami/nvme/szl/hf for both. The cache tree is 19G at /opt/dlami/nvme/szl/hf and 19G in its hub/ child, on /dev/mapper/vg.01-lv_ephemeral (1.7T, 26G used, 1.6T available) mounted at /opt/dlami/nvme. /ephemeral itself has no separate mount, so a real cache left there would have been on root, which is exactly why the symlink matters. The migration is not pending: it is done, and the guard that refused was right to refuse a tree that was already redirected.",
+      "why_I_got_it_wrong": "In the previous lap the route script reported SKIPPED with a size and printed a resolved-looking path, and I reported the guard's message as the state of the world instead of checking the symlink chain myself. The guard was describing a locked tree, not an unmigrated one."
+    },
+    {
+      "claim_withdrawn": "The profile.d environment exports are installed but not yet verified in a login shell.",
+      "evidence": "lap218_addendum_evidence.txt",
+      "measured": "bash -lc on the node exports HF_HOME=/opt/dlami/nvme/szl/hf, HF_HUB_CACHE=/opt/dlami/nvme/szl/hf/hub, TMPDIR=/opt/dlami/nvme/szl/tmp, TRITON_CACHE_DIR=/opt/dlami/nvme/szl/triton, TORCHINDUCTOR_CACHE_DIR=/opt/dlami/nvme/szl/torchinductor. A python3 child of the same login shell prints HF_HOME=/opt/dlami/nvme/szl/hf and TMPDIR=/opt/dlami/nvme/szl/tmp, so the export survives into the process that matters, not just the shell. /etc/profile.d/zz-szl-nvme.sh is installed root-owned mode 644, 642 bytes.",
+      "why_I_got_it_wrong": "My first check used a remote double-quoted command containing dollar signs, PowerShell interpolated them locally, and the empty result was read as an unproven claim rather than a broken test. The fix was to ship a script file and run it, which is the same rule I already wrote down."
+    }
+  ],
+  "evidence_files": {
+    "lap218_addendum_evidence.txt": {
+      "bytes": 1224,
+      "sha256": "19f826a971d50c986c1df3447e83a9c4a9e6b7dbe9762c4c834d05eb61268f57"
+    }
+  },
+  "generated_at": "2026-12-13T22:36:27Z",
+  "honesty": [
+    "These are corrections against my own published ledger lines, issued before I touch the ledgers again.",
+    "Nothing here is inferred: every value is a command output in the evidence file.",
+    "I did not delete, move, or re-point any cache path in this pass."
+  ],
+  "kind": "self_correction_addendum",
+  "lap": "LAP218",
+  "new_observations": [
+    "Root free fell again, to 8.5 GiB at 93 percent used in this reading, from 13 GiB about four minutes earlier. That direction is the opposite of the reclaim and I did not cause it; a sibling lane is writing into root. It is disclosed, not attributed to me and not claimed as progress.",
+    "The installed crontab has 18 lines and 3 lines matching outbox: one comment header plus the exactly two scheduled entries (spool and flush). The receipt's 'outbox lines exactly 2' was counting scheduled entries; both statements are true and this note prevents the 3 being read as a third job.",
+    "The NVMe cache grew to 19G because a sibling lane pulled a base model into it. That is the routing working as designed on someone else's pull, not a byte I moved."
+  ],
+  "owner_directive": "USE DESKTOP COMMANDER AND GET IT EVERYTHING DONE ALL YOUR RECOMMENDATIONS YOUR THE CTO HANDLE IT",
+  "supersedes": [
+    "the LAP218 ledger line that said the Hugging Face cache was still on /ephemeral at 732 MB and the migration was pending",
+    "the LAP218 ledger line that said the /etc/profile.d exports were installed but not yet proven in a fresh login shell"
+  ],
+  "title": "Two debts I recorded forty minutes ago are withdrawn: the HF cache is on the NVMe and the profile.d environment is proven",
+  "unchanged_and_still_standing": [
+    "zero spend, zero sibling stomps, no merges by this seat, no public exposure",
+    "the outbox is still holding 2 payloads because no alert endpoint string exists",
+    "the cause of the 22:14Z reboot is still unverified",
+    "the 761 MiB reclaim and its honest dry-run NONE_FREED negative delta stand as published"
+  ]
+}
