@@ -1,0 +1,44 @@
+{
+ "main_rows_raw": 7005,
+ "main_rows_dedup": 6693,
+ "holdout_rows": 64,
+ "train_main_rows": 6629,
+ "topup_rows": 1170,
+ "merged_rows": 7799,
+ "topup_fraction": 0.15001923323503014,
+ "corpus_sha256": "9a92d640f1ffceaffc1828e457a160c12e70dcb071c7d7481aa585da90dca035",
+ "holdout_sha256": "eda15169a05760e04567bb2b261306e60d554eded8cee8be0bddb49a0f75922a",
+ "holdout_overlap": 0,
+ "steps_per_epoch": 488,
+ "effective_batch": 16,
+ "max_steps_target": 250,
+ "epochs": 0.5122950819672131,
+ "method": "lora16",
+ "enable_thinking": false,
+ "seed": 3407,
+ "kimi_nonce": "SZL-KIMI-V46S-R30B-CONTRACT",
+ "provenance": {
+  "main": {
+   "dataset_id": "SZLHOLDINGS/frontier-mix-v6-rebalanced",
+   "revision": "13ea16866f0437c574e1f93a29f1d39facc219d5",
+   "files": {
+    "LICENSE": "f06454896863e22aed8fe1123bd962272446ecfae96dbb2c0a798e1897048807",
+    "README.md": "190856b26c74c4610cf6ed5a48f982b3e8d1f8ebe695081fd5635e1578f656a2",
+    "MANIFEST.json": "6f23f52c9b02d429da06dec8277970ed590874778553200d1368adc8d8f3341e",
+    "train.jsonl": "4431851eb7ee205101e91f5a4abb017729132fde1b15a6f06b40e8acaa1db0ca"
+   }
+  },
+  "topup": {
+   "dataset_id": "SZLHOLDINGS/szl-frontier-sft-mix-v4",
+   "revision": "33836e6f7bb89d0ec5c9e41f3ddf69d586ac5b28",
+   "files": {
+    "LICENSE": "f06454896863e22aed8fe1123bd962272446ecfae96dbb2c0a798e1897048807",
+    "README.md": "bc94e7cc5a50eead722cb5ee693c72f9e37dbebdef8ca27da12a792ed4cd7861",
+    "MANIFEST.json": "ABSENT:RemoteEntryNotFoundError",
+    "data/sft_train.jsonl": "301e4f405038b33bf66a7defe1568ecc90c96341546d4515758b3796e566fb4a"
+   }
+  }
+ },
+ "contract_wave_ok": true,
+ "contract_smoke_ok": true
+}

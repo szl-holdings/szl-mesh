@@ -1,0 +1,15 @@
+{
+ "lap": "OPS55-V49S",
+ "utc": "2026-12-13T19:49:36.954383+00:00",
+ "actor_seat": "0db48ea2-42bb-4903-be97-0244dd293851",
+ "action": "ARM",
+ "prev_status": "STAGED_NOT_FIRED",
+ "new_status": "FIRE_ARMED",
+ "digest_before": "a44d4b3fac28eee6914013ff6b05a5daefd53596ad0cf82d58f22e6575214c61",
+ "digest_after": "34719f1a28f695079b27b0b806b4ceef2d18d219c9f23be3d80de663c82ac656",
+ "manifest_sha256": "34719f1a28f695079b27b0b806b4ceef2d18d219c9f23be3d80de663c82ac656",
+ "kimi_nonce": "SZL-KIMI-V46S2-ARM",
+ "kimi_verdict": "FIRE",
+ "watcher_pid": 428140,
+ "note": "watcher gate_watch_v41.sh fires bash launch_r30b_v41.sh when READY (free>=45000, util<5, compete==0 except 987/996, sft==0, no FIRE_LOCK, sha_ok=1)"
+}
