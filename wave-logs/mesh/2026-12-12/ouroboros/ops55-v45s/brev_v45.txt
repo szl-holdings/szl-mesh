@@ -1,0 +1,28 @@
+== v45 2026-12-13T17:18:59Z ==
+---WATCH---
+2026-12-13T16:21:22Z FIRING launcher
+2026-12-13T16:36:51Z sha_ok=1 status=FIRE_ARMED free=71599 util=41 compete=1 sft=0 -> RED util_41
+2026-12-13T16:37:51Z sha_ok=1 status=FIRE_ARMED free=71599 util=42 compete=1 sft=0 -> RED util_42
+2026-12-13T16:38:51Z sha_ok=1 status=FIRE_ARMED free=71599 util=42 compete=1 sft=0 -> RED util_42
+2026-12-13T16:39:51Z sha_ok=1 status=FIRE_ARMED free=71599 util=42 compete=1 sft=0 -> RED util_42
+---NEW-LAUNCH---
+2026-12-13T16:28:48Z ABORT mixture
+2026-12-13T16:32:42Z gates free=71599 util=42 compete=1 sft=0 apps=987,996,368145,
+MIX_FAIL frac=0.150
+2026-12-13T16:32:53Z ABORT mixture
+2026-12-13T16:34:12Z gates free=71599 util=41 compete=1 sft=0 apps=987,996,368145,
+MIX_OK topup_fraction=0.150 sha=1d984b371529dcf72175b7bc5cd2df94a7f20c81043473b73418af603f603d0b
+SMOKE_FAIL
+2026-12-13T16:34:22Z SMOKE_FAIL - rung NOT fired (fail-closed); see /opt/dlami/nvme/szl_estate_lane/r30b_run/runs/r30b_v41s_20261213T163412Z/smoke_receipt.json
+---RUNS---
+r30b_v41s_20261213T162827Z
+r30b_v41s_20261213T162839Z
+r30b_v41s_20261213T163242Z
+r30b_v41s_20261213T163412Z
+---GPU---
+71731 MiB, 46 %, 36
+987, 3692 MiB
+996, 3776 MiB
+413406, 18034 MiB
+---PROCS---
+413406 /opt/szl/venv/bin/python /home/ubuntu/r62/eval_gate_v5.py --execute --candidate /home/ubuntu/r62/runs/r62_full_20261213T155806Z/final
