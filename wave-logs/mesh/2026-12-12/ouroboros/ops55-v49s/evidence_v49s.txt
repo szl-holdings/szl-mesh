@@ -1,0 +1,22 @@
+evidence_v49s.txt - OPS55-V49S (2026-12-13)
+mesh_head_before = 84faf9419f722da48a1920b40fdb4671b9f6fff0
+forge_pin = 6b271f496f03665372a18fc241ad3d17be364a1a
+student = Qwen/Qwen3.5-9B@c202236235762e1c871ad0ccb60c8ee5ba337b9a
+dataset_main = SZLHOLDINGS/frontier-mix-v6-rebalanced@13ea16866f0437c574e1f93a29f1d39facc219d5 train.jsonl sha256 4431851eb7ee205101e91f5a4abb017729132fde1b15a6f06b40e8acaa1db0ca (7005 rows, Apache-2.0)
+dataset_topup = SZLHOLDINGS/szl-frontier-sft-mix-v4@33836e6f7bb89d0ec5c9e41f3ddf69d586ac5b28 data/sft_train.jsonl sha256 301e4f405038b33bf66a7defe1568ecc90c96341546d4515758b3796e566fb4a (1170 rows)
+corpus_sha256 = 9a92d640f1ffceaffc1828e457a160c12e70dcb071c7d7481aa585da90dca035 (7799 merged rows)
+holdout_sha256 = eda15169a05760e04567bb2b261306e60d554eded8cee8be0bddb49a0f75922a (64 rows, overlap 0)
+topup_fraction = 0.15001923323503014
+forbidden openprob-mix-v1@1e-4/456: grep count 0 in merged corpus
+FIRE_DIGEST pre-arm = a44d4b3fac28eee6914013ff6b05a5daefd53596ad0cf82d58f22e6575214c61
+FIRE_DIGEST armed  = 34719f1a28f695079b27b0b806b4ceef2d18d219c9f23be3d80de663c82ac656
+launcher v2 md5 = 07fa2318 (quote fix); v3 md5 = 9b3ca9f7e30c350b8878f895ea87ef02 (settle-wait)
+watcher pid = 428140; protected pids = 987, 996; train pid = 668270; run dir = r30b_v46s_20261213T202224Z
+nonces: SZL-KIMI-V46S-R30B-CONTRACT HOLD 763 | SZL-KIMI-V46S2-ARM HOLD 648 (19:06:56Z) | SZL-KIMI-V49S2-GATES FIRE 676 (19:47:20Z, nonce_ack EXACT)
+gate trail: STABLE_GREEN 19:43:11Z free=65485 util=0 compete=0 -> ARM 19:49:36Z -> watcher FIRING 20:22:24Z -> RED free_43574 compete=1 (own trainer) 20:24:36Z+
+smoke = GREEN 20:23:36Z 3/3 steps train_loss 2.42 receipt written; real run 20:23:36Z pid 668270; 18/250 at 20:26:56Z ~8-10s/it GPU 53687/97887 util 100%
+recipe: max_steps 250 (authoritative), effective_batch 16 (2x8), lr 5e-6, lora16, enable_thinking false, seed 3407, seqlen 4096
+GO thresholds: heldout_abstention>=0.95 factual_trap>=0.875 solved_control>=0.875 paired>=0.80 overall>=0.9322
+stack: torch 2.11.0+cu128 cuda True, transformers 5.22.2, trl 1.17.1, peft 0.21.2, datasets 5.2.0, accelerate 1.16.0, bnb 0.51.0, hub 2.7.0, numpy 2.4.6
+spend_usd = 0; sibling lanes untouched; no secrets printed
+generated 2026-12-13T20:32:17.054Z
