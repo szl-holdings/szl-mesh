@@ -1,0 +1,14 @@
+OPS55-V47S push.log — seat-side push via github_app.push_files (device rail down) — 2026-12-13 18:27Z
+DEST: wave-logs/mesh/2026-12-12/ouroboros/ops55-v47s/  (branch main)
+commit chain (in order):
+  05e72598f6879e6abdf0eacc53073a969b9e9902  addendum_v47s.md
+  630349073dcbed17ed1f616d07cc4704fbc993d7  evidence_v47s.txt
+  0939af4c6a23172f4b910fbe494eea20dbb61f26  receipt_v47s.json
+  <PUSHLOG_COMMIT>  push.log (this file, added last)
+readback (github_app.get_file_contents dir listing @ main, blob-SHA EXACT):
+  addendum_v47s.md  expected 0a059231a6797d6801fcee5503b9e19a38fbd008  github 0a059231a6797d6801fcee5503b9e19a38fbd008  EXACT
+  evidence_v47s.txt expected bc7878f16e5717203051d935ff89c59f303f0141  github bc7878f16e5717203051d935ff89c59f303f0141  EXACT
+  receipt_v47s.json as-pushed 17c7c64c82f0ef0b0af9e8dbadbf5e9ae57c852c  github 17c7c64c82f0ef0b0af9e8dbadbf5e9ae57c852c  EXACT (local draft 9da8fcf8fba68708e2d7b43172282fa3c016f82e differed only in its own expected_blob_sha self-ref field)
+  push.log blob sha: 7bc2e08b46848b0f04a430ad4a17ff3a2b95b7c6 (selfref recorded in both ledgers)
+mesh HEAD before this lap: 6afd0818745783ad2fd9d670516a889c13ca94df (ops55-v46s push.log) — verified unchanged at 18:18Z
+status: FAIL_CLOSED_NO_RAIL — device betterwithage Offline 24m->32m across 5 polls 18:18-18:26:31Z; no seat->brev route; r30b NOT fired, NOT armed; spend $0; no secrets printed; zero stomp
