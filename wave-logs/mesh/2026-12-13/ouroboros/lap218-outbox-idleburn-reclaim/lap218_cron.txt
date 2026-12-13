@@ -1,0 +1,3 @@
+START 2026-12-13T22:29:52Z lines=14 janitor=1 v6=2 meter=2
+AFTER lines=18 janitor=1 v6=2 meter=2 outbox_lines=2
+RESULT INSTALLED_OK sibling_lines_preserved

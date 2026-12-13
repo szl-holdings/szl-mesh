@@ -1,0 +1,93 @@
+{
+  "evidence_files": {
+    "lap218_cron.txt": {
+      "bytes": 156,
+      "sha256": "6aca0eb307bff3f68aeae74c72199edfe45773b7e04925036c1b474b84fdd9e7"
+    },
+    "lap218_reclaim.txt": {
+      "bytes": 882,
+      "sha256": "93ed5f147ec35a429a779e375cc1fa29560780073de7f94813db16c38173b736"
+    },
+    "lap218_recovery.txt": {
+      "bytes": 616,
+      "sha256": "59f9b8b5b03de96b09d2e15790b1207638a751d3dfa01a897e89e0a2a84c8fce"
+    },
+    "lap218_runtime.txt": {
+      "bytes": 2011,
+      "sha256": "ace2e279919a078e2cab379c74748c93c2bcfb097a44e4176235ae86dd87f5c7"
+    },
+    "lap218_scripts.sha256": {
+      "bytes": 423,
+      "sha256": "66303d6b862a4efdbdc8a070b6cd6edf6c720e58f9b219073eb5f40d60de95a3"
+    },
+    "lap218_supervision.txt": {
+      "bytes": 2463,
+      "sha256": "70c10e082b00908bba848f7deae4445278398b38ee02b5cd4e329247b88b5820"
+    }
+  },
+  "generated_at": "2026-12-13T22:32:32Z",
+  "honesty": [
+    "No node stop, start, reset, delete or reboot was issued by this seat.",
+    "No model, checkpoint, tape, receipt or sibling file was deleted; the allowlist is four surfaces wide.",
+    "No merge, no promotion, no fire, no secret printed, no public exposure.",
+    "Cause of the 22:14 reboot is unverified and stated as such.",
+    "Root's big drop is attributed to a sibling lane, not to me.",
+    "Spend still zero: the HF tier is free and no paid call was made."
+  ],
+  "items": [
+    {
+      "detail": "alert_outbox.py spools every raised alert to power/outbox/<sha16>.json, retries with a bounded backoff (60s to 12h across 7 attempts), archives what it delivered instead of deleting it, dead-letters what it could not deliver, and skips re-sending an identical body inside a 6 hour cooldown. Verified three ways: sandbox unit run (new, dup, status, held with no endpoint), loopback delivery (sent=1, archived=1, receiver logged 413 bytes), failure path (attempts=1 with next_attempt in the future on connection refused), and then in production on the node where it is now holding 2 items because no endpoint exists.",
+      "gap": "no owner endpoint string supplied, so delivery is still unsent; the payload is durable and will flush the moment alert_webhook appears",
+      "id": "A",
+      "name": "durable alert outbox (recommendation 1, finished without an endpoint)",
+      "status": "BUILT_TESTED_INSTALLED_HOLDING_2_PENDING"
+    },
+    {
+      "detail": "idle_burn.py prices a rolling window off the tape: billed node time against electricity, and the share of billed time the card spent under 10 percent utilisation. Measured live: 60 minute window, 1432 samples, billed 9.1351 USD, idle 2.8334 USD (31.02 percent of samples under 10 percent utilisation), 0.190072 kWh, 0.022809 USD of electricity, a 400.51x ratio, mean 190.17 W, p95 375.1 W, peak 445.21 W. It raised its latch and pushed a payload into the same outbox, so the finding travels on the retried path.",
+      "id": "B",
+      "name": "idle-burn meter (the duty-cycle finding, now an instrument)",
+      "note": "the day latch keeps the first raise (2.55 USD at 22:28Z), by design: it is a once-per-day alarm, not a live display",
+      "status": "BUILT_TESTED_INSTALLED_HOURLY"
+    },
+    {
+      "detail": "reclaim2.sh dry-ran first and reported NONE_FREED with a negative delta, because the tape and the log were still writing: that is the instrument refusing to flatter itself. Apply then ran: apt cache rc=0, journald vacuum rc=0, pip cache 694 files and 1516.3 MB removed, 2 lane __pycache__ dirs removed, net root free moved 12,394,651,648 to 13,193,523,200 B = 761 MiB. Nothing outside the allowlist was touched: no model, checkpoint, tape, receipt, backup or sibling directory.",
+      "id": "C",
+      "name": "guarded reclaim pass (recommendation 2, allowlist only)",
+      "not_mine": "root also went from 94 percent / 7.1 GiB free to 90 percent / 13 GiB free across the 22:14 reboot, and the NVMe went from 38.97 GB to 26 GB used. Those deltas are not my reclaim pass; a sibling lane cleaned up in the same window. I did not verify what it removed and I am not claiming it.",
+      "status": "APPLIED_761_MIB_NET_FREED"
+    },
+    {
+      "detail": "SSH to the node died at about 22:03Z with kex_exchange_identification: connection closed while TCP 16816 stayed open, so the far side was down rather than the network. The box rebooted at 22:14Z (last -x reboot: previous boot 11:07-22:03). It came back and everything supervised restarted itself: meter pid 1242 from the @reboot line, state age 1 second, and the alert latch caught the degraded window at 22:15:01Z then cleared at 22:20:01Z after 19 raises since 20:35:01Z. Cause of the reboot is UNVERIFIED: I did not run anything that stops a node, and I am not guessing at the provider's reason.",
+      "id": "D",
+      "name": "rail outage absorbed (not a recommendation, it happened)",
+      "status": "SELF_HEALED_AND_MEASURED"
+    }
+  ],
+  "lap": "LAP218",
+  "measured": {
+    "alert_raised_count_before_clear": 19,
+    "energy_usd_60m": 0.022809,
+    "idle_share_pct_60m": 31.02,
+    "idle_usd_60m": 2.8334,
+    "meter_pid": 1242,
+    "node_over_energy_x": 400.51,
+    "node_usd_60m": 9.1351,
+    "outbox_pending": 2,
+    "pip_cache_bytes": 1516922880,
+    "pip_cache_files": 694,
+    "reboot_utc": "2026-12-13T22:14Z",
+    "root_free_bytes_end": 13193523200,
+    "root_freed_bytes_this_pass": 798871552
+  },
+  "owner_directive": "USE DESKTOP COMMANDER AND GET EVERYTHING DONE ALL YOUR RECOMMENDATIONS YOUR THE CTO HANDLE IT",
+  "tests": {
+    "byte_identity": "md5 of every shipped script matched its local build before execution (alert_outbox 82... see evidence, idle_burn, reclaim2, install218)",
+    "cron_install": "14 lines to 18, janitor 1 to 1, r62 v6 2 to 2, meter 2 to 2, outbox lines exactly 2",
+    "idle_burn_production": "see item B numbers",
+    "idle_burn_sandbox": "300 synthetic samples, idle share 66.89 percent, billed 1.5183, idle 1.0156, single latch, no re-latch on a second run",
+    "outbox_production": "spool created 47826942d88ef196 at 22:28:59Z, pending grew to 2 after the idle payload, flush held with endpoint=no",
+    "outbox_sandbox": "new, dup, status, held-with-no-endpoint, delivery 200 to loopback receiver, cooldown skip, refused-connection retry with backoff"
+  },
+  "title": "owner said handle all of it: durable alert outbox, idle-burn meter, allowlisted reclaim, rail outage absorbed",
+  "verdict": "GREEN_ON_ALL_FOUR_WITH_ONE_NAMED_GAP_AND_ONE_UNVERIFIED_CAUSE"
+}

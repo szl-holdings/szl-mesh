@@ -1,0 +1,43 @@
+utc=2026-12-13T22:31:23Z
+uptime=up 17 minutes
+booted=2026-12-13 22:14
+state_age_s=1.7
+--- procs
+   1242       16:55 /usr/bin/python3 /home/ubuntu/szl-lane/bin/meter_daemon.py
+--- hook_file
+ls: cannot access '/home/ubuntu/szl-lane/alert_webhook': No such file or directory
+--- alert_latch
+raised_at: 2026-12-13T22:25:01+00:00
+raised_count: 2
+status: DEGRADED
+checked_at: 2026-12-13T22:30:01+00:00
+free_gib: 14.87
+gpu_apps: 2
+--- crontab
+# lap215: passive joule meter and health probe, supervised by cron
+# lap216: alert latch plus weekly bounded retention
+# lap230 daily seat: bucket janitor retention sweep (owner stack directive 2026-12-13; receipts to wave-logs bucket-janitor)
+SHELL=/bin/bash
+@reboot /bin/bash /home/ubuntu/szl-lane/bin/run_meter.sh >> /home/ubuntu/szl-lane/power/cron.log 2>&1
+*/5 * * * * /bin/bash /home/ubuntu/szl-lane/bin/run_meter.sh >> /home/ubuntu/szl-lane/power/cron.log 2>&1
+*/5 * * * * /bin/bash /home/ubuntu/szl-lane/bin/run_health.sh >> /home/ubuntu/szl-lane/health/cron.log 2>&1
+*/5 * * * * /usr/bin/python3 /home/ubuntu/szl-lane/bin/alert.py >> /home/ubuntu/szl-lane/health/alert.cron.log 2>&1
+17 4 * * 0 /bin/bash /home/ubuntu/szl-lane/bin/retention.sh --apply >> /home/ubuntu/szl-lane/power/retention.cron.log 2>&1
+0 9 * * * /opt/szl/venv/bin/python /home/ubuntu/szl_bucket_janitor.py >> /home/ubuntu/szl_bucket_janitor_cron.log 2>&1
+
+# lap235: persistent v6 supervisor (heartbeat carries per-job gpu uptime + vram + rss)
+@reboot /bin/bash /home/ubuntu/r62/v6/run_supervisor_prod.sh
+*/5 * * * * /bin/bash /home/ubuntu/r62/v6/run_supervisor_prod.sh
+# lap218: durable alert outbox plus idle-burn meter (idle dollars, not joules)
+*/5 * * * * /usr/bin/python3 /home/ubuntu/szl-lane/bin/alert_outbox.py --spool >> /home/ubuntu/szl-lane/health/outbox.cron.log 2>&1
+*/5 * * * * /usr/bin/python3 /home/ubuntu/szl-lane/bin/alert_outbox.py --flush >> /home/ubuntu/szl-lane/health/outbox.cron.log 2>&1
+23 * * * * /usr/bin/python3 /home/ubuntu/szl-lane/bin/idle_burn.py --window-min 60 --threshold-usd 2.0 >> /home/ubuntu/szl-lane/health/idle_burn.cron.log 2>&1
+--- disk
+/dev/root       117G  105G   12G  91% /
+/dev/mapper/vg.01-lv_ephemeral  1.7T   26G  1.6T   2% /opt/dlami/nvme
+--- tape
+5815398 bytes
+--- last reboots
+reboot   system boot  6.8.0-1073-aws   Sun Dec 13 22:14   still running
+reboot   system boot  6.8.0-1073-aws   Sun Dec 13 11:07 - 22:03  (10:56)
+reboot   system boot  6.8.0-1073-aws   Sat Dec 12 19:35 - 03:27  (07:52)

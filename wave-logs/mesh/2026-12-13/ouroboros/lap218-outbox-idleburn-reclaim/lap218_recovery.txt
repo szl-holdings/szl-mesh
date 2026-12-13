@@ -1,0 +1,16 @@
+# reboot and recovery evidence
+utc=2026-12-13T22:31:23Z
+uptime=up 17 minutes
+state_age_s=1
+--- last reboots
+reboot   system boot  6.8.0-1073-aws   Sun Dec 13 22:14   still running
+reboot   system boot  6.8.0-1073-aws   Sun Dec 13 11:07 - 22:03  (10:56)
+reboot   system boot  6.8.0-1073-aws   Sat Dec 12 19:35 - 03:27  (07:52)
+reboot   system boot  6.8.0-1073-aws   Sat Dec 12 19:19 - 19:28  (00:08)
+--- meter proc
+   1242       16:55 /usr/bin/python3 /home/ubuntu/szl-lane/bin/meter_daemon.py
+--- power cron log tail
+meter started pid 161285 
+meter started pid 1189 
+meter started pid 1242 
+--- health cron log tail
