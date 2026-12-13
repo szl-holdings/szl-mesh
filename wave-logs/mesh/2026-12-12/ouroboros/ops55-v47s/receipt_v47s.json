@@ -1,0 +1,27 @@
+{
+  "lap": "OPS55-V47S",
+  "date": "2026-12-13",
+  "window_utc": "18:18:00Z-18:27:00Z",
+  "orders_verbatim": ["execute use brev if we got", "execute goooo'", "execute"],
+  "intent": "use the brev Blackwell directly if reachable; standing named order 'fire r30b on the brev blackwell' remains in force",
+  "verdict": "FAIL_CLOSED_NO_RAIL",
+  "reason": "Desktop Commander device betterwithage (0db48ea2-42bb-4903-be97-0244dd293851) Offline since ~17:54Z heartbeat; 5 list_devices polls 18:18-18:26:31Z all Offline (last seen 24m->32m); list_sessions error 'No Desktop Commander device is currently online'; seat sandbox has no direct ssh route to brev (no ssh binary, no ~/.ssh key, no /mnt/c, no internet beyond Mistral API)",
+  "fired": false,
+  "armed": false,
+  "r30b_state": "STAGED_NOT_FIRED on brev (from V46S); FIRE_DIGEST a44d4b3fac28eee6914013ff6b05a5daefd53596ad0cf82d58f22e6575214c61; stage_v46c contract GREEN + smoke GREEN rc=0 3/3 loss 2.42; Kimi V46S2 SZL-KIMI-V46S2-ARM verdict file unread (on device)",
+  "mesh_head_before": "6afd0818745783ad2fd9d670516a889c13ca94df",
+  "mesh_head_after": "see push.log (this lap's HEAD)",
+  "seat_integrity": "mesh HEAD unchanged at 18:18Z check; ledger markers OPS55-V46S grep count 1/1 at 18:26:50Z",
+  "spend_usd": 0,
+  "secrets_printed": false,
+  "stomp": "none; sibling lanes untouched; no device commands issued (rail down)",
+  "unblock": "restart Desktop Commander Remote on betterwithage (https://mcp.desktopcommander.app/); next lap reads C:/SZL/ops55_v46s/kimi_v46b.json then arms if FIRE",
+  "artifacts": {
+    "addendum_v47s.md": {"expected_blob_sha": "0a059231a6797d6801fcee5503b9e19a38fbd008"},
+    "evidence_v47s.txt": {"expected_blob_sha": "bc7878f16e5717203051d935ff89c59f303f0141"},
+    "receipt_v47s.json": {"expected_blob_sha": "9da8fcf8fba68708e2d7b43172282fa3c016f82e"},
+    "push.log": {"expected_blob_sha": "SELFREF_RECORDED_IN_LEDGER"}
+  },
+  "dest": "wave-logs/mesh/2026-12-12/ouroboros/ops55-v47s/",
+  "commit_chain": "see push.log"
+}
