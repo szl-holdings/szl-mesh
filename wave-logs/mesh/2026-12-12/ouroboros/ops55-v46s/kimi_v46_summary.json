@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "nonce": "SZL-KIMI-V46S-R30B-CONTRACT",
+ "eval_count": 763,
+ "source_file_on_device": "C:/SZL/ops55_v46s/kimi_v46.json (full verbatim response; this seat-side summary records the parsed verdict fields verbatim)",
+ "parsed": {
+  "nonce_ack": "SZL-KIMI-V46S-R30B-CONTRACT",
+  "verdict": "HOLD",
+  "enable_thinking": false,
+  "method": "lora16",
+  "epochs": 0.485,
+  "guards_count": 15,
+  "first_move": "Do not fire. Independently validate the exact serialized contract and artifact hashes, establish dataset/source provenance and holdout disjointness, then run the isolated smoke; only after its green receipt and a fresh all-gates check may the launcher be reconsidered for FIRE.",
+  "notes": "The owner names the rung and venue, but the supplied plan still has unresolved correctness and authority gaps. epochs=0.485 is only an approximation: 250 optimizer steps at effective batch 16 consume 4000 example presentations, not a full 8241-row epoch, so use max_steps=250 and define epoch rounding explicitly. enable_thinking=false is the safer default for an abstention-focused SFT lane unless the locked evaluation/data contract explicitly requires thinking traces. Prefer lora16 for a Blackwell smoke/training run if memory and stability checks pass; qlora changes the optimization and quantization variables and should not be substituted silently. The prior FIRE_ARMED_OK consult is not a substitute for validating this new contract, corpus, admission receipt, and runtime state."
+ },
+ "guards_verbatim": [
+  "HOLD until the exact immutable launch config, merged-corpus manifest, holdout manifest, and admission receipt are independently validated; do not treat the proposed contract as proof of compliance.",
+  "Verify every 40-hex pin and dataset blob hash from the actual downloaded artifacts; reject mutable branches, tags, symlinks, or post-pin content changes.",
+  "Prove the 64-row holdout is disjoint by stable example ID and normalized-content hash, not merely by row position; also check near-duplicates and train/holdout source overlap.",
+  "Require the merged corpus to contain at least 15% abstention-topup examples by an explicit, reproducible count and verify that the forbidden openprob-mix-v1 data and recipe are absent.",
+  "Do not infer dataset training/commercial rights from an operator receipt or an Apache-2.0 label alone; require documented provenance and rights for the dataset and all included source material. Fail closed on missing or inconsistent provenance.",
+  "Run the isolated smoke first and require a green receipt covering imports, pinned model load, forward/backward, optimizer/checkpoint save-resume, output integrity, and cleanup before the real launch.",
+  "Recheck all fire gates immediately before launch: free>=45000 MiB, util<5, competing compute pids==0 except explicitly verified protected pids, sft processes==0, no FIRE_LOCK, exact manifest digest match, and status FIRE_ARMED.",
+  "Use an atomic launcher lock and a unique run directory; never kill, renice, overwrite, or share outputs with sibling lanes.",
+  "Install dependencies through an approved pinned environment rather than an ad-hoc huggingface-cli fix; record interpreter, package, CUDA, and driver versions in the receipt.",
+  "Set max_steps=250 as the authoritative stopping control and make the epoch value non-authoritative; verify the effective batch and dataset length from the loaded corpus.",
+  "Reserve evaluation holdout data from all training, shuffling, augmentation, and checkpoint selection except the defined evaluation pass.",
+  "Require post-training GO evaluation on the pinned evaluation suite with heldout_abstention>=0.95, factual_trap>=0.875, solved_control>=0.875, paired>=0.80, and overall>=0.9322; any failure means no promotion.",
+  "Emit signed or hash-chained launch, smoke, training, evaluation, and ledger receipts; write wave-logs before ledger and fail closed on receipt mismatch."
+ ],
+ "v46s2_consult": {
+  "nonce": "SZL-KIMI-V46S2-ARM",
+  "status": "fired on device ~17:57Z; result file C:/SZL/ops55_v46s/kimi_v46b.json; device agent went offline ~18:04Z before the seat could read it — read first thing next lap"
+ }
+}
