@@ -1,0 +1,9 @@
+{
+ "utc": "2026-12-13T14:57:11Z",
+ "seat": "0db48ea2-42bb-4903-be97-0244dd293851",
+ "nonce": "SZL-KIMI-V41S-ARM-R30B",
+ "old_status": "STAGED_NOT_FIRED (pins presented to owner for FIRE confirm; sibling eval pid 239294 holds GPU, compete=1)",
+ "new_status": "FIRE_ARMED",
+ "digest_before": "d28359244956e5291653aacb8e318644b0d325cf7bf2cb446b6ff8299bc1bb9c",
+ "digest_after": "1900c64ec405545a96be226f1d69c59a8cd0aab39c4eb6d67e34fc080fe7d3d6"
+}

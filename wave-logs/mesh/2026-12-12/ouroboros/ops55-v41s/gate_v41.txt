@@ -1,0 +1,10 @@
+== gate 2026-12-13T14:49:30Z ==
+89855 MiB, 0 %, 27
+987, 3692 MiB
+996, 3692 MiB
+    PID     ELAPSED COMMAND
+1
+== watch tail ==
+2026-12-13T14:46:49Z status=STAGED_NOT_FIRED (pins presented to owner for FIRE confirm; sibling eval pid 239294 holds GPU, compete=1) free=67717 util=49 compete=1 sft=0 -> RED
+2026-12-13T14:47:49Z status=STAGED_NOT_FIRED (pins presented to owner for FIRE confirm; sibling eval pid 239294 holds GPU, compete=1) free=89855 util=0 compete=1 sft=0 -> RED
+2026-12-13T14:48:49Z status=STAGED_NOT_FIRED (pins presented to owner for FIRE confirm; sibling eval pid 239294 holds GPU, compete=1) free=89855 util=0 compete=1 sft=0 -> RED

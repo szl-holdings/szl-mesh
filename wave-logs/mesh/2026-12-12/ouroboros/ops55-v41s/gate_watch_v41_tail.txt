@@ -1,0 +1,6 @@
+2026-12-13T14:55:09Z sha_ok=0 status=STAGED_NOT_FIRED (pins presented to owner for FIRE confirm; sibling eval pid 239294 holds GPU, compete=1) free=74619 util=0 compete=1 sft=0 -> RED digest_mismatch_disarmed
+2026-12-13T14:55:58Z sha_ok=0 status=STAGED_NOT_FIRED (pins presented to owner for FIRE confirm; sibling eval pid 239294 holds GPU, compete=1) free=74619 util=0 compete=1 sft=0 -> RED digest_mismatch_disarmed
+2026-12-13T14:56:09Z sha_ok=0 status=STAGED_NOT_FIRED (pins presented to owner for FIRE confirm; sibling eval pid 239294 holds GPU, compete=1) free=74619 util=0 compete=1 sft=0 -> RED digest_mismatch_disarmed
+2026-12-13T14:56:58Z sha_ok=0 status=STAGED_NOT_FIRED (pins presented to owner for FIRE confirm; sibling eval pid 239294 holds GPU, compete=1) free=74619 util=0 compete=1 sft=0 -> RED digest_mismatch_disarmed
+2026-12-13T14:57:09Z sha_ok=0 status=STAGED_NOT_FIRED (pins presented to owner for FIRE confirm; sibling eval pid 239294 holds GPU, compete=1) free=74619 util=0 compete=1 sft=0 -> RED digest_mismatch_disarmed
+2026-12-13T14:57:12Z sha_ok=1 status=FIRE_ARMED free=74619 util=0 compete=1 sft=0 -> RED compete_apps_987,996,261516,
