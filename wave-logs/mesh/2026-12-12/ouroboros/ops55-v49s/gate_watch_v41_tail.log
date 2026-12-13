@@ -1,0 +1,30 @@
+2026-12-13T20:06:23Z sha_ok=1 status=FIRE_ARMED free=89771 util=0 compete=0 sft=0 -> READY 
+2026-12-13T20:06:23Z READY but cooldown (last fire 1797192127)
+2026-12-13T20:07:23Z sha_ok=1 status=FIRE_ARMED free=89771 util=0 compete=0 sft=0 -> READY 
+2026-12-13T20:07:23Z FIRING launcher (last fire 1797192127)
+2026-12-13T20:09:22Z sha_ok=1 status=FIRE_ARMED free=89771 util=0 compete=0 sft=0 -> READY 
+2026-12-13T20:09:22Z READY but cooldown (last fire 1797192443)
+2026-12-13T20:10:23Z sha_ok=1 status=FIRE_ARMED free=89771 util=0 compete=0 sft=0 -> READY 
+2026-12-13T20:10:23Z READY but cooldown (last fire 1797192443)
+2026-12-13T20:11:23Z sha_ok=1 status=FIRE_ARMED free=86807 util=21 compete=1 sft=0 -> RED util_21
+2026-12-13T20:12:23Z sha_ok=1 status=FIRE_ARMED free=89771 util=0 compete=0 sft=0 -> READY 
+2026-12-13T20:12:23Z FIRING launcher (last fire 1797192443)
+2026-12-13T20:14:23Z sha_ok=1 status=FIRE_ARMED free=89771 util=0 compete=0 sft=0 -> READY 
+2026-12-13T20:14:23Z READY but cooldown (last fire 1797192743)
+2026-12-13T20:15:23Z sha_ok=1 status=FIRE_ARMED free=89771 util=0 compete=0 sft=0 -> READY 
+2026-12-13T20:15:23Z READY but cooldown (last fire 1797192743)
+2026-12-13T20:16:23Z sha_ok=1 status=FIRE_ARMED free=89771 util=0 compete=0 sft=0 -> READY 
+2026-12-13T20:16:23Z READY but cooldown (last fire 1797192743)
+2026-12-13T20:17:23Z sha_ok=1 status=FIRE_ARMED free=89771 util=0 compete=0 sft=0 -> READY 
+2026-12-13T20:17:23Z FIRING launcher (last fire 1797192743)
+2026-12-13T20:19:23Z sha_ok=1 status=FIRE_ARMED free=89771 util=0 compete=0 sft=0 -> READY 
+2026-12-13T20:19:23Z READY but cooldown (last fire 1797193043)
+2026-12-13T20:20:23Z sha_ok=1 status=FIRE_ARMED free=89771 util=0 compete=0 sft=0 -> READY 
+2026-12-13T20:20:23Z READY but cooldown (last fire 1797193043)
+2026-12-13T20:21:23Z sha_ok=1 status=FIRE_ARMED free=89771 util=0 compete=0 sft=0 -> READY 
+2026-12-13T20:21:23Z READY but cooldown (last fire 1797193043)
+2026-12-13T20:22:24Z sha_ok=1 status=FIRE_ARMED free=89771 util=0 compete=0 sft=0 -> READY 
+2026-12-13T20:22:24Z FIRING launcher (last fire 1797193043)
+2026-12-13T20:24:36Z sha_ok=1 status=FIRE_ARMED free=43574 util=100 compete=1 sft=0 -> RED free_43574
+2026-12-13T20:25:36Z sha_ok=1 status=FIRE_ARMED free=43566 util=98 compete=1 sft=0 -> RED free_43566
+2026-12-13T20:26:36Z sha_ok=1 status=FIRE_ARMED free=43566 util=100 compete=1 sft=0 -> RED free_43566
