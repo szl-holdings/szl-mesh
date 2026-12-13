@@ -1,0 +1,27 @@
+OPS55-V48S evidence (read-only test lap) — 2026-12-13 18:49-18:54Z UTC — device betterwithage ONLINE (last seen 2m at 18:49Z)
+
+[1] Device read: C:/SZL/ops55_v46s/kimi_v46.json (verbatim key fields):
+ "ok": true, "nonce": "SZL-KIMI-V46S-R30B-CONTRACT", verdict HOLD inside response, "eval_count": 763
+ C:/SZL/ops55_v46s listing includes kimi_v46.json, kimi_v46.py, run_kimi46.bat; kimi_v46b.json ABSENT (ENOENT on read) -> V46S2 verdict never persisted.
+
+[2] recon_v48.txt (device WSL -> brev ssh, 18:50:32-18:50:42Z) verbatim key lines:
+ BOX 18:50:42Z
+ -- watcher/launch procs: 428140 01:31:06 bash /home/ubuntu/szl_estate_lane/r30b_run/gate_watch_v41.sh
+ -- gpu: 25521 MiB, 97887 MiB, 48 %
+ -- competing train/eval procs: 463389 .../eval_gate_v5_2v.py --execute --candidate .../r62_full_20261213T155806Z/final ... --lap-label LAP231-WEB-r62-v2-widened-132
+ -- protected sibling pids 987 996: both /opt/szl/venv/bin/python /opt/szl/szl_surface.py (07:43:25 elapsed)
+ -- manifest status/digest: "status": "STAGED_NOT_FIRED"
+ -- FIRE_LOCK: no-lock
+ -- venv46 python: lrwxrwxrwx ... venv46/bin/python -> python3
+ free -m: Mem total 255684 used 9025 free 149698 ; df /opt/dlami/nvme: 3% used
+
+[3] recon2_v48.txt (18:52:42-18:52:51Z) verbatim key lines:
+ -- FIRE_DIGEST file: a44d4b3fac28eee6914013ff6b05a5daefd53596ad0cf82d58f22e6575214c61
+ -- manifest head: lap ops55-v40s, rung "r30b (revised recipe re-train)", venue brev blackwell, authorization OWNER VERBATIM 2026-12-13 09:18 ET "fire r30b on the brev blackwell", kimi.v40s HOLD (888 evals)
+ -- gate_watch_v41.log tail (18:40:53Z-18:51:55Z, every line):
+   sha_ok=1 status=STAGED_NOT_FIRED free=56498..71731 util=47..48 compete=1 sft=0 -> RED status
+ -- .last_fire: 1797183523
+ -- launch_v41.log tail: 17:38:47Z "huggingface-cli: command not found" WARN topup/base rc=127, MIX_FAIL empty, ABORT mixture (fail-closed)
+ -- stage_v46c top: build_manifest.json contract_smoke_wave.json contract_wave_r30b.json corpus data forge hf smoke_ckpt smoke_train.log smoke_wave.json stage_v46.log wave_r30b.json
+
+[4] Verdict: READ TEST GREEN; rail restored; r30b still STAGED_NOT_FIRED; gates RED (status + util 47-48% + compete=1 sibling r62 eval 463389); watcher correctly holding; nothing fired/armed/touched; spend $0.
