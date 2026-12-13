@@ -1,0 +1,30 @@
+{
+ "schema": "szl.forge.wave-config/v1",
+ "kind": "sft",
+ "method": "lora16",
+ "student": {
+  "id": "Qwen/Qwen3.5-9B",
+  "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+ },
+ "dataset": {
+  "id": "SZLHOLDINGS/frontier-mix-v6-rebalanced",
+  "revision": "13ea16866f0437c574e1f93a29f1d39facc219d5",
+  "split": "train"
+ },
+ "datasets": [
+  "SZLHOLDINGS/frontier-mix-v6-rebalanced"
+ ],
+ "train_jsonl": "corpus/train.jsonl",
+ "holdout_jsonl": "corpus/holdout.jsonl",
+ "admission": "corpus/admission.json",
+ "local_only": true,
+ "out": "/opt/dlami/nvme/szl_estate_lane/r30b_run/runs/r30b_v46s_20261213T202224Z/rung_ckpt",
+ "epochs": 0.5122950819672131,
+ "lr": 5e-06,
+ "seqlen": 4096,
+ "batch_size": 2,
+ "grad_accum": 8,
+ "seed": 3407,
+ "pack": false,
+ "enable_thinking": false
+}

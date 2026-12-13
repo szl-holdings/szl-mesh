@@ -1,0 +1,85 @@
+{
+ "rc": 0,
+ "report": {
+  "accepted_examples": 48,
+  "codes": [],
+  "config": {
+   "admission": "corpus/smoke_admission.json",
+   "batch_size": 2,
+   "dataset": {
+    "id": "SZLHOLDINGS/frontier-mix-v6-rebalanced",
+    "revision": "13ea16866f0437c574e1f93a29f1d39facc219d5",
+    "split": "train"
+   },
+   "datasets": [
+    "SZLHOLDINGS/frontier-mix-v6-rebalanced"
+   ],
+   "enable_thinking": false,
+   "epochs": 1.0,
+   "grad_accum": 8,
+   "holdout_jsonl": "corpus/smoke_holdout.jsonl",
+   "kind": "sft",
+   "local_only": true,
+   "lr": 5e-06,
+   "method": "lora16",
+   "out": "/opt/dlami/nvme/szl_estate_lane/r30b_run/runs/r30b_v46s_20261213T202224Z/smoke_ckpt",
+   "pack": false,
+   "schema": "szl.forge.wave-config/v1",
+   "seed": 3407,
+   "seqlen": 4096,
+   "student": {
+    "id": "Qwen/Qwen3.5-9B",
+    "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+   },
+   "train_jsonl": "corpus/smoke_train.jsonl"
+  },
+  "corpus_sha256": "ed775602c0aff91338423f4ce0f721a27a4a729003d0e2d13ead0ff66a793cd8",
+  "dataset_id": "SZLHOLDINGS/frontier-mix-v6-rebalanced",
+  "dataset_report": {
+   "cross_dataset_overlaps": 0,
+   "dataset_sha256": "sha256:ed775602c0aff91338423f4ce0f721a27a4a729003d0e2d13ead0ff66a793cd8",
+   "duplicate_conversations": 0,
+   "duplicate_inputs": 0,
+   "errors": [],
+   "fingerprint_schema": "sha256-canonical-chat-input-v1",
+   "min_examples_required": 32,
+   "path": "/opt/dlami/nvme/szl_estate_lane/r30b_run/runs/r30b_v46s_20261213T202224Z/corpus/smoke_train.jsonl",
+   "records": 48,
+   "reference_datasets": [
+    {
+     "dataset_sha256": "sha256:a15284d14c365caa1e6ae6a4c21143bb180e6404ace3904e959ffd8e3987a8ca",
+     "overlapping_inputs": 0,
+     "path": "/opt/dlami/nvme/szl_estate_lane/r30b_run/runs/r30b_v46s_20261213T202224Z/corpus/smoke_holdout.jsonl",
+     "records": 8,
+     "status": "VALID"
+    }
+   ],
+   "roles_seen": [
+    "assistant",
+    "user"
+   ],
+   "schema": "szl.forge-sft-dataset-report/v2",
+   "status": "VALID"
+  },
+  "dataset_revision": "13ea16866f0437c574e1f93a29f1d39facc219d5",
+  "errors": [],
+  "holdout_jsonl": "/opt/dlami/nvme/szl_estate_lane/r30b_run/runs/r30b_v46s_20261213T202224Z/corpus/smoke_holdout.jsonl",
+  "holdout_sha256": "a15284d14c365caa1e6ae6a4c21143bb180e6404ace3904e959ffd8e3987a8ca",
+  "hub_write": false,
+  "kind": "sft",
+  "launch_executed": false,
+  "min_accepted_examples": 32,
+  "model_loaded": false,
+  "ok": true,
+  "schema": "szl.forge.launch-contract/v1",
+  "student_id": "Qwen/Qwen3.5-9B",
+  "student_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+  "teacher_id": null,
+  "teacher_invoked": false,
+  "teacher_revision": null,
+  "train_jsonl": "/opt/dlami/nvme/szl_estate_lane/r30b_run/runs/r30b_v46s_20261213T202224Z/corpus/smoke_train.jsonl",
+  "training_started": false,
+  "verdict": "GATES_SATISFIED_NOT_LAUNCHED"
+ },
+ "stderr": "launch contract: gates satisfied; no model was loaded and no training was started\n"
+}

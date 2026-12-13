@@ -1,0 +1,45 @@
+{
+  "model": "Qwen/Qwen3.5-9B",
+  "student_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+  "dataset": "SZLHOLDINGS/frontier-mix-v6-rebalanced",
+  "dataset_revision": "13ea16866f0437c574e1f93a29f1d39facc219d5",
+  "corpus_sha256": "ed775602c0aff91338423f4ce0f721a27a4a729003d0e2d13ead0ff66a793cd8",
+  "accepted_examples": 48,
+  "train_jsonl": "/opt/dlami/nvme/szl_estate_lane/r30b_run/runs/r30b_v46s_20261213T202224Z/corpus/smoke_train.jsonl",
+  "method": "lora16",
+  "epochs": 1.0,
+  "lr": 5e-06,
+  "seqlen": 4096,
+  "pack": false,
+  "seed": 3407,
+  "enable_thinking": false,
+  "steps": 3,
+  "final_loss": 2.41980775197347,
+  "qwen35": {
+    "lora_targets": [
+      "in_proj_qkv",
+      "in_proj_z",
+      "in_proj_a",
+      "in_proj_b",
+      "out_proj",
+      "q_proj",
+      "k_proj",
+      "v_proj",
+      "o_proj",
+      "gate_proj",
+      "up_proj",
+      "down_proj"
+    ],
+    "architecture": {
+      "family": "qwen3_5",
+      "model_type": "qwen3_5_text"
+    },
+    "reasoning": {
+      "control": "enable_thinking",
+      "enable_thinking": false
+    },
+    "rows": 48
+  },
+  "launch_contract": "szl.forge.launch-contract/v1",
+  "training_authorization": "THIS_RECEIPT_IS_A_RUN_RECORD_NOT_A_PROMOTION"
+}
