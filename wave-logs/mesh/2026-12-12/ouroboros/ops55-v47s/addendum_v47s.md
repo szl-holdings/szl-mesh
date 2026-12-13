@@ -1,0 +1,9 @@
+# OPS55-V47S addendum — "execute use brev if we got" → fail-closed, rail down — 2026-12-13 18:18-18:27Z
+
+- Owner orders this lap (verbatim): "execute use brev if we got", "execute goooo'", "execute", "execute push the frontie rnow i want no gaps or bandaids" (the last was actioned in V46S).
+- Attempt: use the brev Blackwell directly. The ONLY seat-side path to brev is via Desktop Commander device `betterwithage` (0db48ea2-42bb-4903-be97-0244dd293851), whose WSL ssh's to the box. Seat sandbox has no ssh key/route (verified: no ssh binary, no ~/.ssh, no /mnt/c; sandbox has no internet beyond Mistral API).
+- Device polls (list_devices, UTC): 18:18Z Offline last-seen 24m; 18:19:51Z Offline 25m; 18:21:06Z Offline 27m + list_sessions error "No Desktop Commander device is currently online"; 18:22:41Z Offline 28m; 18:26:31Z Offline 32m. Five polls over ~9 minutes, all Offline.
+- Verdict: FAIL-CLOSED — "we got" brev = NO right now. Nothing fired, nothing armed, nothing touched. r30b remains STAGED_NOT_FIRED on brev (manifest disarmed in V46S, FIRE_DIGEST a44d4b3fac28eee6914013ff6b05a5daefd53596ad0cf82d58f22e6575214c61); stage_v46c contract package + smoke GREEN stand; Kimi V46S2 (SZL-KIMI-V46S2-ARM) verdict file C:/SZL/ops55_v46s/kimi_v46b.json still UNREAD on the device.
+- Seat-side integrity re-verified: szl-mesh main HEAD still 6afd0818745783ad2fd9d670516a889c13ca94df (ops55-v46s push.log, 18:16:26Z), no sibling commits atop; both ledgers carry OPS55-V46S marker exactly once (grep count 1/1 at 18:26:50Z).
+- Spend $0. No secrets printed. Zero stomp.
+- Unblock: restart Desktop Commander Remote on `betterwithage` (manage at https://mcp.desktopcommander.app/). On reconnect, next lap (v48s): read kimi_v46b.json → if FIRE, arm (FIRE_ARMED + new FIRE_DIGEST + arm_audit) → watcher 428140 fires launcher when gates green → smoke re-run → real ~250-step r30b → receipts → ledger.
