@@ -1,0 +1,9 @@
+head 98fc955cfa6bb978eb72ff047df66a0289479c61
+base_tree 091a54199c5d0fd47297b4179d838ba853be328f
+blob ops55_v37s_addendum.md exact=True c5f90c7e6a6b
+blob boxes_v37.txt exact=True 38018f167e79
+blob salad_census_v37.json exact=True 92af8fdb9ad7
+blob kimi_v37.json exact=True 07984f00e1a3
+blob hf_delta_v37.json exact=True 67cb7163a47a
+blob foreverhome_probe_v37.txt exact=True e1c01c0d9b07
+blob ops55_v37s_pack.py exact=True 452cccdc92dc

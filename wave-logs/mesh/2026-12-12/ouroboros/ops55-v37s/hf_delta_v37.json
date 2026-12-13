@@ -1,0 +1,21 @@
+{
+ "delta": "ops55-v37s HF frontier delta (hf_fs ls models/SZLHOLDINGS --limit 14 --sort lastModified, read-only)",
+ "utc": "2026-12-13T00:47:00Z",
+ "newest": [
+  "wave-logs (pub, 2026-12-13T00:45:38Z)",
+  "salad-flagship54-v1 (priv, 2026-12-13T00:44:57Z)",
+  "A11OY-MINI (pub, 987 dl)",
+  "salad-chaski-frontier-9b-op1-r49",
+  "r40",
+  "cosmos3-nano-vlm-forge-run2",
+  "r39dpo",
+  "r39",
+  "r38rs",
+  "r35cei",
+  "r34",
+  "r35",
+  "r37opc",
+  "salad-frontier-r37opc-challenger-lora"
+ ],
+ "note": "sibling seats active (flagship54 touched 00:44Z); ladder max still r49; no r30b+ artifacts from this seat"
+}

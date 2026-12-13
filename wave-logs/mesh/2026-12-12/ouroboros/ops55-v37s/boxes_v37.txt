@@ -1,0 +1,28 @@
+== v37s 2026-12-13T00:46:35Z ==
+-- brev box GPU --
+97887 MiB, 40587 MiB, 56666 MiB, 48 %, 35
+-- brev box procs --
+-- brev estate lane gate --
+VERDICT=HOLD (owner pipeline active or resources not clear)
+2026-12-13T00:46:42Z gate_check_v36
+free_mib=56666 util=48 owner_sft_procs=0 training_done_ready=no
+VERDICT=HOLD (owner pipeline active or resources not clear)
+-- forever-home GPU --
+@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
+@         WARNING: UNPROTECTED PRIVATE KEY FILE!          @
+@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
+Permissions 0777 for '/mnt/c/Users/steph/.ssh/fh_vibe_stephen' are too open.
+It is required that your private key files are NOT accessible by others.
+This private key will be ignored.
+Load key "/mnt/c/Users/steph/.ssh/fh_vibe_stephen": bad permissions
+stephen@100.113.110.60: Permission denied (publickey,password).
+-- forever-home sft/watch/flag --
+@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
+@         WARNING: UNPROTECTED PRIVATE KEY FILE!          @
+@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
+Permissions 0777 for '/mnt/c/Users/steph/.ssh/fh_vibe_stephen' are too open.
+It is required that your private key files are NOT accessible by others.
+This private key will be ignored.
+Load key "/mnt/c/Users/steph/.ssh/fh_vibe_stephen": bad permissions
+stephen@100.113.110.60: Permission denied (publickey,password).
+BOXES_DONE 2026-12-13T00:46:40Z
