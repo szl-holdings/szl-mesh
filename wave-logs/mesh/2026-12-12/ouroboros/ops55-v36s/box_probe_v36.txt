@@ -1,0 +1,11 @@
+== box probe 2026-12-13T00:29:02Z ==
+NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB, 25307 MiB, 71945 MiB, 48 %, 34
+ls: cannot access '/home/stephen/szl_sims/logs/': No such file or directory
+TRAINING_DONE_READY_ABSENT
+ 00:29:11 up  4:53,  0 users,  load average: 1.54, 1.31, 1.03
+/dev/root       117G  111G  6.1G  95% /
+== staging estate lane ==
+2026-12-13T00:29:18Z gate_check_v36
+free_mib=71945 util=44 owner_sft_procs=0 training_done_ready=no
+VERDICT=HOLD (owner pipeline active or resources not clear)
+BOX_BATCH_DONE 2026-12-13T00:29:16Z

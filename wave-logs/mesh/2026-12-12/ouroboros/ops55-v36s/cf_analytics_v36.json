@@ -1,0 +1,16 @@
+﻿{
+    "token_present":  true,
+    "analytics":  {
+                      "data":  {
+                                   "viewer":  {
+                                                  "zones":  [
+
+                                                            ]
+                                              }
+                               },
+                      "errors":  null
+                  },
+    "errors":  [
+
+               ]
+}

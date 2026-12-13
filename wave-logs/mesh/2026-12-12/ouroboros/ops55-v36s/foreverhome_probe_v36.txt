@@ -1,0 +1,22 @@
+﻿== forever-home probe 2026-12-12T19:29:47Z
+NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition, 97887 MiB, 52430 MiB, 44821 MiB, 95 %, 84
+---SFT---
+1959304 bash -c nvidia-smi --query-gpu=name,memory.total,memory.used,memory.free,utilization.gpu,temperature.gpu --format=csv,noheader; echo ---SFT---; pgrep -af entrypoints.sft | head -6; echo ---WATCH---; pgrep -af sft_watch | grep -v pgrep | head -3; echo ---LOGS---; ls -la ~/szl_sims/logs/ 2>&1 | head -12; test -f ~/szl_sims/logs/TRAINING_DONE_READY && echo FLAG_PRESENT || echo FLAG_ABSENT; echo ---UP---; uptime
+---WATCH---
+---LOGS---
+total 16560
+drwxrwxr-x  4 stephen stephen   12288 Dec 12 22:31 .
+drwxrwxr-x 84 stephen stephen   12288 Dec 13 00:29 ..
+-rw-rw-r--  1 stephen stephen      84 Dec  6 16:06 30c_autofie_lap105.log
+drwxrwxr-x  2 stephen stephen    4096 Dec  9 10:32 archive
+-rw-rw-r--  1 stephen stephen       0 Dec  6 05:31 BASELINE_SIM_DONE
+-rw-rw-r--  1 stephen stephen      46 Dec  8 00:57 chain_follow_p26.out
+-rw-rw-r--  1 stephen stephen   83747 Dec 11 17:55 cloudflared_quick.log
+-rw-rw-r--  1 stephen stephen    8346 Dec  6 17:50 cycle_publish.log
+-rw-rw-r--  1 stephen stephen       0 Dec 11 15:05 DHP_BASE_FIRED_LAP147
+-rw-rw-r--  1 stephen stephen   23445 Dec 13 00:20 dhp_base_lap147.log
+-rw-rw-r--  1 stephen stephen      73 Dec  6 11:59 dojo2.log
+FLAG_ABSENT
+---UP---
+ 00:29:50 up 1 day,  6:34, 98 users,  load average: 4.48, 3.82, 3.58
+

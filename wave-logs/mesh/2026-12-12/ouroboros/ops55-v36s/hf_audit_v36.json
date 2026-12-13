@@ -1,0 +1,59 @@
+{
+ "audit": "ops55-v36s HF org audit (read-only, via hugging_face_ba07.hf_fs ls)",
+ "utc": "2026-12-13T00:30:00Z",
+ "org": "SZLHOLDINGS",
+ "models": {
+  "count_listed": 229,
+  "newest": [
+   "salad-flagship54-v1 (priv, 2026-12-13T00:17:40Z)",
+   "wave-logs (pub)",
+   "A11OY-MINI (pub, 987 dl)",
+   "salad-chaski-frontier-9b-op1-r49 (priv)",
+   "r40 (pub)",
+   "cosmos3-nano-vlm-forge-run2 (pub, 25 dl, image-text-to-text)",
+   "r39dpo",
+   "r39",
+   "r38rs",
+   "r35cei",
+   "r34",
+   "r35",
+   "r37opc",
+   "szl-specdecode",
+   "salad-frontier-r37opc-challenger-lora (38 dl)",
+   "salad-frontier-r33-challenger-lora (32 dl)",
+   "r36",
+   "nemotron-evolved-r1-lora (34 dl)",
+   "salad-chaski-frontier-9b-champion-r20shrink25-lora (46 dl)",
+   "SZL-Nemotron-Mini-4B-Estate-v3",
+   "r33 (priv)",
+   "r30c-f (priv)"
+  ]
+ },
+ "datasets": {
+  "count_listed": 94,
+  "truncated": true,
+  "newest": [
+   "killinchu-osint-corpus (pub, 60084 dl)",
+   "wave-logs (priv, 14484 dl)",
+   "commander-bridge (pub)",
+   "szl-chaski-heldout-results-private (priv)",
+   "a11oy-state (priv)",
+   "wink-observatory-data (pub, 5631 dl)",
+   "frontier-54-runs (pub, 57540 dl)",
+   "readiness-runs (pub, 15701 dl)",
+   "szl-frontier-covenant (pub)",
+   "frontier-55-runs (pub)",
+   "szl-evidence (priv)",
+   "lutar-lean (pub)",
+   "szl-frontier-openprob-mix-v1 (pub, 974 dl)",
+   "khipu-scholars-sft-v2",
+   "rag-corpus-v2",
+   "governed-grounded-sft-v1",
+   "szl-distill-abstention-v3-calib"
+  ]
+ },
+ "spaces": {
+  "count_listed": 0
+ },
+ "note": "Frontier ladder advanced to r49 + flagship54 by sibling seats 2026-12-12T16:19Z. Nemotron lane live (Nemotron-Mini-4B-Estate-v3, nemotron-evolved-r1-lora). No mutations."
+}

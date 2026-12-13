@@ -1,0 +1,74 @@
+﻿{
+    "token_present":  true,
+    "zones":  [
+                  {
+                      "status":  "active",
+                      "paused":  false,
+                      "name":  "a-11-oy.com",
+                      "id":  "27911fb3d5ed874fdd4e844ed7f5e248"
+                  },
+                  {
+                      "status":  "active",
+                      "paused":  false,
+                      "name":  "a11oy.net",
+                      "id":  "6893093cd089c9994349bc16b0906006"
+                  },
+                  {
+                      "status":  "pending",
+                      "paused":  false,
+                      "name":  "szlholdings.com",
+                      "id":  "15a4ffb456d3d37d0cd139893f233546"
+                  }
+              ],
+    "routes":  [
+                   {
+                       "patterns":  [
+                                        "api.a-11-oy.com/v1/evidence-snapshot",
+                                        "atlas.a-11-oy.com/*",
+                                        "a-11-oy.com/api/a11oy/v1/*",
+                                        "a-11-oy.com/v1/*",
+                                        "a-11-oy.com/*",
+                                        "www.a-11-oy.com/*",
+                                        "a-11-oy.com/api/v2/*",
+                                        "inference.a-11-oy.com/v1/*",
+                                        "inference.a-11-oy.com/*",
+                                        "a-11-oy.com/api/estate/*"
+                                    ],
+                       "zone":  "a-11-oy.com",
+                       "count":  10
+                   },
+                   {
+                       "patterns":  [
+                                        "a11oy.net/api/estate/*",
+                                        "www.a11oy.net/*",
+                                        "a11oy.net/v1/*",
+                                        "a11oy.net/api/a11oy/v1/*"
+                                    ],
+                       "zone":  "a11oy.net",
+                       "count":  4
+                   },
+                   {
+                       "patterns":  {
+
+                                    },
+                       "zone":  "szlholdings.com",
+                       "count":  0
+                   }
+               ],
+    "graphql_sample":  {
+                           "data":  null,
+                           "errors":  [
+                                          {
+                                              "message":  "error parsing args for \"httpRequests1dGroups\": filter: date_geq: date format should be \u00272006-01-02\u0027",
+                                              "path":  null,
+                                              "extensions":  {
+                                                                 "timestamp":  "2026-12-13T00:29:13.86907013Z",
+                                                                 "ray_id":  "a690da714a94434a-EWR"
+                                                             }
+                                          }
+                                      ]
+                       },
+    "errors":  [
+
+               ]
+}

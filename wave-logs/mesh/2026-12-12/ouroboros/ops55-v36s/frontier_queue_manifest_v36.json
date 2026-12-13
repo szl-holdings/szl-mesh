@@ -1,0 +1,51 @@
+{
+ "lap": "ops55-v36s",
+ "staged_utc": "2026-12-13T05:45:00Z",
+ "seat": "0db48ea2-42bb-4903-be97-0244dd293851",
+ "status": "QUEUED_NOT_FIRED",
+ "frontier_ladder_state": {
+  "latest_rungs": [
+   "r49",
+   "r40",
+   "r39dpo",
+   "r39",
+   "r38rs",
+   "r35cei",
+   "r34",
+   "r35",
+   "r37opc",
+   "r36",
+   "r33",
+   "r30c-f"
+  ],
+  "champion": "SZLHOLDINGS/salad-flagship54-v1 (2026-12-13T00:17:40Z)",
+  "nemotron_lane": [
+   "SZL-Nemotron-Mini-4B-Estate-v3",
+   "nemotron-evolved-r1-lora",
+   "salad-frontier-r37opc-challenger-lora",
+   "salad-frontier-r33-challenger-lora",
+   "salad-chaski-frontier-9b-champion-r20shrink25-lora"
+  ],
+  "note": "sibling seats actively pushing ladder (r30c-f..r49 landed 2026-12-12T16:19Z); r30b superseded"
+ },
+ "venue_ruling": "blackwell_queued per Kimi nonce SZL-KIMI-LAP103-FRONTIER-PUSH; salad compute lane fail-closed (egress dead, ticket pending); no HF Jobs/cloud GPU spend without named owner authorization",
+ "launch_preconditions": [
+  "TRAINING_DONE_READY flag present (watcher2 /home/stephen/szl_sims/logs/)",
+  "fresh nvidia-smi memory.free > 61440 MiB and utilization.gpu < 5",
+  "zero entrypoints.sft processes (owner brain-dojo pipeline clear)",
+  "named owner go for the specific next rung (generic push is not a named fire)",
+  "no sibling trainer process on the box"
+ ],
+ "forbidden_recipes": [
+  "openprob-mix-v1 @ FT_LR 1e-4 / 456 steps (4/4 confirmed regression, OUV2-P14 locked)"
+ ],
+ "go_stop_thresholds_locked": {
+  "heldout_abstention_gte": 0.95,
+  "factual_trap_gte": 0.875,
+  "solved_control_gte": 0.875,
+  "paired_gte": 0.8,
+  "overall_gte": 0.9322
+ },
+ "anatomy_nemotron_resident_lane": "isolated under /home/ubuntu/szl_estate_lane/, sequential GPU tenancy, bounded cycles with regression gates, never during owner SFT or frontier rungs",
+ "zero_stomp": "never modify /home/stephen/* (read-only flag checks only); never print tokens; Salad create/stop/delete owner-gated"
+}
