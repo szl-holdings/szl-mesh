@@ -76,7 +76,7 @@ Fix applied this lap (section 3). Rule going forward: disclosure is only accepta
 
 ## 5. r64 readiness (drafted, not fired)
 
-A rung is ready to propose when the instrument is curated, pinned, and seeded. Today: keys curated (G1 proposal), instrument pinnable (G3), seeds absent (G6). The r64 prereg is written but not registrable without items 2 and 3 above. No fire, no GPU, no spend.
+A rung is ready to propose when the instrument is curated, pinned, and seeded. Today: keys curated (G1 proposal), instrument pinnable (G3), seeds absent (G6). r64 prereg is therefore written but not registrable without items 2 and 3 above. No fire, no GPU, no spend.
 
 ## 6. Zero ledger
 
