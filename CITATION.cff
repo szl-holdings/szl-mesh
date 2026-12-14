@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata in this file."
+title: "szl-mesh"
+abstract: "Deterministic disconnected-state CRDT convergence command. Source authority per archive-portfolio-v2."
+type: software
+authors:
+  - name: "SZL Holdings"
+repository-code: "https://github.com/szl-holdings/szl-mesh"
+license: Apache-2.0

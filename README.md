@@ -3,6 +3,17 @@
 **SZL-MESH node runtime**: convergent CRDT + two-track state + doctrine-pinned DSSE
 receipts + doctrine-gated enrollment.
 
+## Scope and data boundary
+
+The repository carries receipts emitted by mesh runs under `wave-logs/mesh/`; it is not the package source. No input-data acceptance rules are stated. Non-clinical status, patient-data or PHI acceptance, and synthetic-only operation are UNKNOWN.
+
+## What this is NOT
+
+- This repository is not the package source or the build source for the published PyPI distribution.
+- The installable distribution identified by the excerpt is `szl-mesh` `0.1.0`; other versions are not stated.
+- Python 3.10 or later is required.
+- Clinical-use status and rules for patient data, PHI, or synthetic-only operation are not stated and are UNKNOWN.
+
 ```
 pip install szl-mesh==0.1.0
 ```
