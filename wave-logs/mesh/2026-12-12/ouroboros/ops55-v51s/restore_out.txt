@@ -1,0 +1,23 @@
+RESTORE 2026-12-13T22:17:44Z
+== dirs ==
+total 20
+drwxrwxr-x 5 ubuntu ubuntu 4096 Dec 13 22:17 .
+drwxrwxr-x 3 ubuntu ubuntu 4096 Dec 13 22:17 ..
+drwxrwxr-x 2 ubuntu ubuntu 4096 Dec 13 22:17 hf
+drwxrwxr-x 2 ubuntu ubuntu 4096 Dec 13 22:17 quarantine_v50s
+drwxrwxr-x 2 ubuntu ubuntu 4096 Dec 13 22:17 runs
+== disk ==
+/dev/mapper/vg.01-lv_ephemeral  1.7T   18M  1.7T   1% /opt/dlami/nvme
+== patch watcher -> v41d (dynamic szl_surface exemption) ==
+V41D_MD5=52c36e3caf218856acf529789b9034d6
+WATCHER_SYNTAX_OK
+52c36e3caf218856acf529789b9034d6  /home/ubuntu/szl_estate_lane/r30b_run/gate_watch_v41.sh
+== compete logic dry test ==
+compete_now=0 (expect 0: only surface procs on GPU)
+== rebuild venv46 (detached) ==
+venv rebuild launched pid=8471
+== home lane md5s ==
+e9e863cd248db195f7c826807fbc7104  /home/ubuntu/szl_estate_lane/r30b_run/launch_r30b_v41.sh
+4c43f419d6df8dd5b26c786ed1758ebb  /home/ubuntu/szl_estate_lane/r30b_run/run_manifest_v40.json
+34719f1a28f695079b27b0b806b4ceef2d18d219c9f23be3d80de663c82ac656
+/tmp/restore_v51.sh: line 48: RESTORE_DONE: command not found
