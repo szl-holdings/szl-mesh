@@ -1,0 +1,20 @@
+CASE A real decline 700MiB/min from 20GiB
+  latch=True
+  DISK_GUARD RAISED 2026-12-14T06:44:04+00:00
+    / free=10.43GiB slope=700.00MiB/min samples=15 eta_to_floor=3.6 min below_floor=False
+  raised_count=1 first_raised=2026-12-14T06:44:04+00:00
+  floor=8GiB warn_eta=45min window=60min
+CASE B single outlier sample, tape flat
+  latch=False
+  DISK_GUARD CLEARED
+CASE C recovery, flat and high
+  latch=False
+  DISK_GUARD OK root_free=30.00GiB floor=8GiB
+CASE D already below floor, flat tape
+  latch=True
+  DISK_GUARD RAISED 2026-12-14T06:44:04+00:00
+    / free=6.00GiB slope=0.00MiB/min samples=15 eta_to_floor=None min below_floor=True
+  raised_count=2 first_raised=2026-12-14T06:44:04+00:00
+  floor=8GiB warn_eta=45min window=60min
+OUTBOX items=1
+VERDICT A raised, B silent (robust to one outlier), C cleared, D raised on level alone

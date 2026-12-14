@@ -1,0 +1,16 @@
+lap219 cron state
+utc=2026-12-14T06:44:04Z
+22
+1:# lap215: passive joule meter and health probe, supervised by cron
+3:# lap230 daily seat: bucket janitor retention sweep (owner stack directive 2026-12-13; receipts to wave-logs bucket-janitor)
+5:@reboot /bin/bash /home/ubuntu/szl-lane/bin/run_meter.sh >> /home/ubuntu/szl-lane/power/cron.log 2>&1
+6:*/5 * * * * /bin/bash /home/ubuntu/szl-lane/bin/run_meter.sh >> /home/ubuntu/szl-lane/power/cron.log 2>&1
+10:0 9 * * * /opt/szl/venv/bin/python /home/ubuntu/szl_bucket_janitor.py >> /home/ubuntu/szl_bucket_janitor_cron.log 2>&1
+13:@reboot /bin/bash /home/ubuntu/r62/v6/run_supervisor_prod.sh
+14:*/5 * * * * /bin/bash /home/ubuntu/r62/v6/run_supervisor_prod.sh
+15:# lap218: durable alert outbox plus idle-burn meter (idle dollars, not joules)
+16:*/5 * * * * /usr/bin/python3 /home/ubuntu/szl-lane/bin/alert_outbox.py --spool >> /home/ubuntu/szl-lane/health/outbox.cron.log 2>&1
+17:*/5 * * * * /usr/bin/python3 /home/ubuntu/szl-lane/bin/alert_outbox.py --flush >> /home/ubuntu/szl-lane/health/outbox.cron.log 2>&1
+18:23 * * * * /usr/bin/python3 /home/ubuntu/szl-lane/bin/idle_burn.py --window-min 60 --threshold-usd 2.0 >> /home/ubuntu/szl-lane/health/idle_burn.cr
+20:*/5 * * * * /usr/bin/python3 /home/ubuntu/szl-lane/bin/disk_guard.py --sample --quiet >> /home/ubuntu/szl-lane/health/disk_guard.cron.log 2>&1
+22:50 * * * * /usr/bin/python3 /home/ubuntu/szl-lane/bin/outbox_rollup.py --run >> /home/ubuntu/szl-lane/health/outbox_rollup.cron.log 2>&1

@@ -1,0 +1,88 @@
+{
+  "evidence_files": {
+    "lap219_cron.txt": {
+      "bytes": 1497,
+      "sha256": "83f91c1a05fef6ac55a20c7f0b40d5f611b85700ff39ed9728091876ab58fdb0"
+    },
+    "lap219_diskguard.txt": {
+      "bytes": 837,
+      "sha256": "b2150505e169fb0c7216e0422309d3c90f441fb5209e906aea81caf0b07648ae"
+    },
+    "lap219_rollup.txt": {
+      "bytes": 1003,
+      "sha256": "61adfdc5f62fa9535ba02f596424214f9b78c91cfb62ac4bd2142af7b6627f83"
+    },
+    "lap219_runtime.txt": {
+      "bytes": 652,
+      "sha256": "57e7d1b80608febd9e96aebf5af0cc84dc9653813a9f99473860583784a9f7c4"
+    },
+    "lap219_scripts.sha256": {
+      "bytes": 404,
+      "sha256": "dde778c420255a4e293d172173e393e4b3d33b8d0db44039f8dc5627afe9fd3a"
+    },
+    "lap219_supervision.txt": {
+      "bytes": 1956,
+      "sha256": "509fbc07d747c419307796a5c46801046c95727b5b5c6e954a10e4692b4cfe28"
+    }
+  },
+  "generated_at": "2026-12-14T06:45:00Z",
+  "honesty": [
+    "No node stop, start, reset, delete or reboot was issued by this seat.",
+    "Nothing outside the lane was deleted: the rollup moves files inside power/outbox and the guard only reads statvfs.",
+    "No merge, no promotion, no fire, no secret printed, no public exposure. The endpoint is still absent and that is still the one real gap.",
+    "The 22:37Z disk drop was attributed to a sibling model pull in the LAP218 record. That pull was real and writing into root at the time, and by 00:57Z the sibling had moved it to the NVMe behind a symlink, which is why root recovered and why the directory now reports 91 MiB of root usage against 19 GB on the NVMe. The attribution stands for the window it described; the present state is different and is stated as such.",
+    "Spend is still zero: no paid call, no GPU reservation change."
+  ],
+  "items": [
+    {
+      "detail": "bin/disk_guard.py samples free bytes on / and /opt/dlami/nvme into an append-only tape, fits a Theil-Sen median of pairwise slopes over a 60 minute window, requires the window to have actually lost at least 512 MiB before it believes the slope, and raises when the projected time to an 8 GiB floor is 45 minutes or less, or when free is already below the floor. It writes health/DISK_GUARD.txt and health/disk_guard.json, and spools a payload into the same outbox so the warning travels the same retried path. It deletes nothing and touches no sibling path. Least squares was the obvious choice and was wrong: a single outlier sample tilted the fit enough to invent an alarm, which case B in the evidence proves the shipped version no longer does.",
+      "id": "A",
+      "measured_now": "root free 18.54 GiB, NVMe 1388.92 GiB, latent, no latch",
+      "name": "disk projection guard (lead time, not a level alarm)",
+      "status": "BUILT_SHIPPED_CRON_EVERY_5MIN"
+    },
+    {
+      "detail": "bin/outbox_rollup.py folds the oldest pending payloads beyond a 12 item cap and a 6 item keep margin into power/outbox/rolled/ unchanged, and writes one rollup payload naming them by id, kind and first body line, with the newest body carried verbatim. Nothing is deleted and nothing is edited: the folded originals stay on disk for audit. Applied once at 06:44Z: pending 27 -> 7, folded 21, kept 6, rolled 21.",
+      "id": "B",
+      "name": "outbox rollup (bounded spool while no endpoint exists)",
+      "not_claimed": "this does not deliver anything; it only stops an undelivered queue from growing without bound",
+      "status": "BUILT_SHIPPED_CRON_HOURLY_APPLIED_ONCE"
+    },
+    {
+      "detail": "The box has one boot since 22:14Z and 8 h 29 m uptime; the meter daemon is still pid 1242 with a state file 0.2 s old; the alert log carries 130 RAISED lines and 6 CLEARED, the last clear at 01:10Z; cron went from 18 to 22 lines with the sibling lines intact (meter @reboot and */5, the r62 supervisor pair, the lap230 bucket janitor, the lap218 outbox pair and the hourly idle burn). The 22:37Z disk excursion has since reversed on its own: root is back to 19 GiB free at 85 percent.",
+      "id": "C",
+      "name": "eight hours unattended, measured rather than assumed",
+      "status": "OBSERVED"
+    }
+  ],
+  "lap": "LAP219",
+  "measured": {
+    "alert_clears_logged": 6,
+    "alert_raises_logged": 130,
+    "cron_lines_after": 22,
+    "cron_lines_before": 18,
+    "disk_floor_gib": 8,
+    "idle_burn_60m_share_pct": 5.83,
+    "idle_burn_60m_usd": 0.5332,
+    "idle_burn_util_mean_pct": 71.01,
+    "nvme_free_gib_now": 1388.92,
+    "outbox_pending_after_rollup": 7,
+    "outbox_pending_before_rollup": 27,
+    "outbox_rolled": 21,
+    "root_free_gib_now": 18.54,
+    "uptime_hours": 8.48,
+    "warn_eta_min": 45,
+    "window_min": 60
+  },
+  "owner_directive": "execute desktop commadner in push thr forntier now",
+  "tests": {
+    "byte_identity": "md5 of every shipped file matched the local build before execution (disk_guard a154d98c, outbox_rollup 96ad2fb1, install219 2b308c44) and was re-checked with md5sum on the node after scp",
+    "disk_guard_behaviour": "case A decline 700 MiB/min raised with eta 3.6 min; case B one wild outlier sample stayed silent and cleared; case C flat and high cleared; case D below floor with a flat tape raised on level alone",
+    "disk_guard_cooldown": "a second evaluation inside the one hour cooldown produced no second payload",
+    "rollup_behaviour": "dry run folded nothing, real run folded 21 and kept 6, second run reported idle, originals present in rolled/",
+    "rollup_lossless": "every folded payload moved unchanged; the rollup body lists each id, kind, created_at and the first 600 characters of its body"
+  },
+  "title": "lead time instead of a level alarm: disk projection guard, bounded outbox, eight hours of unattended evidence",
+  "verdict": "GREEN_ON_BOTH_INSTRUMENTS_WITH_ONE_NAMED_GAP_STILL_OPEN",
+  "why_this_lap": "Last night root fell from 13 GiB free to 5.7 GiB in six minutes and the first instrument to notice was the health probe, which reports the state it is already in. The outbox also grew to 27 undeliverable payloads with no endpoint, one every five minutes. A level alarm has no lead time and an unbounded queue has no order. Both are fixed here."
+}
