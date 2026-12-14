@@ -1,0 +1,11 @@
+gate_watch_v41.log tail (watcher v41d pid 11757), 2026-12-14:
+2026-12-14T06:20:12Z sha_ok=1 status=FIRE_ARMED free=62185 util=89 compete=1 sft=0 -> RED util_89
+2026-12-14T06:23:12Z sha_ok=1 status=FIRE_ARMED free=62185 util=100 compete=1 sft=0 -> RED util_100
+2026-12-14T06:29:13Z sha_ok=1 status=FIRE_ARMED free=62185 util=0 compete=1 sft=0 -> RED compete
+2026-12-14T06:31:13Z sha_ok=1 status=FIRE_ARMED free=90135 util=0 compete=0 sft=0 -> READY
+2026-12-14T06:31:13Z FIRING launcher (last fire 1797228103)
+2026-12-14T06:35:09Z sha_ok=1 status=FIRE_ARMED free=71879 util=42 compete=1 sft=0 -> RED util_42
+2026-12-14T06:38:09Z sha_ok=1 status=FIRE_ARMED free=71879 util=42 compete=1 sft=0 -> RED util_42
+2026-12-14T06:39:09Z sha_ok=0 status=FIRED_COMPLETE_R30B free=71879 util=43 compete=1 sft=0 -> RED digest_mismatch_disarmed
+2026-12-14T06:40:09Z sha_ok=0 status=FIRED_COMPLETE_R30B free=71879 util=43 compete=1 sft=0 -> RED digest_mismatch_disarmed
+launcher v5 launch_v46.log: run 063113Z smoke 3/3 loss 2.42 receipt written, then 2026-12-14T06:34:04Z ABORT gates RED pre-rung (fail-closed)
