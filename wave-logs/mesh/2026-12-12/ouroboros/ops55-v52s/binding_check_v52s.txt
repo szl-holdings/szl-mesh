@@ -1,0 +1,5 @@
+Read-only binding re-verify per Kimi V52S-LAP required action (2026-12-14T07:01Z):
+eval_run_v52s.sh md5 d6aedf10104a8f9c2596da8aa86d3121 (unchanged); eval_watch_v52s.sh md5 2ba99f617ea8d3cf3cfb7cf518a02017 (unchanged)
+eval_v52s/eval_gate_v5_2v3.py sha256 cc9c8b07967a58c64d642ccf39edd7e87c13e662a089cc94896985208aaa854b; probes.jsonl 10dd1a40...; scoring.py f7c01564... (pins OK)
+runner binds candidate=$NV/runs/r30b_v46s_20261214T060143Z/rung_ckpt, base=Qwen3.5-9B@c2022362..., incumbent=m_salad-chaski-frontier-9b-op1-r20-shrink25/final, out=eval_v52s/receipt_r30b_go_v52s.json, label OPS55-V52S-GO-R30B
+watcher pid 575458 alive; last tick 2026-12-14T07:00:59Z free=56582 util=41 compete=1 sft=0 lock=0 done=0 -> RED (waiting, G129)
