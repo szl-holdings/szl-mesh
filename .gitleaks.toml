@@ -1,0 +1,7 @@
+title = "szl-mesh gitleaks config"
+
+[allowlist]
+description = "historical public cosign keyid in file deleted at current head; not a credential"
+paths = [
+  '''src/sovereign/szl_mesh_agent\.py'''
+]
