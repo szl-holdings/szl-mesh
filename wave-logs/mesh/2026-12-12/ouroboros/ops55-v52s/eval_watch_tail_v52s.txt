@@ -1,0 +1,4 @@
+eval_watch_v52s.log first ticks (watcher pid 575458):
+2026-12-14T06:46:58Z free=54104 util=43 compete=1 sft=0 lock=0 done=0 -> RED
+gate_watch_v41 (rung watcher pid 11757) meanwhile: 2026-12-14T06:45:10Z/06:46:10Z sha_ok=0 status=FIRED_COMPLETE_R30B -> RED digest_mismatch_disarmed (refire loop stopped)
+GPU at 06:52Z: surface 1036/1044 (exempt) + sibling 549119 and 574954 (18250 MiB each, r62-lane evals, UNTOUCHED), util 100% -> our eval waits
