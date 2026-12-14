@@ -1,0 +1,20 @@
+{
+  "model": "Qwen/Qwen3.5-9B",
+  "student_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+  "dataset": "SZLHOLDINGS/frontier-mix-v6-rebalanced",
+  "dataset_revision": "13ea16866f0437c574e1f93a29f1d39facc219d5",
+  "corpus_sha256": "9a92d640f1ffceaffc1828e457a160c12e70dcb071c7d7481aa585da90dca035",
+  "accepted_examples": 7799,
+  "train_jsonl": "/opt/dlami/nvme/szl_estate_lane/r30b_run/runs/r30b_v46s_20261214T060143Z/corpus/train.jsonl",
+  "method": "lora16",
+  "epochs": 0.5122950819672131,
+  "lr": 5e-06,
+  "seqlen": 4096,
+  "pack": false,
+  "seed": 3407,
+  "enable_thinking": false,
+  "steps": 250,
+  "final_loss": 1.8517046661376952,
+  "launch_contract": "szl.forge.launch-contract/v1",
+  "training_authorization": "THIS_RECEIPT_IS_A_RUN_RECORD_NOT_A_PROMOTION"
+}
