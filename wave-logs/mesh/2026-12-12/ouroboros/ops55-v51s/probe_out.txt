@@ -1,0 +1,21 @@
+    PID    PPID ELAPSED 
+ 153193       1     176 /opt/szl/venv/bin/python /home/ubuntu/r62/eval_gate_v5_2v.py --execute --candidate /home/ubuntu/r62/runs/r62_lam0_20261213T175118Z/final --incumbent /home/ubuntu/szl_models/m_salad-chaski-frontier-9b-op1-r20-shrink25/final --evaldir /home/ubuntu/r62/v2eval --base /home/ubuntu/szl_models/Qwen3.5-9B --out /home/ubuntu/r62/eval_v2_132cell_lam0_vs_incumbent.json --lap-label LAP231-WEB-r62-v2-widened-lam0
+---
+1036, 3552 MiB
+1044, 3552 MiB
+153193, 18250 MiB
+---
+25373 MiB, 97887 MiB, 41 %
+---
+2026-12-14T00:14:57Z sha_ok=1 status=FIRE_ARMED free=90135 util=0 compete=0 sft=0 -> READY 
+2026-12-14T00:14:57Z READY but cooldown (last fire 1797207116)
+2026-12-14T00:15:57Z sha_ok=1 status=FIRE_ARMED free=71879 util=41 compete=1 sft=0 -> RED util_41
+2026-12-14T00:16:57Z sha_ok=1 status=FIRE_ARMED free=71879 util=41 compete=1 sft=0 -> RED util_41
+2026-12-14T00:17:57Z sha_ok=1 status=FIRE_ARMED free=71879 util=41 compete=1 sft=0 -> RED util_41
+---
+NO_LOCK
+---
+MANIFEST_OK
+2026-12-14T00:11:56Z gates free=90135 util=0 compete=1 sft=0
+2026-12-14T00:11:56Z ABORT gates RED at entry
+00:18:40

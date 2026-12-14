@@ -1,0 +1,5 @@
+STACK_OK 2.11.0+cu128 cuda True tf 5.22.2 trl 1.17.1 peft 0.21.2 ds 5.2.0 hub 2.7.0
+STACK_CHECK_RC=0
+VENV_BUILD_END 2026-12-13T22:19:15Z
+EXIT: 0
+11165 bash -c tail -3 /opt/dlami/nvme/szl_estate_lane/r30b_run/venv_install_v51.log 2>/dev/null; echo "EXIT: $(cat /opt/dlami/nvme/szl_estate_lane/r30b_run/venv_build_exit.txt 2>/dev/null || echo pending)"; pgrep -af rebuild_venv46 | head -2

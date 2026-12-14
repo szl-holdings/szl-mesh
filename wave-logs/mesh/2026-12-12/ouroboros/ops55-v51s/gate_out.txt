@@ -1,0 +1,13 @@
+GATE 2026-12-13T22:20:36Z
+11757 bash gate_watch_v41.sh
+13539 bash -c L=/home/ubuntu/szl_estate_lane/r30b_run; echo "GATE $(date -u +%FT%TZ)"; pgrep -af gate_watch_v41.sh; tail -5 $L/gate_watch_v41.log; echo "-- launch:"; tail -4 $L/launch_v46.log 2>/dev/null; ls /opt/dlami/nvme/szl_estate_lane/r30b_run/runs/ 2>/dev/null
+2026-12-13T22:00:08Z sha_ok=1 status=FIRE_ARMED free=61821 util=88 compete=1 sft=0 -> RED util_88
+2026-12-13T22:01:08Z sha_ok=1 status=FIRE_ARMED free=61821 util=59 compete=1 sft=0 -> RED util_59
+2026-12-13T22:02:08Z sha_ok=1 status=FIRE_ARMED free=61821 util=65 compete=1 sft=0 -> RED util_65
+2026-12-13T22:19:41Z sha_ok=1 status=FIRE_ARMED free=90135 util=0 compete=0 sft=0 -> READY 
+2026-12-13T22:19:41Z FIRING launcher (last fire 1797198780)
+-- launch:
+2026-12-13T22:19:41Z launcher v46 start RUN=/opt/dlami/nvme/szl_estate_lane/r30b_run/runs/r30b_v46s_20261213T221941Z
+MANIFEST_OK
+2026-12-13T22:19:41Z gates free=90135 util=0 compete=1 sft=0
+2026-12-13T22:19:41Z ABORT gates RED at entry

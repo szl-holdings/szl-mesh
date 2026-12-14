@@ -1,0 +1,10 @@
+SYNTAX_OK
+b4e2111beb4e869a8be45a58afe12aa7  /home/ubuntu/szl_estate_lane/r30b_run/launch_r30b_v41.sh
+b4e2111beb4e869a8be45a58afe12aa7  /home/ubuntu/szl_estate_lane/r30b_run/launch_r30b_v46.sh
+NO_LOCK
+11757 bash gate_watch_v41.sh
+157145 bash -c L=/home/ubuntu/szl_estate_lane/r30b_run; cp $L/launch_r30b_v41.sh $L/launch_r30b_v41.sh.bak-v5; cp /tmp/launch_v5.sh $L/launch_r30b_v41.sh; cp /tmp/launch_v5.sh $L/launch_r30b_v46.sh; chmod +x $L/launch_r30b_v41.sh $L/launch_r30b_v46.sh; bash -n $L/launch_r30b_v41.sh && echo SYNTAX_OK; md5sum $L/launch_r30b_v41.sh $L/launch_r30b_v46.sh; ls $L/FIRE_LOCK 2>/dev/null || echo NO_LOCK; pgrep -af gate_watch_v41.sh; nvidia-smi --query-gpu=memory.used,memory.total,utilization.gpu --format=csv,noheader; nvidia-smi --query-compute-apps=pid,used_memory --format=csv,noheader
+25373 MiB, 97887 MiB, 41 %
+1036, 3552 MiB
+1044, 3552 MiB
+153193, 18250 MiB
