@@ -1,0 +1,6 @@
+State snapshot 2026-12-14T14:22Z (seat 0db48ea2, order: check if things are moving, work in parallel with dev, fully operational):
+THINGS ARE MOVING: parallel dev v52 arm (gate_watch_v52.sh v52d md5 1060943313c0f9f256e3ffcec6ed0ad2, pids 738440/738692, own manifest run_manifest_v52.json + FIRE_DIGEST_v52, launch_r30b_v52.sh) is refiring r30b as r30b_v52s_*: 5 completed 250/250 train_exit=0 (113156Z,120123Z,123149Z,130121Z,133057Z), 6th r30b_v52s_20261214T140030Z training at ~192/250 pid 1075679 27944 MiB, GPU util ~100% compete=1.
+OUR lane files md5-verified UNCHANGED: gate_watch_v41.sh v41d 52c36e3c..., launch_r30b_v41/v46.sh v5 b4e2111b..., run_manifest_v40.json sha e40a689f... FIRED_COMPLETE_R30B (rung watcher 11757 RED digest_mismatch_disarmed, refire loop stopped by design); 8 canonical runs 250/250 rc=0 (canonical r30b_v46s_20261214T060143Z).
+OUR GO eval (V52S) watcher was RED throughout (0 READY) due to dev training; now v2 sustained-quiet watcher armed (see watcher_patch_v53s.txt).
+Web surfaces checked via Edge (user logged in) on device: github.com/szl-holdings/szl-mesh wave-logs ouroboros dir + huggingface.co/SZLHOLDINGS opened; API readback already verified ops55-v51s 20/20 EXACT, ops55-v52s 4/4 EXACT; mesh HEAD 14d1e351b788c5f354ba22d098feac0db9669ab3.
+spend $0; zero-stomp intact (no dev/sibling files or procs touched)
