@@ -1,0 +1,6 @@
+OPS55-V51S receipt push chain (seat 0db48ea2, 2026-12-14 ~06:50Z)
+pre-V51S mesh HEAD: 638ed6273eef9cd0cb8d910e20fd28e88500c694 (post V50S)
+batch1 commit 225735eefdd150dcf63fcb2363b256e9a66a3bce (4 files: runs_summary_v51s.txt, train_receipt_canonical.json, heartbeat_canonical.json, md5s_flip_v51s.txt)
+batch2 commit 10b9a4e112e16622ce2593f5e05f2cc061bc1a8c (3 files: gate_tail_v51s.txt, box_state_v51s.txt, eval_prep_v51s.txt)
+prior in-dir pushes (pre-compaction): arm_out.txt deploy5_out.txt edit_v5_out.txt facts_out.txt gate_out.txt kimi_v51.json launch_r30b_v46_v5.sh live_out.txt poll_out.txt probe_out.txt restore_out.txt venv_poll_out.txt
+push.log blob sha: <PUSHLOG_BLOB>
