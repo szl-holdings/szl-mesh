@@ -1,0 +1,27 @@
+==FIRE 2026-12-14T14:39:55Z==
+==DUP_CHECK==
+NO_MARKERS
+NO_ACTIVE_EVAL
+==GATES==
+free=62185
+sft=0 0
+==HASHES==
+bash: line 7: [: 0
+0: integer expression expected
+cc9c8b07967a58c64d642ccf39edd7e87c13e662a089cc94896985208aaa854b  /home/ubuntu/szl_estate_lane/r30b_run/eval_v52s/eval_gate_v5_2v3.py
+10dd1a40c87830d9247468146e45765c38395820cdf516ce41865a8f60fc6de0  /home/ubuntu/szl_estate_lane/r30b_run/eval_v52s/probes.jsonl
+f7c015641f4b8aacbd5ba8eeba20ef7b18938129aff2df6724ef3398e25d0e30  /home/ubuntu/szl_estate_lane/r30b_run/eval_v52s/scoring.py
+d6aedf10104a8f9c2596da8aa86d3121  /home/ubuntu/szl_estate_lane/r30b_run/eval_run_v52s.sh
+==PID==
+1122472
+1122472 /opt/dlami/nvme/szl_estate_lane/r30b_run/venv46/bin/python /home/ubuntu/szl_estate_lane/r30b_run/eval_v52s/eval_gate_v5_2v3.py --execute --candidate /opt/dlami/nvme/szl_estate_lane/r30b_run/runs/r30b_v46s_20261214T060143Z/rung_ckpt --base /opt/dlami/nvme/szl_estate_lane/r30b_run/runs/r30b_v46s_20261214T060143Z/hf/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a --incumbent /home/ubuntu/szl_models/m_salad-chaski-frontier-9b-op1-r20-shrink25/final --evaldir /home/ubuntu/szl_estate_lane/r30b_run/eval_v52s --out /home/ubuntu/szl_estate_lane/r30b_run/eval_v52s/receipt_r30b_go_v52s.json --lap-label OPS55-V52S-GO-R30B
+==RUNLOG==
+_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `fused_recurrent_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+44008 MiB, 100 %
+1036, 3552 MiB
+1044, 3552 MiB
+1111488, 27944 MiB
+1122472, 18172 MiB
