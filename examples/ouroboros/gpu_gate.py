@@ -7,6 +7,13 @@ import argparse
 import json
 import os
 import subprocess
+import sys
+
+try:
+    from . import approval_check as _approval_check
+except ImportError:
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import approval_check as _approval_check
 
 MIN_FREE_MIB = 61440
 MAX_UTIL_PCT = 5
@@ -55,6 +62,8 @@ def check_gpu_gate(
     state_dir: str,
     min_free_mib: float = MIN_FREE_MIB,
     max_util_pct: float = MAX_UTIL_PCT,
+    allowed_signers=None,
+    now=None,
 ) -> dict:
     """Evaluate all fail-closed GPU gate checks without changing any state."""
     gpu = probe_gpu()
@@ -62,16 +71,16 @@ def check_gpu_gate(
 
     lane_lock_free = not os.path.exists(os.path.join(state_dir, LANE_LOCK_NAME))
 
-    owner_armed = False
-    marker_path = os.path.join(state_dir, OWNER_ARMED_NAME)
+    # The legacy owner_armed.marker "yes" file is agent-writable and is NOT
+    # trusted. Arming requires a signed owner approval record (see
+    # approval_check.py); any verification problem fails closed.
     try:
-        if os.path.exists(marker_path):
-            with open(marker_path, 'r', encoding='utf-8') as marker_file:
-                owner_armed = any(
-                    line.strip().lower() == 'yes' for line in marker_file
-                )
-    except Exception:
-        owner_armed = False
+        owner_armed, approval_reason = _approval_check.verify_owner_approval(
+            state_dir, allowed_signers=allowed_signers, now=now
+        )
+    except Exception as exc:
+        owner_armed, approval_reason = False, 'approval check failed closed: ' + str(exc)[:120]
+    legacy_marker_present = os.path.exists(os.path.join(state_dir, OWNER_ARMED_NAME))
 
     free_mib_ok = gpu['free_mib'] >= min_free_mib
     util_ok = gpu['util_pct'] < max_util_pct
@@ -88,7 +97,11 @@ def check_gpu_gate(
     if not lane_lock_free:
         reasons.append('Lane lock is present: ' + LANE_LOCK_NAME)
     if not owner_armed:
-        reasons.append('Owner armed marker is missing or not named-yes')
+        reasons.append('Owner approval not verified: ' + approval_reason)
+        if legacy_marker_present:
+            reasons.append(
+                'Legacy owner_armed.marker ignored: agent-writable files are not approval'
+            )
     if not free_mib_ok:
         reasons.append(
             'Free GPU memory %.1f MiB is below required %.1f MiB'
