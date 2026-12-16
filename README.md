@@ -27,7 +27,10 @@ pip install szl-mesh==0.1.0
 
 ## What this repository is, and is not
 
-This repository carries the mesh run receipts under `wave-logs/`. The published
+This repository carries the mesh run receipts under `wave-logs/`. It is also the
+maintained home of the OpenTelemetry observability spine in [`otel-mesh/`](otel-mesh/)
+(consolidated 2026-12-16 from the archived `szl-otel-mesh` repository and tested by
+the `otel-mesh tests` workflow). The published
 distribution on PyPI (`0.1.0`) is what consumers install today; this repository is
 not the build source for it. That is stated plainly because the two used to be
 confused: a public, installable package whose repository had no README and no

@@ -24,11 +24,10 @@
 **Layer 5 (Observability) of the SZL 7-layer architecture.**
 UDS cross-component span schemas + DSSE governance receipts onto the Khipu Merkle DAG.
 
-[![tests](https://github.com/szl-holdings/szl-otel-mesh/actions/workflows/tests.yml/badge.svg)](https://github.com/szl-holdings/szl-otel-mesh/actions/workflows/tests.yml)
-[![scorecard](https://github.com/szl-holdings/szl-otel-mesh/actions/workflows/scorecard.yml/badge.svg)](https://github.com/szl-holdings/szl-otel-mesh/actions/workflows/scorecard.yml)
+[![otel-mesh tests](https://github.com/szl-holdings/szl-mesh/actions/workflows/otel-mesh-tests.yml/badge.svg)](https://github.com/szl-holdings/szl-mesh/actions/workflows/otel-mesh-tests.yml)
 &nbsp;Doctrine **v11 LOCKED** · 749 / 14 / 163 · SLSA L1 honest · L2 verified-provenance on roadmap · DOI [10.5281/zenodo.20434276](https://doi.org/10.5281/zenodo.20434276)
 
-**Deployment story:** this repo is the **observability spine (Layer 5)**. The UDS Operator entry point is [szl-fleet-overlay](https://github.com/szl-holdings/szl-fleet-overlay); Zarf bundle manifests live in [uds-bundles](https://github.com/szl-holdings/uds-bundles); CRDT coordination is [szl-mesh](https://github.com/szl-holdings/szl-mesh); the live reference deployment is [szl-uds-deployment](https://github.com/szl-holdings/szl-uds-deployment).
+**Deployment story:** the **observability spine (Layer 5)** is maintained in [szl-mesh/otel-mesh](https://github.com/szl-holdings/szl-mesh/tree/main/otel-mesh). The UDS Operator entry point is maintained in [uds-bundles/fleet-overlay](https://github.com/szl-holdings/uds-bundles/tree/main/fleet-overlay); Zarf bundle manifests live in [uds-bundles](https://github.com/szl-holdings/uds-bundles); CRDT coordination is provided by [szl-mesh](https://github.com/szl-holdings/szl-mesh). The former `szl-uds-deployment` repository was archived on 2026-10-28; no live deployment is claimed here.
 
 ---
 
