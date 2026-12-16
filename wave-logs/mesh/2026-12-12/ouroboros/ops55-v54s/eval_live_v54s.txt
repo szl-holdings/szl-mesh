@@ -1,0 +1,20 @@
+Post-fire live check 2026-12-14T14:40Z:
+/home/ubuntu/szl_estate_lane/r30b_run/eval_v52s/EVAL_FIRED
+/home/ubuntu/szl_estate_lane/r30b_run/eval_v52s/EVAL_LOCK
+2026-12-14T14:40:02Z free=44536 util=100 compete=1 sft=0
+0 lock=1 done=0 fired=1 quiet=0/5 -> HALT (single-flight done)
+==RUNLOG==
+, 200.20it/s]
+Loading weights:  93%|█████████▎| 398/427 [00:02<00:00, 222.88it/s]
+Loading weights:  99%|█████████▉| 422/427 [00:02<00:00, 208.23it/s]
+Loading weights: 100%|██████████| 427/427 [00:02<00:00, 171.23it/s]
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `fused_recurrent_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+44008 MiB, 100 %
+1036, 3552 MiB
+1044, 3552 MiB
+1111488, 27944 MiB
+1122472, 18172 MiB
+Eval pid 1122472 running (weights loaded 427/427, 18172 MiB), dev trainer 1111488 (27944 MiB) untouched, watcher v2 pid 1106360 -> HALT single-flight (fired=1). Receipt lands at eval_v52s/receipt_r30b_go_v52s.json.
