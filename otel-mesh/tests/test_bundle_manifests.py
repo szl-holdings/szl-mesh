@@ -11,8 +11,6 @@ by the honest single-application demo at bundles/v0.3.1-demo/uds-bundle.yaml.
 Run: pytest tests/test_bundle_manifests.py -v
 """
 import os
-import re
-import pytest
 import yaml
 
 REPO_ROOT = os.path.join(os.path.dirname(__file__), '..')

@@ -185,7 +185,8 @@ def verify_envelope(env: dict[str, Any]) -> dict[str, Any]:
                 pub.verify(base64.b64decode(s.get("sig", "")), to_verify, ec.ECDSA(hashes.SHA256()))
                 any_ok = any_ok or (s.get("keyid") == KEYID)
             except InvalidSignature:
-                pass
+                # A signature that does not verify simply does not count toward any_ok.
+                continue
         return {**out, "verified": any_ok, "keyid_match": any_ok}
     except Exception as e:  # pragma: no cover - defensive
         return {**out, "verified": False, "reason": f"{type(e).__name__}: {e}"}

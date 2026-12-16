@@ -8,7 +8,6 @@ Run: pytest tests/test_attestation_chain.py -v
 """
 import json
 import os
-import hashlib
 import pytest
 
 ATTESTATIONS_FILE = os.path.join(

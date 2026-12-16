@@ -8,7 +8,6 @@ standard YAML-parse-able). All assertions are grep-able from real files.
 Run: pytest tests/test_span_schemas.py -v
 """
 import os
-import re
 import pytest
 
 SCHEMA_FILE = os.path.join(os.path.dirname(__file__), '..', 'schemas', 'spans', 'a11oy.graph.yaml')

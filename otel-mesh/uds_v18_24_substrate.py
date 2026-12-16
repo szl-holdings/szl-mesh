@@ -93,8 +93,8 @@ import math
 import random
 import sys
 import time
-from dataclasses import dataclass, field
-from typing import Any, Callable, Iterable, Optional
+from dataclasses import dataclass
+from typing import Any, Iterable, Optional
 
 # ─────────────────────────────────────────────────────────────────────────────
 # Shared constants — upstream provenance pins

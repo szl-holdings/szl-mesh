@@ -18,6 +18,7 @@ if PyYAML is installed it is preferred.
 """
 from __future__ import annotations
 
+import functools
 import importlib.util
 import os
 import sys
@@ -46,19 +47,13 @@ REQUIRED_MESH_ATTRS = [
 ]
 
 
-_SDK_CACHE = None
-
-
+@functools.lru_cache(maxsize=None)
 def _load_sdk():
-    global _SDK_CACHE
-    if _SDK_CACHE is not None:
-        return _SDK_CACHE
     spec = importlib.util.spec_from_file_location("uds_mesh_sdk", SDK_PATH)
     mod = importlib.util.module_from_spec(spec)
     # Register before exec so dataclasses can resolve cls.__module__.
     sys.modules["uds_mesh_sdk"] = mod
     spec.loader.exec_module(mod)
-    _SDK_CACHE = mod
     return mod
 
 
