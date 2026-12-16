@@ -53,6 +53,7 @@ class VerificationError(ExchangeError):
 class Store(Protocol):
     def exists(self, key: str) -> bool: ...
     def put(self, key: str, data: bytes) -> None: ...
+    def put_if_absent(self, key: str, data: bytes) -> bool: ...
     def get(self, key: str) -> bytes: ...
     def list(self, prefix: str) -> List[str]: ...
 
@@ -70,6 +71,12 @@ class MemoryStore:
     def put(self, key: str, data: bytes) -> None:
         self.puts += 1
         self.objects[key] = bytes(data)
+
+    def put_if_absent(self, key: str, data: bytes) -> bool:
+        if key in self.objects:
+            return False
+        self.put(key, data)
+        return True
 
     def get(self, key: str) -> bytes:
         if key not in self.objects:
@@ -111,6 +118,19 @@ class S3Store:
 
     def put(self, key: str, data: bytes) -> None:
         self.c.put_object(Bucket=self.bucket, Key=key, Body=data)
+
+    def put_if_absent(self, key: str, data: bytes) -> bool:
+        """Atomic create-if-absent (If-None-Match: *). False if the key already exists."""
+        try:
+            self.c.put_object(Bucket=self.bucket, Key=key, Body=data, IfNoneMatch="*")
+            return True
+        except Exception as e:
+            resp = getattr(e, "response", {}) or {}
+            code = str(resp.get("Error", {}).get("Code", ""))
+            status = resp.get("ResponseMetadata", {}).get("HTTPStatusCode")
+            if code in ("PreconditionFailed", "412") or status == 412:
+                return False
+            raise
 
     def get(self, key: str) -> bytes:
         return self.c.get_object(Bucket=self.bucket, Key=key)["Body"].read()
@@ -187,20 +207,32 @@ def publish(store: Store, src: Path, manifest: dict) -> str:
         data = (src / _safe_rel(rel)).read_bytes()
         if sha256_bytes(data) != h:
             raise VerificationError("file changed since manifest was built: %s" % rel)
-        if not store.exists(blob_key(h)):
-            store.put(blob_key(h), data)
+        bk = blob_key(h)
+        if store.exists(bk):
+            if sha256_bytes(store.get(bk)) != h:
+                raise VerificationError("existing blob is corrupt at %s" % bk)
+        else:
+            store.put(bk, data)
             uploaded += 1
     body = canonical(manifest)
     mk = manifest_key(manifest["island"], manifest["round"])
-    if store.exists(mk):
-        existing = json.loads(store.get(mk))
+    def _same(existing: dict) -> bool:
         a = {k: v for k, v in existing.items() if k != "created_utc"}
         b = {k: v for k, v in manifest.items() if k != "created_utc"}
-        if a != b:
+        return a == b
+
+    if store.exists(mk):
+        existing = json.loads(store.get(mk))
+        if not _same(existing):
             raise ManifestConflict("%s already exists with different content" % mk)
         return sha256_bytes(canonical(existing))
-    store.put(mk, body)
-    return sha256_bytes(body)
+    if store.put_if_absent(mk, body):
+        return sha256_bytes(body)
+    # Lost a race with a concurrent publisher: accept only an identical manifest.
+    existing = json.loads(store.get(mk))
+    if not _same(existing):
+        raise ManifestConflict("%s was written concurrently with different content" % mk)
+    return sha256_bytes(canonical(existing))
 
 
 def read_manifest(store: Store, island: str, rnd: int) -> dict:
@@ -215,9 +247,13 @@ def check_policy(m: dict, *, expect_pool: str = POOL_SHA256_V1_1, expect_verifie
         why.append("schema %r" % m.get("schema"))
     if m.get("pool_sha256") != expect_pool:
         why.append("pool_sha256 mismatch")
-    if expect_verifier and m.get("verifier_sha256") != expect_verifier:
+    if not expect_verifier:
+        why.append("verifier pin required")
+    elif m.get("verifier_sha256") != expect_verifier:
         why.append("verifier_sha256 mismatch")
-    if expect_image and m.get("image_digest") != expect_image:
+    if not expect_image:
+        why.append("image pin required")
+    elif m.get("image_digest") != expect_image:
         why.append("image_digest mismatch")
     for rel, h in (m.get("files") or {}).items():
         try:

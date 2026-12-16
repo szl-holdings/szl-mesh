@@ -58,7 +58,7 @@ def test_tampered_blob_rejected(tmp_path):
     m = man(src); X.publish(s, src, m)
     s.objects[X.blob_key(m["files"]["x"])] = b"evil"
     with pytest.raises(X.VerificationError):
-        X.pull(s, "L1", 0, tmp_path / "o")
+        X.pull(s, "L1", 0, tmp_path / "o", expect_verifier=V, expect_image=IMG)
     assert not (tmp_path / "o" / "x").exists()
 
 
@@ -67,7 +67,7 @@ def test_policy_rejects_wrong_pool_and_traversal(tmp_path):
     src = mk(tmp_path, "a", {"x": b"1"})
     m = man(src, pool_sha256="e" * 64); X.publish(s, src, m)
     with pytest.raises(X.VerificationError, match="pool"):
-        X.pull(s, "L1", 0, tmp_path / "o")
+        X.pull(s, "L1", 0, tmp_path / "o", expect_verifier=V, expect_image=IMG)
     bad = dict(m, files={"../etc/passwd": "f" * 64}, pool_sha256=X.POOL_SHA256_V1_1)
     assert any("unsafe" in w for w in X.check_policy(bad))
 
@@ -107,5 +107,45 @@ def test_s3store_with_moto(tmp_path, monkeypatch):
         src = mk(tmp_path, "a", {"x": b"1"})
         X.publish(s, src, man(src))
         assert s.exists(X.manifest_key("L1", 0)) and not s.exists("nope")
-        X.pull(s, "L1", 0, tmp_path / "o")
+        X.pull(s, "L1", 0, tmp_path / "o", expect_verifier=V, expect_image=IMG)
         assert (tmp_path / "o/x").read_bytes() == b"1"
+
+
+def test_pull_requires_verifier_and_image_pins(tmp_path):
+    s = X.MemoryStore()
+    src = mk(tmp_path, "a", {"x": b"1"})
+    X.publish(s, src, man(src))
+    with pytest.raises(X.VerificationError, match="pin required"):
+        X.pull(s, "L1", 0, tmp_path / "o")
+    with pytest.raises(X.VerificationError, match="verifier pin required"):
+        X.pull(s, "L1", 0, tmp_path / "o", expect_image=IMG)
+    X.pull(s, "L1", 0, tmp_path / "ok", expect_verifier=V, expect_image=IMG)
+    assert (tmp_path / "ok" / "x").read_bytes() == b"1"
+
+
+def test_corrupt_existing_blob_fails_publish(tmp_path):
+    s = X.MemoryStore()
+    src = mk(tmp_path, "a", {"x": b"1"})
+    m = man(src)
+    s.objects[X.blob_key(m["files"]["x"])] = b"corrupt"
+    with pytest.raises(X.VerificationError, match="corrupt"):
+        X.publish(s, src, m)
+    assert not s.exists(X.manifest_key("L1", 0))
+
+
+def test_concurrent_manifest_write_is_write_once(tmp_path):
+    s = X.MemoryStore()
+    src = mk(tmp_path, "a", {"x": b"1"})
+    other = mk(tmp_path, "b", {"x": b"2"})
+    m = man(src)
+    real = s.put_if_absent
+
+    def racy(key, data):
+        # Another worker writes a different manifest between our check and our write.
+        s.objects[key] = X.canonical(man(other))
+        return real(key, data)
+
+    s.put_if_absent = racy
+    with pytest.raises(X.ManifestConflict):
+        X.publish(s, src, m)
+    assert json.loads(s.get(X.manifest_key("L1", 0)))["files"] == man(other)["files"]
