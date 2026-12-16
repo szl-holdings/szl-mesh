@@ -29,7 +29,7 @@ import json
 import os
 import re
 from pathlib import Path, PurePosixPath
-from typing import Dict, Iterable, List, Optional, Protocol
+from typing import Dict, List, Optional, Protocol
 
 # PHI-free league pool v1.1 (67,102 rows): szl-mesh-pool-phi-free-v1.1.jsonl
 POOL_SHA256_V1_1 = "61367db4fa4977f907494c9b945f5ab44643a706f7d419eaa90dd2dcc3bffa92"
@@ -51,11 +51,16 @@ class VerificationError(ExchangeError):
 
 
 class Store(Protocol):
-    def exists(self, key: str) -> bool: ...
-    def put(self, key: str, data: bytes) -> None: ...
-    def put_if_absent(self, key: str, data: bytes) -> bool: ...
-    def get(self, key: str) -> bytes: ...
-    def list(self, prefix: str) -> List[str]: ...
+    def exists(self, key: str) -> bool:
+        raise NotImplementedError
+    def put(self, key: str, data: bytes) -> None:
+        raise NotImplementedError
+    def put_if_absent(self, key: str, data: bytes) -> bool:
+        raise NotImplementedError
+    def get(self, key: str) -> bytes:
+        raise NotImplementedError
+    def list(self, prefix: str) -> List[str]:
+        raise NotImplementedError
 
 
 class MemoryStore:
