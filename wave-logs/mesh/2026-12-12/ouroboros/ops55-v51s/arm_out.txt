@@ -1,0 +1,20 @@
+ARM 2026-12-13T22:19:41Z
+== pre-arm inventory ==
+NO_LANE_PROCS
+NO_LOCK
+52c36e3caf218856acf529789b9034d6  /home/ubuntu/szl_estate_lane/r30b_run/gate_watch_v41.sh
+e9e863cd248db195f7c826807fbc7104  /home/ubuntu/szl_estate_lane/r30b_run/launch_r30b_v41.sh
+34719f1a28f695079b27b0b806b4ceef2d18d219c9f23be3d80de663c82ac656  /home/ubuntu/szl_estate_lane/r30b_run/run_manifest_v40.json
+34719f1a28f695079b27b0b806b4ceef2d18d219c9f23be3d80de663c82ac656
+status=FIRE_ARMED
+== start exactly one watcher (setsid detached) ==
+11757 bash gate_watch_v41.sh
+watcher_count=1
+== wait 75s for ticks/fire ==
+2026-12-13T22:01:08Z sha_ok=1 status=FIRE_ARMED free=61821 util=59 compete=1 sft=0 -> RED util_59
+2026-12-13T22:02:08Z sha_ok=1 status=FIRE_ARMED free=61821 util=65 compete=1 sft=0 -> RED util_65
+2026-12-13T22:19:41Z sha_ok=1 status=FIRE_ARMED free=90135 util=0 compete=0 sft=0 -> READY 
+2026-12-13T22:19:41Z FIRING launcher (last fire 1797198780)
+2026-12-13T22:20:41Z sha_ok=1 status=FIRE_ARMED free=90135 util=0 compete=0 sft=0 -> READY 
+2026-12-13T22:20:41Z READY but cooldown (last fire 1797200381)
+/tmp/arm_v51.sh: line 19: ARM_DONE: command not found

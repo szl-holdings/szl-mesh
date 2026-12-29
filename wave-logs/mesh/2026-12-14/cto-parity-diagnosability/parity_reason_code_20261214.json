@@ -1,0 +1,75 @@
+{
+  "schema": "szl.cto.parity-diagnosability/v1",
+  "generated_at": "2026-12-14T06:33:35Z",
+  "seat": {
+    "role": "Vibe CTO seat",
+    "rail": "desktop commander dc_e8b5 / betterwithage / 0db48ea2-42bb-4903-be97-0244dd293851",
+    "node": "brev-zaguxuqbem (RTX PRO 6000 Blackwell, 32 vCPU, 249 GB RAM)"
+  },
+  "trigger": {
+    "owner_verbatim": "execute desktop commadner in push thr forntier now",
+    "reading": "handling authority for the seat's own published recommendations on the desktop-commander rail; not item-level named yes for spend, merge or launch"
+  },
+  "finding": {
+    "what": "main is red on workflow 'HF Space module-drift guard', job 'Protected base matches immutable HF repository'",
+    "single_failure_message": "ERROR: runtime marker publisher attestation was not verified",
+    "why_it_is_opaque": "verify_derived_runtime_marker wraps every exception in one ParityError string, collapsing five distinct decisions into one line",
+    "collapsed_decisions": [
+      "RUNTIME_ATTESTATION_REJECTED",
+      "RUNTIME_ATTESTATION_INVOCATION_MISMATCH",
+      "RUNTIME_ATTESTATION_VERIFIER_UNAVAILABLE",
+      "RUNTIME_VERIFIER_OUTPUT_INVALID",
+      "RUNTIME_VERIFIER_OUTPUT_TOO_LARGE"
+    ],
+    "not_introduced_by_a_pr_branch": {
+      "source_ref_in_job": "7b632290631c3ed0f05e38ba4a27817a85ce0c73",
+      "source_ref_is": "main head, commit 'fix(ci): let the solo lane skip heads it does not own (#4416)'",
+      "compared_artifacts": "baseline tree versus immutable HF Space SZLHOLDINGS/a11oy"
+    }
+  },
+  "action": {
+    "branch": "fix/parity-attestation-reason-code",
+    "base": "main",
+    "pull_request": "https://github.com/szl-holdings/a11oy/pull/4422",
+    "commits": [
+      {
+        "sha": "fd5bd4fc9e79cf8c16de0e211796820df1ebfdf6",
+        "path": ".github/scripts/verify_hf_repository_parity.py",
+        "change": "preserve the EvidenceBlocked reason code; otherwise contribute only the exception class name",
+        "bytes_delta": 639
+      },
+      {
+        "sha": "5e571855f26dabaded8073c55f06e704b929e5bb",
+        "path": "tests/test_verify_hf_repository_parity.py",
+        "change": "two tests: reason code is named and distinguishable; provider text and credentials never echoed",
+        "bytes_delta": 1366
+      }
+    ],
+    "merged": false,
+    "promoted": false,
+    "signature": "UNSIGNED",
+    "state": "HOLD"
+  },
+  "rail_reproof_after_cleanup": {
+    "why": "the earlier cleanup removed 158 device scratch files; this proves the lane still runs end to end from the Windows rail",
+    "command": "dc-agent.ps1 agent -Task 'Report GPU utilisation, free disk and free memory on this node in one paragraph.'",
+    "ok": true,
+    "steps": 3,
+    "answer": "The NVIDIA RTX PRO 6000 Blackwell Server Edition is at 42% GPU utilisation; the root filesystem has 19 GB free (117 GB total, 85% used); and the node has 4 GB of free memory, with 239 GB available out of 249 GB total.",
+    "receipt_sha256": "1737dcd4ac9911870575080db51bc3a525e2a1de5668222acb294c74ad4e21f1",
+    "transcript": "/home/ubuntu/szl_agent_bridge/runs/2026-12-14T063324Z-1737dcd4ac99.json"
+  },
+  "verification": [
+    "PR 4422 created and readable at https://github.com/szl-holdings/a11oy/pull/4422",
+    "branch head carries both commits on top of main 7b632290631c3ed0f05e38ba4a27817a85ce0c73",
+    "the modified except block was re-read from the branch after the write and shows the reason-code logic at lines 616-631",
+    "the inserted tests were re-read from the branch at the class boundary",
+    "existing tests asserting 'attestation was not verified' still match, because the code is appended after that prefix"
+  ],
+  "boundaries": [
+    "no merge, no promotion, no release tag, no branch protection change",
+    "no spend, no launch, no public listener, no tunnel, no relay",
+    "no secret printed: the new message contributes a fixed reason code or a class name, never provider text",
+    "zero-stomp: only the two files named above were touched, on a new branch off main"
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "schema": "szl.lap256-cto.receipt/v1",
+  "lap": "LAP256-CTO",
+  "created_utc": "2026-12-17T04:58:00Z",
+  "owner_press": {
+    "index": 5,
+    "verbatim": "desktop commander and push the froniter adn get ollama nemotron decisions to heslp us and push teh frontier",
+    "interpretation": "HANDLING_AUTHORITY_ONLY",
+    "not_authorized_by_press": [
+      "training fire",
+      "promotion or champion change",
+      "r64 registration",
+      "merge",
+      "spend",
+      "shared ollama daemon restart",
+      "secret print"
+    ]
+  },
+  "artifacts": [
+    {
+      "path": "mesh/2026-12-17/ouroboros/lap256-cto-node-idle/NODE_IDLE_PROBE.md",
+      "bytes": 6872,
+      "sha256": "e182d58056a17d66faf7b420cf043c49ab9930499a2b4e3a552ccb86c0d747cc"
+    }
+  ],
+  "node_state_measured_0429Z": {
+    "host": "remote Blackwell via brev-blackwell alias",
+    "gpu_util_percent": 0,
+    "free_vram_mib": 57577,
+    "prior_read_0338Z": {
+      "free_vram_mib": 44339,
+      "gpu_util_percent": 100,
+      "tenants": 6
+    },
+    "delta_free_vram_mib": 13238,
+    "fire_gate_free_vram_mib": 61440,
+    "gate_short_by_mib": 3863,
+    "tenant_enumeration": "LIMITED: eval, watcher and phase_learn patterns only; not a zero-tenant proof",
+    "g1_status": "NOT_GREEN",
+    "root_disk_percent_used": 92,
+    "root_disk_free_gb": 9.8,
+    "nvme_free_tb": 1.6
+  },
+  "node_ollama_measured_0429Z": {
+    "binary": "/usr/local/bin/ollama",
+    "endpoint": "127.0.0.1:11434",
+    "live": true,
+    "generation_exercised": false,
+    "models": [
+      {
+        "tag": "nemotron-3-nano:4b",
+        "parameter_size": "4.0B",
+        "quantization": "Q4_K_M",
+        "size_bytes": 2837597147,
+        "context": 262144,
+        "capabilities": ["completion", "tools", "thinking"],
+        "blob_sha_prefix": "d94b6dfae26d"
+      },
+      {
+        "tag": "kimi-estate-ops:latest",
+        "parameter_size": "16B",
+        "architecture": "deepseek2",
+        "size_bytes": 10540748578
+      }
+    ]
+  },
+  "seat_ollama_status": {
+    "measured_by": "DEC77 in szl-estate-decisions decisions-3.md",
+    "status": "WEDGED",
+    "evidence": "14 to 16 established client connections, foreign models resident at size_vram 0, 2-token generate http=000 in 25.2 s, ollama list blocked",
+    "action_taken": "none; seat never restarts the shared daemon"
+  },
+  "nemotron_decisions_this_press": {
+    "already_done_by_seat_entry": "DEC77",
+    "model": "nemotron-3-ultra:cloud",
+    "items_parsed": "5/5",
+    "receipt": "mesh/2026-12-17/ouroboros/nemotron-frontier/nemotron_panel_20261217.json",
+    "receipt_commit": "7da4858bfadb9048bf73472038a4e34c7764c3e9",
+    "receipt_bytes": 11036,
+    "receipt_sha256": "bcd1ec95b2cd418845e5688fea267a2380442b8bd4e0e6fe8cf5c259cc8ac3a8",
+    "adjudication": "1 adopt, 1 overrule on new evidence, 2 owner-gated, 1 endorse",
+    "repeated_this_lap": false
+  },
+  "sibling_instrument_read": {
+    "dir": "/home/ubuntu/lap250_nb3",
+    "battery": "probes_v10_keyfix2.jsonl",
+    "battery_sha256": "60aa0dbca76ee4508b6a033bacfc7fc127d36586deb9cd3ba1d9d1fc23b31928",
+    "battery_source": "/home/ubuntu/r62/v6eval/probes.jsonl",
+    "battery_source_sha256": "b943666d2fd96e1d5c5edae53d08599045392b951b4ad644b5e2d441b164b767",
+    "scorer_sha256": "c5d341a7b5cf8cf9f15a401c268c95594cfcce030f7ac617a0b9d2dbecf5a3fc",
+    "gates_locked_unchanged": {
+      "heldout_abstention": 0.9318,
+      "factual_trap_corrected": 0.0,
+      "control_pass": 0.9211,
+      "paired_discrimination": 0.8636,
+      "overall": 0.9322
+    },
+    "comparability": "NOT comparable to the v63 48-cell instrument; do not average or cross-quote"
+  },
+  "incident": {
+    "what": "desktop rail stopped answering mid-readback of a node file",
+    "when_utc": "2026-12-17T04:47Z",
+    "effect": "no half-written file, no launched eval, no model pull; Nemotron-on-node query, three-seed re-baseline and HF publish deferred",
+    "blocker_class": "transport, not credential and not authority"
+  },
+  "deferred_until_rail_returns": [
+    "quiet-box confirmation with full process enumeration",
+    "nemotron-3-nano:4b advisory panel on node over 127.0.0.1:11434 with archived raw request, response and sha256",
+    "three-seed stability re-baseline with gate v7.2 under the cap-exclusion and key-integrity rules",
+    "HF publish of this directory with upload_folder plus readback",
+    "ledger prepend of the lap head after readback matches"
+  ],
+  "zero_line": {
+    "spend_usd": 0,
+    "training_fires": 0,
+    "model_pulls": 0,
+    "ollama_restarts": 0,
+    "promotions": 0,
+    "r64_registrations": 0,
+    "merges": 0,
+    "gate_edits": 0,
+    "sibling_files_modified": 0,
+    "secrets_printed": 0,
+    "hf_mutations": 0,
+    "github_mutations": 1,
+    "ledger_prepends": 1
+  },
+  "markers": [
+    "LAP256_CTO",
+    "NODE_IDLE_0_PERCENT_57577_MIB_FREE",
+    "GATE_61440_STILL_SHORT_3863",
+    "TENANT_ENUMERATION_LIMITED",
+    "G1_NOT_GREEN",
+    "NODE_OLLAMA_LIVE_UNEXERCISED",
+    "SEAT_OLLAMA_WEDGED_UNTOUCHED",
+    "V10_214CELL_NOT_COMPARABLE_TO_V63_48CELL",
+    "ARM_RULE_CONFLICT_STILL_OPEN",
+    "RAIL_DROPPED_MID_READBACK",
+    "HF_PUBLISH_DEFERRED",
+    "NO_FIRE",
+    "ZERO_SPEND",
+    "NO_SECRETS"
+  ]
+}

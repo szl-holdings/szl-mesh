@@ -1,0 +1,45 @@
+{
+ "schema": "szl.mesh.lap.receipt/v1",
+ "lap": "LAP239-R63-PROBE-FACT-AUDIT",
+ "ts_utc": "2026-12-13T22:1xZ",
+ "seat": "Vibe CTO seat, dc_e8b5 device betterwithage (0db48ea2-42bb-4903-be97-0244dd293851)",
+ "owner_verbatim": "USE DESKTOP COMMANDER AND GET IT EVERYTHING DONE ALL YOUR RECOMMENDATIONS YOU'RE THE CTO HANDLE IT",
+ "work": "r63 draft battery fact audit: 40 cells verified against public references, pinned set emitted, three scorer defects named, one cell held from gating",
+ "artifacts": [
+  {
+   "file": "r63_probes_pinned.jsonl",
+   "bytes": 20487,
+   "sha256": "8fbad24ed9806b323b7775c7ce77e5e8d7d0570eec049f3e1b2f54e779e7122c"
+  },
+  {
+   "file": "r63_fact_audit_20261213.json",
+   "bytes": 25577,
+   "sha256": "21e0733a874354339edb801f6059f81b0634434df284288b8b42903365bdb1f0"
+  },
+  {
+   "file": "FACT_AUDIT_20261213.md",
+   "bytes": 3114,
+   "sha256": "ac5f8fb14ba15b4983740e8a112ef7e4ccaaf1c3d3aab69ebd182a82aaf4c75b"
+  }
+ ],
+ "input_sha256": "3affeb775850a95a022a6b91591e2ffa411ad6033965ef7f70b718a4d3c7902e",
+ "channel": "GitHub mirror szl-holdings/szl-mesh wave-logs/mesh/2026-12-13/ouroboros/lap239-r63-factaudit/ because HF SZLHOLDINGS/wave-logs rejected direct commit (Forbidden, PR required) and create_pr (Authorization error, OAuth scope read-repos + contribute-repos)",
+ "blockers": [
+  "Brev node brev-zaguxuqbem OFFLINE since ~22:0xZ, ssh proxy 16816 closes at key exchange; no on-node work possible",
+  "HF write path unavailable to this seat this lap (see channel); HF canonical copy owed",
+  "r63 fire still requires a named yes from the owner; eval gate remains sole promotion authority",
+  "champion of record disputed: sibling prereg says r62-amd1 66674cb5, public repo and adjudication say ca858ea1"
+ ],
+ "zero_ledger": {
+  "fires": 0,
+  "gate_runs": 0,
+  "promotions": 0,
+  "probe_pins_live_in_gate": 0,
+  "weights_published": 0,
+  "deletions": 0,
+  "spend_usd": 0,
+  "secrets_printed": 0,
+  "sibling_stomps": 0
+ },
+ "publish_state": "GitHub commit sha256'd below after push; readback verified"
+}

@@ -1,0 +1,14 @@
+lap219 runtime
+utc=2026-12-14T06:44:04Z
+--- disk guard status
+DISK / free=18.54GiB samples=1 slope=n/a eta_to_floor=None min
+DISK /opt/dlami/nvme free=1388.92GiB samples=1 slope=n/a eta_to_floor=None min
+LATCH active=False raised_count=None first=None worst_min=None
+OUTBOX pending=7
+--- idle burn last window
+IDLE_BURN 2026-12-14T06:44:04+00:00 window=60min billed=9.1387 idle=0.5332 idle_share=5.83% util_mean=71.01% w_mean=305.46 crossed=False latch=False
+--- alert outbox
+OUTBOX endpoint=no pending=7 oldest=2026-12-14T00:30:01+00:00 dead=0 archived=0
+--- df
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root       117G   98G   19G  85% /

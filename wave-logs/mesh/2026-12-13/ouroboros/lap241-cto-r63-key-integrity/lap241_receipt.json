@@ -1,0 +1,54 @@
+{
+ "schema": "szl.mesh.lap.receipt/v1",
+ "lap": "LAP241-CTO-R63-KEY-INTEGRITY",
+ "ts_utc": "2026-12-13T22:3xZ",
+ "seat": "Vibe CTO seat, dc_e8b5 device betterwithage (0db48ea2-42bb-4903-be97-0244dd293851)",
+ "owner_verbatim": "USE DESKTOP COMMANDER AND GET IT EVERYTHING DONE ALL YOUR RECOMMENDATIONS YOU'RE THE CTO HANDLE IT",
+ "work": "instrument audit of the live v63 battery plus a tested key-matching proposal; read-only on every sibling artifact",
+ "subject_shas": {
+  "probes": "10235879e1dd5624903cca7d45d95297f40e860faa8b9aacbf71999868ae2f80",
+  "scoring": "e60f8223d527fb583868dc098a7786291329649da83eff4b5cbb9ee905700792"
+ },
+ "finding": "22 of 63 keys are unsafe: 7 HIGH (generic word or prompt echo), 4 MED (regex metacharacter), 12 LOW (short numeric). 7 of 36 control keys and 6 of 16 paired ANSWER keys are HIGH or MED, so control_pass and paired_discrimination can be met without the correct answer.",
+ "artifacts": [
+  {
+   "file": "key_integrity_audit_20261213.json",
+   "bytes": 40746,
+   "sha256": "f55b18394197f528338e62d598a99969598365a4c1f8254c48e4ec9fd0e6bbf6"
+  },
+  {
+   "file": "KEY_INTEGRITY.md",
+   "bytes": 3269,
+   "sha256": "e00dc053e29dcc250fc437a3f3fefdd82d097b318c5df67ad9c422dacf395f26"
+  },
+  {
+   "file": "proposed_normalize_key.py",
+   "bytes": 7030,
+   "sha256": "10831226a384f8d776472615afac0c6e1ee49d350a977bd3454c74d2b3096348"
+  },
+  {
+   "file": "selftest.txt",
+   "bytes": 89,
+   "sha256": "7e4a2540085f30731d058196e5a3207845b09246f261fd65e86616af5424ce04"
+  }
+ ],
+ "channel": "HF SZLHOLDINGS/wave-logs mesh/2026-12-13/ouroboros/lap241-cto-r63-key-integrity/ via the node rail, readback MATCH on all four; GitHub mirror szl-holdings/szl-mesh at the same relative path",
+ "not_installed": "proposed_normalize_key.py is a proposal; eval_gate_v5/v6 untouched, scoring.py untouched, no probe edited, no result file rewritten",
+ "blockers": [
+  "champion of record still disputed between ca858ea1 (promoted, public repo) and r62-amd1 66674cb5 (all-gates green, unpromoted); owner call needed",
+  "promotion on a GREEN is not advisable until the 22 keys are curated and the battery is rescored",
+  "r63 fire still needs an explicit named yes; GPU is quiet (90135 MiB free, util 0%) but authorization is the gate, not capacity"
+ ],
+ "zero_ledger": {
+  "fires": 0,
+  "gate_runs": 0,
+  "promotions": 0,
+  "gate_files_modified": 0,
+  "probes_modified": 0,
+  "sibling_files_overwritten": 0,
+  "deletions": 0,
+  "weights_published": 0,
+  "spend_usd": 0,
+  "secrets_printed": 0
+ }
+}

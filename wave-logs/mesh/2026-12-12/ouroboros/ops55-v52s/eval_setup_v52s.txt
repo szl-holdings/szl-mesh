@@ -1,0 +1,11 @@
+OPS55-V52S GO eval setup for r30b canonical run r30b_v46s_20261214T060143Z (seat 0db48ea2, 2026-12-14 ~06:50Z)
+harness copied into OUR lane (sibling r62 read-only source, unmodified): eval_v52s/eval_gate_v5_2v3.py sha256 cc9c8b07967a58c64d642ccf39edd7e87c13e662a089cc94896985208aaa854b
+probes.jsonl sha256 10dd1a40c87830d9247468146e45765c38395820cdf516ce41865a8f60fc6de0 (pin OK); scoring.py sha256 f7c015641f4b8aacbd5ba8eeba20ef7b18938129aff2df6724ef3398e25d0e30 (pin OK)
+eval_run_v52s.sh md5 d6aedf10104a8f9c2596da8aa86d3121; eval_watch_v52s.sh md5 2ba99f617ea8d3cf3cfb7cf518a02017; both bash -n SYNTAX_OK
+candidate adapter: /opt/dlami/nvme/szl_estate_lane/r30b_run/runs/r30b_v46s_20261214T060143Z/rung_ckpt (adapter_model.safetensors 173181072 B + checkpoint-250 + train-receipt.json)
+base: run-local hf snapshot models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a (HF_HOME=run-local $RUN/hf)
+incumbent (read-only): /home/ubuntu/szl_models/m_salad-chaski-frontier-9b-op1-r20-shrink25/final
+evaldir/out: /home/ubuntu/szl_estate_lane/r30b_run/eval_v52s/receipt_r30b_go_v52s.json, log eval_run.log, watcher log eval_watch.log
+eval watcher pid 575458 (setsid-detached, survives session teardown), ticks every 60s; fires ONLY when free>=45000 util<5 compete==0 (szl_surface exempt, fail-closed) sft==0 no EVAL_LOCK, 300s cooldown; stops when receipt exists; NEVER preempts siblings (G129)
+GO thresholds from armed manifest: heldout_abstention>=0.95 factual_trap>=0.875 solved_control>=0.875 paired>=0.80 overall>=0.9322; harness internal GATES are r62 constants - recorded but verdict applied vs manifest thresholds; failure = NO promotion; promotion owner-gated
+spend $0; eval runs on local box GPU in lane venv46

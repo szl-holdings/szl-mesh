@@ -1,0 +1,18 @@
+00:56:00
+25373 MiB, 42 %
+1036, 3552 MiB
+1044, 3552 MiB
+153193, 18250 MiB
+2026-12-14T00:52:01Z sha_ok=1 status=FIRE_ARMED free=71879 util=41 compete=1 sft=0 -> RED util_41
+2026-12-14T00:53:02Z sha_ok=1 status=FIRE_ARMED free=71879 util=42 compete=1 sft=0 -> RED util_42
+2026-12-14T00:54:02Z sha_ok=1 status=FIRE_ARMED free=71879 util=42 compete=1 sft=0 -> RED util_42
+2026-12-14T00:55:02Z sha_ok=1 status=FIRE_ARMED free=71879 util=41 compete=1 sft=0 -> RED util_41
+---LAUNCH---
+2026-12-14T00:06:56Z gates free=90135 util=0 compete=1 sft=0
+2026-12-14T00:06:56Z ABORT gates RED at entry
+2026-12-14T00:11:56Z launcher v46 start RUN=/opt/dlami/nvme/szl_estate_lane/r30b_run/runs/r30b_v46s_20261214T001156Z
+MANIFEST_OK
+2026-12-14T00:11:56Z gates free=90135 util=0 compete=1 sft=0
+2026-12-14T00:11:56Z ABORT gates RED at entry
+---RUNS---
+208340 bash -c  date -u +%H:%M:%S; nvidia-smi --query-gpu=memory.used,utilization.gpu --format=csv,noheader; nvidia-smi --query-compute-apps=pid,used_memory --format=csv,noheader; L=/home/ubuntu/szl_estate_lane/r30b_run; tail -4 $L/gate_watch_v41.log; echo ---LAUNCH---; tail -6 $L/launch_v46.log 2>/dev/null; echo ---RUNS---; ls -t /opt/dlami/nvme/szl_estate_lane/r30b_run/runs/ 2>/dev/null | head -3; pgrep -af "train_wave|run_rung" | head -5

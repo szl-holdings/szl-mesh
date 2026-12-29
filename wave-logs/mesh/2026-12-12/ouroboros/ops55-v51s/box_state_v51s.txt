@@ -1,0 +1,5 @@
+box global.prd.ga.run.brev.nvidia.com (brev blackwell), checked 2026-12-14T06:36-06:47Z:
+up 8:22 (rebooted ~2026-12-13 22:15Z; nvme lane wiped, rebuilt: runs/, quarantine_v50s/, hf/, venv46 STACK_OK 2.11.0+cu128 cuda True tf 5.22.2 trl 1.17.1 peft 0.21.2 ds 5.2.0 hub 2.7.0)
+GPU 97887 MiB total; procs: 1036 + 1044 = /opt/szl/szl_surface.py 3552 MiB each (exempt in v41d/v5 gates), 549119 = sibling r62 lane eval_gate_v5_2v3.py --execute 18250 MiB (UNTOUCHED, G129 wait-not-preempt)
+home lane intact: manifest, launcher v5, watcher v41d, quarantine_v50s; nvme lane: 10 run dirs (see runs_summary_v51s.txt)
+spend $0; no Salad/HF Jobs used; no sibling files modified

@@ -1,53 +1,35 @@
-# Contributing to szl-mesh
+# Contributing
 
-Thank you for contributing to the SZL mesh CRDT layer.
+**Control before action. Evidence after.** Three doctrine rules govern every
+contribution to this repository:
 
-## Prerequisites
+1. **Control before action.** State the invariant first ΓÇö a failing test, a
+   policy check, or a written assertion ΓÇö then change behavior. No silent
+   refactors of governed surfaces.
+2. **Evidence after.** Every change updates its receipts: CI output, test
+   runs, screenshots, audit artifacts. If something was not measured, say
+   UNKNOWN ΓÇö UNKNOWN is never claimed as PASS.
+3. **Canonical surfaces only.** Product lives at a-11-oy.com, proof lives at
+   a11oy.net. The legacy lookalike domain is forbidden and must never appear
+   in code, docs, config, or fixtures; the `forbidden-domain` CI gate is
+   release-blocking.
 
-- Node 20+ and pnpm 8+
-- Familiarity with Automerge CRDTs and DSSE signing
-- Read [`SZL_FLEET_OVERLAY_DESIGN.md`](https://github.com/szl-holdings/szl-fleet-overlay/blob/main/SZL_FLEET_OVERLAY_DESIGN.md) for mesh architecture context
+## Branch model
 
-## Solo-maintainer provenance policy
+- Branch from the default branch as `szl/<change>` ΓÇö
+  e.g. `szl/fix-receipt-ordering`, `szl/alignment-v14`.
+- One concern per branch; keep diffs reviewable.
+- Never push to the default branch ΓÇö every change lands via pull request.
 
-Developer Certificate of Origin trailers are **not required**. SZL-MESH is operated as a solo-maintainer repository, so redundant `Signed-off-by:` enforcement has been removed from CI.
+## Commits
 
-Every change still follows the auditable repository path:
+- [Conventional Commits](https://www.conventionalcommits.org):
+  `feat:`, `fix:`, `docs:`, `refactor:`, `test:`, `chore:`, `ci:` ΓÇª
+- Sign off every commit (`git commit -s`): the `Signed-off-by:` trailer
+  certifies you have the right to submit the change (DCO style).
 
-1. Create a focused branch.
-2. Open a pull request against `main`.
-3. Pass the repository's tests, security analysis, doctrine, dependency, and container gates.
-4. Resolve review findings and merge through GitHub so the author, exact head, checks, and resulting commit remain recorded.
+## Pull requests
 
-By submitting a contribution, the contributor confirms that they have the right to provide it under this repository's Apache-2.0 license. A `git commit -s` trailer is optional and is not used as a merge gate.
-
-## Development workflow
-
-```bash
-pnpm install
-pnpm test
-pnpm build
-```
-
-## Doctrine constraints (NEVER violate)
-
-- Doctrine v11 LOCKED 749/14/163 at kernel commit `c7c0ba17` — do NOT bump
-- Λ = Conjecture 1 (NOT a closed theorem)
-- SLSA L1 honest — do not claim L2 or L3
-- Section 889 = exactly 5 vendors (Huawei, ZTE, Hytera, Hikvision, Dahua)
-- NO Iron Bank, NO FedRAMP, NO CMMC, NO SWFT, NO Mission Owner references
-
-## Code style
-
-- TypeScript for all mesh logic; Python for backend services
-- All CRDT state transitions must emit a DSSE receipt (see `spec/01-dsse-receipts.md`)
-- No `COPY . .` in Dockerfiles — per-file COPY only
-- Tag every AI-generated content with provenance
-
-## Security
-
-See [SECURITY.md](SECURITY.md) for vulnerability disclosure.
-
-## License
-
-Apache-2.0. All contributions are accepted under the same license.
+- Fill in the PR template checklist ΓÇö every box is a control or a receipt.
+- CI must be green, including the forbidden-domain gate.
+- If the change alters a governed surface, attach the receipt that proves it.

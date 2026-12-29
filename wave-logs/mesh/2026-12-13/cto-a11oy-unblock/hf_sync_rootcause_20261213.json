@@ -1,0 +1,95 @@
+{
+  "schema": "szl.cto.a11oy-hfsync-rootcause/v1",
+  "generated_at": "2026-12-13T22:35Z",
+  "seat": {
+    "role": "Vibe CTO seat",
+    "rail": "desktop commander dc_e8b5 / betterwithage / 0db48ea2-42bb-4903-be97-0244dd293851"
+  },
+  "owner_directive_verbatim": "USE DESKTOP COMMANDER AND GET IT EVERYTHING DONE ALL YOUR RECOMMENDATIONS YOU'RE THE CTO HANDLE IT",
+  "subject": {
+    "repo": "szl-holdings/a11oy",
+    "workflow": ".github/workflows/hf-sync.yml",
+    "workflow_name": "Sync and Relock Canonical Hugging Face Space",
+    "red_streak_runs": [49170681098, 49169309401, 49169294411, 49167282638, 49166877101, 49165791209, 49160673981, 49156646597, 49156212337, 49155652553, 49153237131],
+    "representative_run": 49066225778,
+    "representative_failed_job": "Classify the canonical runtime and converge configuration before deploy",
+    "emitted": {"status": "HOLD", "reason": "UNCLEAN_WRITER_NOT_ADMITTED", "provider_writes": 0},
+    "exit_code": 2
+  },
+  "root_cause_evidence": {
+    "method": "downloaded the run's own artifacts and read the writer observation that admission consumed",
+    "artifacts": ["canonical-a11oy-preflight-49066225778-1", "canonical-a11oy-preflight-49066225778-2", "canonical-source-admission-49066225778-1"],
+    "attempt_2_baseline": {
+      "file": "fenced-admission-baseline.json",
+      "schema": "szl.hf-config-writer-observation/v1",
+      "status": "BASELINE_OBSERVED",
+      "observation": {
+        "state": "ACTIVE",
+        "claim": "UNCLEAN_HANDOVER",
+        "epoch": 682,
+        "sequence": 35795,
+        "writer_id": "8872865307284a40a5ed41c7729a7825",
+        "storage_boot_id": "54754f380d7c435fb36b255ce7dc26ce",
+        "source_revision": "02b062dee66f0f8f99b865aedbecf1890fe64d1f",
+        "owner_source_revision": "02b062dee66f0f8f99b865aedbecf1890fe64d1f",
+        "heartbeat_age_seconds": 10.958608627319336
+      },
+      "reading": "the writer was live and fenced (ACTIVE, heartbeat 10.96 s old, source identity matched) but its own claim was UNCLEAN_HANDOVER, so admission refused it exactly as designed"
+    },
+    "attempt_1_baseline": {
+      "file": "fenced-admission-baseline.json",
+      "status": "BASELINE_UNAVAILABLE",
+      "reason": "HEARTBEAT_IDENTITY_MISMATCH",
+      "reading": "a second, independent failure mode in the same job: the head and the heartbeat disagreed about writer/boot identity between the two reads, i.e. an epoch rollover race in the collector, not a fault in the writer"
+    },
+    "admission_predicate_source": {
+      "file": ".github/scripts/admit_hf_fenced_runtime.py",
+      "blob_sha": "3fa434766cc3f24c904cc0bd298b1dcceea6646b",
+      "rule": "require(observed[\"state\"] == \"ACTIVE\" and observed[\"claim\"] == \"CLEAN\", \"UNCLEAN_WRITER_NOT_ADMITTED\")"
+    }
+  },
+  "live_state_after_repair": {
+    "source": "hf://datasets/SZLHOLDINGS/a11oy-state/state/v2/head.json and hf://buckets/SZLHOLDINGS/szl-evidence/a11oy/state/v2/lease/heartbeat.json",
+    "head": {
+      "schema": "szl.a11oy-state-head/v2",
+      "state": "ACTIVE",
+      "claim_kind": "CLEAN",
+      "claim_at": "2026-12-13T22:14:18Z",
+      "claim_origins": {"gdw": "RESTORED", "khipu": "RESTORED", "khipu_council": "RESTORED", "khipu_lmdb": "RESTORED", "khipu_repl": "RESTORED", "series_a": "RESTORED", "unay": "RESTORED"},
+      "epoch": 702,
+      "sequence": 36006,
+      "writer_id": "1cbfd4c439194104b571ad3ca35fc14d",
+      "boot_id": "166d757f2fec49f6b242b83ec07f595b",
+      "source_revision": "b6d9ad7cfe71657444141dc050146dcf9314449a",
+      "lease": {"stale_after_seconds": 120, "renewed_at": "2026-12-13T22:19:26Z"}
+    },
+    "heartbeat": {"at": "2026-12-13T22:19:16Z", "epoch": 702, "writer_id": "1cbfd4c439194104b571ad3ca35fc14d", "bytes": 213, "schema": "szl.a11oy-state-heartbeat/v1"},
+    "note": "the writer converged to a CLEAN restore at 22:14:18Z, which is after the newest failing run (22:10:19Z) and after the representative failure (16:04:43Z)"
+  },
+  "action_taken": {
+    "kind": "re-dispatch of the estate's own preflight+sync pipeline, not a code change",
+    "command": "gh workflow run .github/workflows/hf-sync.yml --repo szl-holdings/a11oy --ref main",
+    "run": 49172236108,
+    "dispatched_at": "2026-12-13T22:24:50Z",
+    "preflight_job_result": "Classify the canonical runtime and converge configuration before deploy :: success",
+    "reading": "the exact predicate that failed 11 times in a row admitted the writer on the first attempt after the CLEAN converge"
+  },
+  "corrections_to_my_own_record": [
+    "I claimed the lease heartbeat file was missing. It was never missing: it is present at hf://buckets/SZLHOLDINGS/szl-evidence/a11oy/state/v2/lease/heartbeat.json, 213 bytes, and I was reading the wrong stores (the Space repo and the a11oy-state dataset instead of the szl-evidence bucket).",
+    "I inferred that no writer was admitted and that the evidence collector starves for that reason. Admission was in fact refusing a live, fenced writer whose own claim was UNCLEAN_HANDOVER. The collector failure is downstream of that refusal, not an independent fault."
+  ],
+  "not_retracted": [
+    "the emitted reason code and exit status of each failing run",
+    "the admission predicate itself, which behaved correctly: a writer that has not asserted a clean restore must not be admitted"
+  ],
+  "owner_gated_or_untouched": {
+    "code_changes": 0,
+    "merges": 0,
+    "promotions": 0,
+    "secrets_printed": 0,
+    "spend_usd": 0,
+    "sibling_files_overwritten": 0,
+    "note": "the HEARTBEAT_IDENTITY_MISMATCH race is a real but non-blocking defect; no patch was authored on a 29 KB fail-closed collector without a test to pin it, and it did not cause the streak"
+  },
+  "open_recommendation": "bounded re-read on identity mismatch in the baseline capture path (retry the head/heartbeat pair once, accept only a consistent pair) would convert a benign epoch rollover from a HOLD into a pass without weakening the predicate; needs its own PR with a race test"
+}

@@ -1,0 +1,7 @@
+[Unit]
+Description=SZL r62 rung lane gate (fail-closed)
+
+[Service]
+Type=oneshot
+ExecStart=/bin/bash %h/szl_prod/gate.sh
+Nice=10

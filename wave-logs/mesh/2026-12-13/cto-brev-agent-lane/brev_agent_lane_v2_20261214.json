@@ -1,0 +1,131 @@
+{
+  "schema": "szl.agent.brev-lane/v2",
+  "generated_at": "2026-12-14T00:56:13Z",
+  "seat": {
+    "role": "Vibe CTO seat",
+    "rail": "desktop commander dc_e8b5 / betterwithage / 0db48ea2-42bb-4903-be97-0244dd293851"
+  },
+  "owner_directive_verbatim": "do all your recommdatiosn desktopp comandr ion here and leverage all teh cutting edge software to evolve us",
+  "what_is_new_versus_v1": [
+    "v1 was a door: a bridge, an MCP server, and a rail wrapper that could answer a prompt.",
+    "v2 is an agent: a bounded tool loop that reads real node state before it answers, and writes a sha256 receipt per run.",
+    "v2 is durable: the bridge runs under systemd --user with Restart=always and Linger=yes, so it survives logout and reboot.",
+    "v2 is callable from the rail as one action: dc-agent.ps1 agent -Task \"...\"."
+  ],
+  "pieces": [
+    {
+      "name": "szl_agent_runner.py",
+      "bytes": 5596,
+      "sha256": "d2bd08427ae1e9f982e33deb69a25f7411f3f0184f85dcea3aeb82430808ddb4",
+      "what": "tool-using agent loop over the local ollama rail. Native ollama function calling, five read-only tools (node_gpu, node_disk, node_mem, node_models, node_who), max 6 steps, temperature 0, transcript + sha256 written to ~/szl_agent_bridge/runs before anything is printed."
+    },
+    {
+      "name": "szl-agent-bridge.service",
+      "bytes": 531,
+      "sha256": "d019caf2b54488349b3883ca2248c069d083cfcc02fcd24f130056eeacf7645e",
+      "what": "systemd --user unit for the loopback bridge: Restart=always, RestartSec=5, NoNewPrivileges, PrivateTmp, WorkingDirectory on the lane."
+    },
+    {
+      "name": "agent.sh",
+      "bytes": 1232,
+      "sha256": "572e8a42b98d2e0d15b5710464acf8cd50b101c838a55a4a947adf15cd129214",
+      "what": "node-side entry point, now with agent (task on stdin) and runs (list transcripts) subcommands."
+    },
+    {
+      "name": "dc-agent.ps1",
+      "bytes": 1314,
+      "sha256": "111e4e74f229465c730d4098b06f9b6ecf5d0c8766e51eab1b3b69e1e21b3a83",
+      "what": "rail wrapper: status, gpu, disk, mem, ollama, who, runs, logs, ask -Prompt, agent -Task."
+    },
+    {
+      "name": "szl_agent_bridge.py",
+      "bytes": 6650,
+      "sha256": "170f5b348498fc59607c8812a65639418556ee4ead4dabbfb2f9ab9819b5ceb8",
+      "what": "unchanged from v1: loopback HTTP/JSON on 127.0.0.1:11437 with bearer auth and receipts."
+    },
+    {
+      "name": "mcp_szl_agent.py",
+      "bytes": 5227,
+      "sha256": "27cf2f8ab56201c7527d2fefd55c4ba2bec8cfca816d3b71b5c5cf1a4b1a4e89",
+      "what": "unchanged from v1: MCP over stdio, protocol 2024-11-05, zero dependencies."
+    }
+  ],
+  "verification": [
+    {
+      "id": "V1",
+      "what": "direct agent run on the node",
+      "observed": "task 'report GPU utilisation and free disk' produced 2 tool steps and the answer 'NVIDIA RTX PRO 6000 Blackwell Server Edition has 41% GPU utilisation ... 19G free, 98G used out of 117G (84% used)', receipt sha256 825bd5b3d3ef55354cd36332b640e2e241c441e1c3991c45584dda2dfec954c5"
+    },
+    {
+      "id": "V2",
+      "what": "the same agent driven from the Desktop Commander rail",
+      "observed": "dc-agent.ps1 agent -Task returned a 9-entry model list read from the library plus 'free memory is 174 GB, 240 GB available', 2 tool steps, receipt sha256 11f67a43607946503391e2c09d2bb3b81a2f46d96f2bd82f9e4e9dc403b0e7b7"
+    },
+    {
+      "id": "V3",
+      "what": "durability",
+      "observed": "systemctl --user is-enabled = enabled, is-active = active, NRestarts = 0, loginctl Linger = yes, listener 127.0.0.1:11437 present, bridge status uptime 3.0 s after the unit took over from the manual process"
+    },
+    {
+      "id": "V4",
+      "what": "receipts on disk",
+      "observed": "three transcripts in ~/szl_agent_bridge/runs: 2026-12-14T005304Z-825bd5b3d3ef, 2026-12-14T005457Z-a6625c2c2634, 2026-12-14T005528Z-11f67a436079"
+    }
+  ],
+  "observed_state": {
+    "gpu": "RTX PRO 6000 Blackwell 97887 MiB, 41 percent util, roughly 25 to 40 GB held by a sibling lane across samples",
+    "ollama_library": [
+      "kimi-k3.1-pro:cloud",
+      "kimi-estate-ops:latest",
+      "SZL-Khipu-1.5B-abstain:latest",
+      "SZL-Khipu-1.5B-GGUF:Q4_K_M",
+      "SZL-Qwen2.5-7B-Instruct-GGUF:Q4_K_M"
+    ],
+    "library_note": "the hf.co/... entries are the same layer IDs as the bare names, so they are aliases and cost no extra disk",
+    "disk": "/ 117G total, 98G used, 19G free, 84 percent",
+    "systemd": "user manager reachable, linger enabled"
+  },
+  "blocked_this_lap": {
+    "brev_org_catalog": "https://brev.nvidia.com/org/org-3F4SQqzKA3fTOQwkPVFVRWFig4r/launchables?tab=explore returns a sign-in wall ('Enter your email address to sign in or create an account'). I did not attempt to authenticate as the owner, so the org catalog could not be enumerated and no Launchable was pressed. Launching one remains an owner click and an owner spend.",
+    "brev_cli": "still absent on the box (~/.brev holds brev.pem only), so even an authorised launch could not be scripted from here."
+  },
+  "recommendations_status": [
+    {
+      "rec": "give the Launchables something to call",
+      "status": "DONE last lap, extended this lap"
+    },
+    {
+      "rec": "make the lane durable across restarts",
+      "status": "DONE this lap: systemd --user + Linger=yes, NRestarts 0"
+    },
+    {
+      "rec": "turn the door into an agent",
+      "status": "DONE this lap: tool loop with receipts, proven twice"
+    },
+    {
+      "rec": "launch Hermes first",
+      "status": "OWNER CLICK: spend plus a new machine; also needs the sign-in I will not perform"
+    },
+    {
+      "rec": "watch node disk",
+      "status": "OPEN and worth attention: 19 GB free at 84 percent is the tightest resource on this node, not the GPU"
+    }
+  ],
+  "boundaries": [
+    "bridge binds 127.0.0.1 only; no public listener, no tunnel, no reverse forward",
+    "the agent can reach five read-only probes and nothing else; there is no shell tool and no write tool",
+    "the agent cannot write outside ~/szl_agent_bridge/runs",
+    "systemd unit is user-scope: it touches no sibling unit, no system unit, no sibling crontab",
+    "model calls ran on kimi-k3.1-pro:cloud, so the sibling holding the GPU lost no throughput to this work"
+  ],
+  "zero_line": {
+    "spend_usd": 0,
+    "instances_launched": 0,
+    "public_ports": 0,
+    "secrets_printed": 0,
+    "gpu_seconds": 0,
+    "sibling_processes_touched": 0,
+    "merges": 0,
+    "promotions": 0
+  }
+}

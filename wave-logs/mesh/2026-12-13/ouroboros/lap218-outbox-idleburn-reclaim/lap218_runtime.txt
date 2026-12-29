@@ -1,0 +1,48 @@
+# outbox and idle-burn behaviour
+utc=2026-12-13T22:31:23Z
+--- status
+OUTBOX endpoint=no pending=2 oldest=2026-12-13T22:28:59+00:00 dead=0 archived=0
+--- flush (no endpoint configured)
+FLUSH held: 2 pending, no endpoint (alert_webhook absent or not http)
+--- idle burn 60 min
+IDLE_BURN 2026-12-13T22:31:22+00:00 window=60min billed=9.1351 idle=2.8334 idle_share=31.02% util_mean=51.58% w_mean=190.17 crossed=True latch=False
+--- idle_burn.json
+{
+  "billed_usd": 9.1351,
+  "energy_usd": 0.022809,
+  "generated_at": "2026-12-13T22:31:23+00:00",
+  "idle_share_pct": 31.02,
+  "idle_usd": 2.8334,
+  "kwh": 0.190072,
+  "latch_raised": false,
+  "node_over_energy_x": 400.51,
+  "node_usd_per_hour": 9.14,
+  "samples": 1432,
+  "span_s": 3598.1,
+  "tape": "tape_20261213.jsonl",
+  "threshold_crossed": true,
+  "threshold_usd": 2.0,
+  "util_idle_cutoff_pct": 10.0,
+  "util_mean_pct": 51.58,
+  "w_max": 445.21,
+  "w_mean": 190.17,
+  "w_p50": 215.4,
+  "w_p95": 375.1,
+  "window_end": "2026-12-13T22:31:22+00:00",
+  "window_min": 60.0,
+  "window_start": "2026-12-13T21:31:23+00:00"
+}--- idle latch
+IDLE_BURN 2026-12-13: 2.55 USD of node time bought idle GPU in the last 60 min (28.0% of samples under 10% utilisation, 0.195 kWh, 0.0234 USD of electricity, 389.8x). Card is billing at 9.14 USD/hr.
+next: bash /home/ubuntu/szl-lane/bin/status.sh
+--- outbox tree
+/home/ubuntu/szl-lane/power/outbox/idle-2026-12-13.json
+/home/ubuntu/szl-lane/power/outbox/47826942d88ef196.json
+--- alert.log tail
+2026-12-13T21:55:01+00:00 RAISED status=DEGRADED n=17 reasons=1
+2026-12-13T22:00:01+00:00 RAISED status=DEGRADED n=18 reasons=1
+2026-12-13T22:15:01+00:00 RAISED status=DEGRADED n=19 reasons=1
+2026-12-13T22:20:01+00:00 CLEARED after raised_at: 2026-12-13T20:35:01+00:00 raised_count=19
+2026-12-13T22:25:01+00:00 RAISED status=DEGRADED n=1 reasons=1
+2026-12-13T22:30:01+00:00 RAISED status=DEGRADED n=2 reasons=1
+--- outbox.log tail
+2026-12-13T22:28:59+00:00 SPOOL new /home/ubuntu/szl-lane/power/outbox/47826942d88ef196.json bytes=387

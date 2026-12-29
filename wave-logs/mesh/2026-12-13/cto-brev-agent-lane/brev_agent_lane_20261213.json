@@ -1,0 +1,91 @@
+{
+  "schema": "szl.agent.brev-lane/v1",
+  "generated_at": "2026-12-13T22:5xZ",
+  "seat": {
+    "role": "Vibe CTO seat",
+    "rail": "desktop commander dc_e8b5 / betterwithage / 0db48ea2-42bb-4903-be97-0244dd293851"
+  },
+  "owner_directive_verbatim": "WIRE UP AGENTS TO HELP EVEVOLE US DESTKO[ COMANDER IN",
+  "reading_of_the_directive": "make the Brev Launchable agent stacks usable from the Desktop Commander rail. The page at brev.nvidia.com/agents lists three base agents (OpenClaw, NemoClaw, Hermes). Each is a one-click LAUNCHABLE, meaning a new instance with new cost and a new machine, and none of them can reach this estate without something on the estate for them to call. This lap builds that something, on the instance that already exists, at zero new cost.",
+  "node": {
+    "host": "brev-zaguxuqbem",
+    "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB",
+    "vcpu": 32,
+    "ram_gb": 249,
+    "python": "3.11.18",
+    "docker": "29.10.2",
+    "observed_gpu_load": "41 % util, 25373 MiB used at first sample, 40607 MiB used at a later sample, i.e. a sibling lane is training; this lane used the cloud rail so it touched no VRAM"
+  },
+  "pieces": [
+    {
+      "name": "szl_agent_bridge.py",
+      "where": "node:~/szl_agent_bridge/szl_agent_bridge.py",
+      "bytes": 6650,
+      "sha256": "170f5b348498fc59607c8812a65639418556ee4ead4dabbfb2f9ab9819b5ceb8",
+      "listener": "127.0.0.1:11437 (loopback only)",
+      "endpoints": ["GET /status", "POST /ask", "POST /ops"],
+      "ops_whitelist": ["gpu", "disk", "mem", "ollama", "who"],
+      "auth": "bearer token in ~/szl_agent_bridge/token, mode 0600, generated from os.urandom, never logged or printed",
+      "receipts": "every response carries sha256 + byte count of its canonical body"
+    },
+    {
+      "name": "mcp_szl_agent.py",
+      "where": "node:~/szl_agent_bridge/mcp_szl_agent.py",
+      "bytes": 5227,
+      "sha256": "27cf2f8ab56201c7527d2fefd55c4ba2bec8cfca816d3b71b5c5cf1a4b1a4e89",
+      "protocol": "MCP 2024-11-05 over stdio, JSON-RPC 2.0, zero third-party dependencies",
+      "tools": ["szl_ask", "szl_node_status", "szl_gpu", "szl_disk"]
+    },
+    {
+      "name": "agent.sh",
+      "where": "node:~/szl_agent_bridge/agent.sh",
+      "bytes": 970,
+      "sha256": "ed7a80c9c88f39833858871aef11b592ee74b135533be55f941dbc65adcd7cda",
+      "role": "node-side entry point; reads the token locally and takes a prompt on stdin so no caller quotes JSON"
+    },
+    {
+      "name": "dc-agent.ps1",
+      "where": "Desktop Commander box:C:\\SZL\\cto-daily-20261213\\dc-agent.ps1",
+      "sha256": "fea565c489aa9c9d8f3bfbbb3b4f8d150a1a6209d9598cc044656b266b4a200b",
+      "actions": ["status", "gpu", "disk", "mem", "ollama", "who", "logs", "ask -Prompt"],
+      "role": "the one-command interface from the Desktop Commander rail; never passes or prints the token"
+    }
+  ],
+  "verification": [
+    {"id": "M1", "what": "GET /status through agent.sh", "observed": "ok true, bind 127.0.0.1:11437, host brev-zaguxuqbem, ops whitelist listed, receipt sha256 4251400dd93f7729a6eb84cb9c614df086feec2cc90ffc8d199a3e3c5c10b5f8"},
+    {"id": "M2", "what": "unauthenticated GET /status", "observed": "HTTP 401, as designed"},
+    {"id": "M3", "what": "POST /ops gpu", "observed": "NVIDIA RTX PRO 6000 Blackwell Server Edition, 41 %, 25373 MiB, 97887 MiB, rc 0, receipt sha256 e1c9d336f985e50c3cbbba661fb430d00beff5071007182d80fd5560c7ffdf8f"},
+    {"id": "M4", "what": "POST /ask with a fixed nonce prompt", "observed": "reply exactly SZL-BREV-AGENT-WIRE-7C4E21, model kimi-k3.1-pro, 0.574 s, 82 eval tokens, receipt sha256 838df581c249b6ac1034874ef05b40268feacdd49ab2d91e8dfcf9fb1071cd6b"},
+    {"id": "M5", "what": "sha256 of deployed files on the node", "observed": "matches the local working copies byte for byte after a scp upload"},
+    {"id": "M6", "what": "MCP handshake over stdio", "observed": "initialize returns protocolVersion 2024-11-05 and serverInfo szl-brev-lane 1.0.0; tools/list returns the four tools; tools/call szl_node_status returns the bridge body"},
+    {"id": "M7", "what": "restart from the byte-identical file, then re-prove", "observed": "PID 192612, listener 127.0.0.1:11437, status uptime 3.0 s, ask nonce RESTART-OK-4F2D echoed verbatim in 0.767 s, py_compile both modules OK"},
+    {"id": "M8", "what": "the rail actually used from the Desktop Commander box", "observed": "dc-agent.ps1 status returns the JSON body; dc-agent.ps1 ask -Prompt returns reply DC-BRIDGE-OK-9A31 in 0.612 s, receipt sha256 2a15280ed448f830276c7f13af8d847aa288ca921dd502ceeda424f91442bdad; dc-agent.ps1 gpu returns 41 %, 40607 MiB"}
+  ],
+  "transport_correction": "The first upload piped files through PowerShell Get-Content into ssh cat, which inflated the byte counts by 2 bytes and changed the sha256 (6652 vs 6650). Caught because I compared shas instead of trusting a successful copy. Re-uploaded with scp; node and local shas now match exactly. The bridge was restarted afterwards so the running process is the verified byte image, not the earlier one.",
+  "boundaries": [
+    "bind is 127.0.0.1 only. No public listener, no reverse forward, no tunnel: the bridge is reachable only through the existing ssh rail.",
+    "no arbitrary shell. /ops is a fixed five-command read-only whitelist.",
+    "the lane cannot write outside ~/szl_agent_bridge, so it cannot stomp a sibling lane.",
+    "the token is generated on the node and never leaves it; dc-agent.ps1 reads it inside the remote shell.",
+    "zero VRAM: /ask defaults to kimi-k3.1-pro:cloud, so a sibling holding 40 GB does not get disturbed."
+  ],
+  "launchables_assessment": {
+    "page": "https://brev.nvidia.com/agents",
+    "listed_base_agents": ["OpenClaw", "NemoClaw", "Hermes"],
+    "brev_cli_on_this_box": "absent. %USERPROFILE%\\.brev contains brev.pem only, and Get-Command brev returns nothing, so there is no CLI lane to script a launch from here.",
+    "why_i_did_not_launch_one": "pressing Launch on that page creates a new instance, which is spend on the owner's NVIDIA account and a new machine to secure, and the owner has to pick which stack. That is a click and a budget decision, not a wiring defect.",
+    "what_is_ready_for_them": "when OpenClaw, NemoClaw or Hermes comes up on any node that can ssh here, it only needs one MCP server entry pointing at `ssh blackwell-cloud python3 /home/ubuntu/szl_agent_bridge/mcp_szl_agent.py` over stdio. Nothing has to be installed on the agent's machine. If the agent lands on THIS node, it can use the bridge directly at 127.0.0.1:11437."
+  },
+  "zero_line": {
+    "new_instances_launched": 0,
+    "spend_usd": 0,
+    "public_ports_opened": 0,
+    "secrets_printed": 0,
+    "gpu_seconds_consumed": 0,
+    "provider_writes": 0,
+    "sibling_processes_touched": 0,
+    "merges": 0,
+    "promotions": 0
+  },
+  "next_recommendation": "if the owner wants the branded stack, launch Hermes first: it is the CPU-cheap one with a secure browser dashboard, and pointing it at this MCP server gives an agent that can already see the node. OpenClaw and NemoClaw are the pair to use together when the goal is guarded autonomy, and NemoClaw's guardrails are the reason to prefer it over raw OpenClaw for anything that can act."
+}

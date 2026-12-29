@@ -1,0 +1,15 @@
+OPS55-V51S r30b refire runs after 2026-12-13 ~22:15Z box reboot (up 8:22 at 06:36Z check)
+watcher gate_watch_v41.sh v41d md5 52c36e3caf218856acf529789b9034d6 pid 11757 alive; launcher v5 md5 b4e2111beb4e869a8be45a58afe12aa7 sha256 47d821760353eb9637d2ac964b10b81317ff8eb2e4683c8e665afe4df2cd0537
+run dirs under /opt/dlami/nvme/szl_estate_lane/r30b_run/runs/:
+r30b_v46s_20261214T012506Z  smoke only, aborted pre-rung (no train.pid/train_exit)
+r30b_v46s_20261214T023511Z  train_exit=0 250/250 rung_ckpt nonempty receipt written final_exit=0 @03:04:37Z
+r30b_v46s_20261214T030443Z  train_exit=0 250/250 final_exit=0 @03:34:04Z
+r30b_v46s_20261214T033411Z  train_exit=0 250/250 final_exit=0 @04:03:31Z
+r30b_v46s_20261214T040337Z  train_exit=0 250/250 final_exit=0 @04:33:04Z
+r30b_v46s_20261214T043310Z  train_exit=0 250/250 final_exit=0 @05:02:31Z
+r30b_v46s_20261214T050237Z  train_exit=0 250/250 final_exit=0 @05:32:03Z
+r30b_v46s_20261214T053210Z  train_exit=0 250/250 final_exit=0 @06:01:36Z
+r30b_v46s_20261214T060143Z  train_exit=0 250/250 final_exit=0 @06:31:06Z CANONICAL final_loss 1.8517046661376952 epoch 0.5128
+r30b_v46s_20261214T063113Z  smoke green loss 2.42 then ABORT gates RED pre-rung 06:34:04Z (sibling pid 549119 back on GPU, compete=1) fail-closed, no train started
+summary: 8/8 launched runs reached 250/250 rc=0 with nonempty rung_ckpt + train-receipt.json; same pinned seed/recipe -> final_loss ~1.851-1.854 each
+spend: $0 (public HF downloads only, local box GPU)

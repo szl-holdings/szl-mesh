@@ -1,0 +1,70 @@
+{
+  "schema": "szl.cto.parity-live-repro/v1",
+  "generated_at": "2026-12-14T06:40:51Z",
+  "seat": {
+    "role": "Vibe CTO seat",
+    "rail": "desktop commander dc_e8b5 / betterwithage / 0db48ea2-42bb-4903-be97-0244dd293851",
+    "method": "real verifier executed on the Windows host with python 3.12.10, live GitHub tree and live Hugging Face revision, job-style credential supplied through the environment and never printed"
+  },
+  "trigger": {
+    "owner_verbatim": "execute desktop commadner in push thr forntier now",
+    "reading": "handling authority for the seat's own published recommendations on the rail; not authority to spend, merge, launch or expose"
+  },
+  "question": "is the immutable-base parity attestation actually broken, or is the red a state artifact",
+  "answer": "it is a state artifact: the attestation verifies cleanly against the current head and the current Hugging Face revision",
+  "probe_1_current_head": {
+    "github_ref": "503f6b3667cb224d92bde2b900c0ce60413be883",
+    "github_ref_is": "main head, commit 'fix(r30b): poll gates pre-rung instead of single-shot check (#4398)'",
+    "tree_entries": 7073,
+    "hf_revision": "7eb85d315873d55100d1d2f8aa569e4ac9eb82e4",
+    "verdict": "PASS",
+    "publisher_sha": "816b83265b2eb5e4b73f6dab21e67eb28d53381f",
+    "run_id": 49227823031,
+    "run_attempt": 1,
+    "marker_sha256": "8faebcbf343074f3b8453d8b4963c79cfc8d43590547039e870a4e48a0d13ba0",
+    "binding_sha256": "2ed90c68b49684a5107a440abae9804b1dda85b1ffad9a9d047da8030d364cde",
+    "status": "authenticated-derived",
+    "evidence_class": "REPORTED",
+    "source_byte_equality": false,
+    "execution_authority": false
+  },
+  "probe_2_previous_head": {
+    "github_ref": "7b632290631c3ed0f05e38ba4a27817a85ce0c73",
+    "message": "PUBLICATION_LAG: runtime marker source_sha=503f6b3667cb224d92bde2b900c0ce60413be883 does not equal protected github_ref=7b632290631c3ed0f05e38ba4a27817a85ce0c73; pause the Space or dispatch hf-sync.yml with open_deploy_window=true",
+    "meaning": "the deployed marker tracks the new main head, so any check pinned to the previous head is behind by construction"
+  },
+  "reframe": {
+    "claim": "the 00:57 red on 'Protected base matches immutable HF repository' was a mid-republish lag dressed as a cryptographic failure",
+    "why": "the job verified against 7b63229 while the Space was republishing from 503f6b36; the attestation was not yet fetchable; verify_attestation raised; the blanket handler printed 'attestation was not verified' and discarded the reason",
+    "evidence_boundary": "probe 2 reproduces the lag classification exactly; the specific inner code of the 00:57 run is inferred, not observed, because that run used the pre-change script that discards it. The claim is stated as an inference."
+  },
+  "downstream": [
+    {
+      "kind": "pull_request_comment",
+      "url": "https://github.com/szl-holdings/a11oy/pull/4422#issuecomment-7690028325"
+    },
+    {
+      "kind": "issue",
+      "url": "https://github.com/szl-holdings/a11oy/issues/4424",
+      "title": "parity guard: classify deployed-base lag instead of reporting an attestation failure",
+      "state": "propose-only, unassigned, unmerged"
+    },
+    {
+      "kind": "pull_request",
+      "url": "https://github.com/szl-holdings/a11oy/pull/4422",
+      "state": "OPEN, not merged, not promoted"
+    }
+  ],
+  "verification": [
+    "the patched verifier was fetched from the branch and hashed on the device: 42595 bytes, sha256 77218bd80fcc12fb52332212ad1c8d61516c7cdc8b44015b1d86ea0646b80111",
+    "probe 1 printed VERDICT=PASS with publisher, run id, marker and binding digests",
+    "probe 2 printed the PUBLICATION_LAG message with both SHAs",
+    "main head was confirmed as 503f6b36 with parent 7b63229 by gh api, so the two probes differ only by the ref being verified"
+  ],
+  "boundaries": [
+    "no merge, no promotion, no tag, no branch protection change, no workflow dispatch",
+    "no spend, no launch, no public listener, no tunnel, no relay",
+    "no secret printed: the credential was read into an environment variable and only a boolean presence check was echoed",
+    "zero-stomp: reads only, plus one comment on my own PR and one proposal issue"
+  ]
+}

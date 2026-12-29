@@ -1,0 +1,12 @@
+[Unit]
+Description=SZL r62 rung lane gate every 20 minutes
+
+[Timer]
+OnBootSec=5min
+OnUnitActiveSec=20min
+AccuracySec=60s
+Persistent=true
+Unit=szl-chassis-gate.service
+
+[Install]
+WantedBy=timers.target

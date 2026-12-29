@@ -1,0 +1,5 @@
+Kimi V53S-PARALLEL required action executed 2026-12-14T14:28Z: eval watcher patched to require SUSTAINED quiet (5 consecutive green 60s ticks) + single-flight EVAL_FIRED marker before firing; HALT after fired/done.
+old eval_watch_v52s.sh md5 2ba99f617ea8d3cf3cfb7cf518a02017 pid 575458 killed, .bak-v1 kept
+new eval_watch_v52s.sh md5 c347362d72bf7630ceb67475ce520734, SYNTAX_OK, pid 1106360 (setsid-detached), first tick: 2026-12-14T14:28:01Z free=62185 util=80 compete=1 sft=0 lock=0 done=0 fired=0 quiet=0/5 -> RED
+eval_run_v52s.sh md5 d6aedf10104a8f9c2596da8aa86d3121 UNCHANGED; harness/probes/scoring pins unchanged (cc9c8b07.../10dd1a40.../f7c01564...); candidate still canonical r30b_v46s_20261214T060143Z/rung_ckpt; out receipt_r30b_go_v52s.json
+only OUR watcher was patched; dev v52 files (gate_watch_v52.sh 10609433..., launch_r30b_v52.sh, run_manifest_v52.json, FIRE_DIGEST_v52) and sibling lanes untouched

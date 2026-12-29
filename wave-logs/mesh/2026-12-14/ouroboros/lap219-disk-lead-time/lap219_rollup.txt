@@ -1,0 +1,23 @@
+lap219 outbox rollup
+utc=2026-12-14T06:44:04Z
+--- before
+OUTBOX pending=27 rolled=0 archived=0 dead=0 cap=12 keep=6
+--- dry run
+DRY would fold 877515e0c256adb9.json kind=health_alert created=2026-12-14T00:15:01+00:00
+DRY would fold 5b2ec52fad24206c.json kind=health_alert created=2026-12-14T00:20:01+00:00
+DRY would keep 6, fold 21
+--- run
+ROLLUP folded=21 kept=6 pending_now=7 item=aa503981f6c272dc.json
+--- after
+OUTBOX pending=7 rolled=21 archived=0 dead=0 cap=12 keep=6
+--- rolled sample
+2aea6e034da4b16b.json
+4489b2cca181e231.json
+47826942d88ef196.json
+--- rollup payload head
+OUTBOX ROLLUP 2026-12-14T06:44:04+00:00
+folded=21 kept=6
+an endpoint has never been configured, so these were never sent.
+every folded payload is preserved byte for byte under power/outbox/rolled/
+
+- 47826942d88ef196.json kind=health_alert created=2026-12-13T22:28:59+00:00 seen=2 :: raised_at: 2026-12-13T22:25:01+00:00 | raised_count: 1 | status: DEGRADED | checked_at: 2026-12-13T22:25:01+00:00 | free_gib: 24.11 | gp

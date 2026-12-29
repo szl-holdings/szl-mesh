@@ -1,0 +1,6 @@
+gate_watch_v41.sh (v41d)  md5 52c36e3caf218856acf529789b9034d6  pid 11757 alive at 06:47Z
+launch_r30b_v46.sh (v5)   md5 b4e2111beb4e869a8be45a58afe12aa7  sha256 47d821760353eb9637d2ac964b10b81317ff8eb2e4683c8e665afe4df2cd0537  (v41 same md5, .bak-v5 kept)
+run_manifest_v40.json pre-flip  md5 4c43f419d6df8dd5b26c786ed1758ebb  sha256 34719f1a28f695079b27b0b806b4ceef2d18d219c9f23be3d80de663c82ac656 (== FIRE_DIGEST, status FIRE_ARMED)
+run_manifest_v40.json post-flip sha256 e40a689f357f5f6c5258ed2083b1526ed0b65fcd2f6e74e4db81b9690c58aa62  status FIRED_COMPLETE_R30B  (bak: run_manifest_v40.json.bak-v51s)
+watcher after flip: 2026-12-14T06:39:09Z sha_ok=0 status=FIRED_COMPLETE_R30B ... -> RED digest_mismatch_disarmed (refire loop stopped, fail-closed) 06:40:09Z same
+FIRE_LOCK absent (NO_LOCK)

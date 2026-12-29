@@ -1,0 +1,64 @@
+{
+  "schema": "szl.cto.kimi-orchestration/v1",
+  "generated_at": "2026-12-14T07:09:08Z",
+  "seat": {
+    "role": "Vibe CTO seat as orchestrator",
+    "rail": "desktop commander dc_e8b5 / betterwithage / 0db48ea2-42bb-4903-be97-0244dd293851",
+    "worker_host": "brev-zaguxuqbem",
+    "worker_model": "kimi-k3.1-pro:cloud",
+    "worker_rail": "ollama on 127.0.0.1:11434, /api/chat, stream false, temperature 0"
+  },
+  "trigger": {
+    "owner_verbatim": "desktop commander in with ollama kimi pro doing manual labor and you orchestrate",
+    "reading": "dispatch the grunt work to the local Kimi worker and keep the orchestration, verification and receipts with this seat"
+  },
+  "job": {
+    "task": "classify every open pull request in szl-holdings/a11oy into a fixed taxonomy with one grounded sentence each",
+    "items": 16,
+    "inputs_used": ["title", "author", "head ref", "draft flag", "body excerpt capped at 700 characters"],
+    "taxonomy": {
+      "kind": ["dependency-bump", "ci-fix", "docs", "feature", "refactor", "test", "automation", "governance", "unknown"],
+      "risk": ["low", "medium", "high"],
+      "action": ["merge-ready-review", "needs-owner", "needs-rebase", "supersede-close", "blocked", "investigate"]
+    }
+  },
+  "calibration": {
+    "first_attempt": "num_predict 300 produced empty content on all 16 items: a reasoning model spent the entire budget on thinking (eval_count == 300, response sha256 == e3b0c442... the empty-string digest)",
+    "fix": "raise num_predict to 1200, drop format=json, extract the first JSON object from content or from the thinking field, one retry per item",
+    "result_after_fix": "16 of 16 schema-valid on the first accepted attempt, 3.4 to 4.9 seconds per item"
+  },
+  "results": {
+    "items_total": 16,
+    "schema_valid": 16,
+    "unique_verdicts": 16,
+    "out_jsonl_rows": 59,
+    "out_jsonl_valid_rows": 23,
+    "duplicate_rows_note": "59 rows because the failed 300-token pass, the calibration pair and the resumed run all append to the same log; the report deduplicates by PR number preferring valid rows",
+    "structural_agreement": "16 of 16",
+    "reason_agreement": "14 of 16",
+    "unsupported_claims": [
+      {"pr": 4418, "claim": "called a draft Lane A PR", "record": "draft=false", "action_survives": true},
+      {"pr": 4394, "claim": "seven passing offline fixtures", "record": "no count present", "action_survives": true}
+    ],
+    "action_distribution": {"merge-ready-review": 9, "needs-owner": 5, "blocked": 1, "investigate": 1},
+    "risk_distribution": {"low": 6, "medium": 4, "high": 6}
+  },
+  "integrity": {
+    "queue_sha256": "82d8828ac6f1678dbefa87cdcc81aa614bb238d49fe8fd0c9e49115449e926c4",
+    "out_jsonl_sha256": "c8b856cd4f16c4918316b9c8fd6150a60f00213aa97f29de8691b514221feb71",
+    "worker_script_sha256": "dd739410934c0e9ed7e6b3933cc26c799fee32de85a9c2eaff64ad194a8fbad5",
+    "per_item": "each out.jsonl row carries prompt_sha256, response_sha256, seconds, eval_count and the validated verdict"
+  },
+  "artifact": {
+    "path": "wave-logs/mesh/2026-12-14/cto-kimi-triage/kimi_triage_20261214.md",
+    "commit": "e737c578358d48238a5b18ec70fc01e553993795",
+    "readback": "byte-identical"
+  },
+  "boundaries": [
+    "public repository metadata only, no credentials in any prompt",
+    "the worker had no tools, no shell and no write access: it could only return text",
+    "cloud model traffic left the node to the provider; disclosed rather than glossed",
+    "no merge, no push to a protected branch, no promotion, no tag, no spend, no launch",
+    "no sibling lane touched; the worker wrote only inside ~/.orchestrator on the node"
+  ]
+}

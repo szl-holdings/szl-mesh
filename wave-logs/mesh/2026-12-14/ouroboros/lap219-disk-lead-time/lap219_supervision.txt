@@ -1,0 +1,38 @@
+lap219 supervision continuity
+utc=2026-12-14T06:44:04Z
+--- uptime
+ 06:44:04 up  8:29,  0 users,  load average: 1.54, 1.81, 1.55
+--- boot
+reboot   system boot  6.8.0-1073-aws   Sun Dec 13 22:14   still running
+reboot   system boot  6.8.0-1073-aws   Sun Dec 13 11:07 - 22:03  (10:56)
+--- lane processes
+1242 /usr/bin/python3 /home/ubuntu/szl-lane/bin/meter_daemon.py
+--- meter state age and last sample
+health/health.json age_s=243.3 keys= 9 gpu= None w_now= None util_now= None
+power/state.json age_s=0.2 keys= 12 gpu= None w_now= None util_now= None
+--- alert log raises and clears since 22:00Z
+130
+6
+2026-12-14T00:55:01+00:00 RAISED status=DEGRADED n=4 reasons=1
+2026-12-14T01:00:01+00:00 RAISED status=DEGRADED n=5 reasons=1
+2026-12-14T01:05:01+00:00 RAISED status=DEGRADED n=6 reasons=1
+2026-12-14T01:10:01+00:00 CLEARED after raised_at: 2026-12-14T00:40:01+00:00 raised_count=6
+--- outbox state
+OUTBOX endpoint=no pending=27 oldest=2026-12-13T22:28:59+00:00 dead=0 archived=0
+--- rollup state
+OUTBOX pending=27 rolled=0 archived=0 dead=0 cap=12 keep=6
+--- disk now
+Filesystem                      Size  Used Avail Use% Mounted on
+/dev/root                       117G   98G   19G  85% /
+/dev/mapper/vg.01-lv_ephemeral  1.7T  264G  1.4T  16% /opt/dlami/nvme
+--- sibling model pull that caused the excursion
+total 18876408
+-rw-rw-r-- 1 ubuntu ubuntu      11544 Dec 14 00:56 LICENSE
+-rw-rw-r-- 1 ubuntu ubuntu      77643 Dec 14 00:56 README.md
+-rw-rw-r-- 1 ubuntu ubuntu       7756 Dec 14 00:56 chat_template.jinja
+-rw-rw-r-- 1 ubuntu ubuntu       3126 Dec 14 00:56 config.json
+-rw-rw-r-- 1 ubuntu ubuntu    3353259 Dec 14 00:56 merges.txt
+-rw-rw-r-- 1 ubuntu ubuntu 5276436216 Dec 14 00:56 model.safetensors-00001-of-00004.safetensors
+-rw-rw-r-- 1 ubuntu ubuntu 5335161512 Dec 14 00:56 model.safetensors-00002-of-00004.safetensors
+-rw-rw-r-- 1 ubuntu ubuntu 5368717440 Dec 14 00:56 model.safetensors-00003-of-00004.safetensors
+91M	/home/ubuntu/szl_models

@@ -1,0 +1,16 @@
+START 2026-12-13T22:29:52Z mode=dry root_free=12G bytes=12552753152
+allowlist=apt-cache,journald,pip-cache,lane-pycache nothing else
+STEP apt-cache DRY would run: sudo -n apt-get clean
+STEP journald DRY would run: sudo -n journalctl --vacuum-time=2d --quiet
+STEP pip-cache DRY would run: python3 -m pip cache purge
+STEP lane-pycache DRY would remove 2 dirs
+END 2026-12-13T22:30:02Z root_free=12G bytes=12394876928 freed_bytes=-157876224
+RESULT NONE_FREED delta=-157876224 (nothing in the allowlist had bytes to give)
+START 2026-12-13T22:30:02Z mode=apply root_free=12G bytes=12394651648
+allowlist=apt-cache,journald,pip-cache,lane-pycache nothing else
+STEP apt-cache rc=0 
+STEP journald rc=0 
+STEP pip-cache rc=0 Files removed: 694 (1516.3 MB)
+STEP lane-pycache rc=0 removed_dirs=2
+END 2026-12-13T22:30:33Z root_free=13G bytes=13193523200 freed_bytes=798871552
+RESULT FREED 761 MiB

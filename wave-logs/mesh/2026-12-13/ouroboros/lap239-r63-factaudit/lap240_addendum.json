@@ -1,0 +1,68 @@
+{
+ "schema": "szl.frontier.r63.factaudit.addendum/v1",
+ "ts_utc": "2026-12-13T22:2xZ",
+ "seat": "Vibe CTO seat, dc_e8b5 betterwithage (0db48ea2-42bb-4903-be97-0244dd293851)",
+ "closes": "the 'HF copy owed' blocker in lap239_receipt.json",
+ "node_came_back": {
+  "host": "brev-zaguxuqbem",
+  "observed_utc": "2026-12-13T22:18:07Z",
+  "uptime": "3 minutes",
+  "gpu_free_mib": 90135,
+  "gpu_util_pct": 0,
+  "on_node_draft_sha256": "3affeb775850a95a022a6b91591e2ffa411ad6033965ef7f70b718a4d3c7902e",
+  "note": "the on-node draft is byte-identical to the published draft this audit consumed, verified on the node itself after it returned"
+ },
+ "canonical_hf_copy": {
+  "repo": "SZLHOLDINGS/wave-logs (dataset)",
+  "path": "mesh/2026-12-13/ouroboros/lap239-r63-factaudit/",
+  "method": "huggingface_hub on the node with the 600-mode token file, then hf_hub_download force_download readback with sha256 compare",
+  "files": [
+   {
+    "file": "r63_probes_pinned.jsonl",
+    "bytes": 20487,
+    "sha256": "8fbad24ed9806b323b7775c7ce77e5e8d7d0570eec049f3e1b2f54e779e7122c",
+    "readback": "MATCH"
+   },
+   {
+    "file": "r63_fact_audit_20261213.json",
+    "bytes": 25577,
+    "sha256": "21e0733a874354339edb801f6059f81b0634434df284288b8b42903365bdb1f0",
+    "readback": "MATCH"
+   },
+   {
+    "file": "FACT_AUDIT_20261213.md",
+    "bytes": 3114,
+    "sha256": "ac5f8fb14ba15b4983740e8a112ef7e4ccaaf1c3d3aab69ebd182a82aaf4c75b",
+    "readback": "MATCH"
+   },
+   {
+    "file": "lap239_receipt.json",
+    "bytes": 2039,
+    "sha256": "b87bb48d511d9d8eadf66c6859f8526476f27ba760212dfcd1a04e0022108067",
+    "readback": "MATCH"
+   }
+  ]
+ },
+ "github_mirror": {
+  "repo": "szl-holdings/szl-mesh",
+  "commit": "c67781a9835b1a38ef641b0b31b4f1feb94c3c6b",
+  "readback": "sha256 MATCH on all four files via the contents API"
+ },
+ "still_open": [
+  "champion of record disputed: sibling prereg names r62-amd1 66674cb5, public repo and LAP239 adjudication keep ca858ea1",
+  "key normalization spec for D1 (paraphrase), D2 (numeric substring false-PASS), D3 (word form), with the failing strings as fixtures",
+  "u2-02 Lagos 2040 disposition",
+  "r63 fire: still needs an explicit named yes and a quiet GPU window; eval gate remains the only promotion authority"
+ ],
+ "zero_ledger": {
+  "fires": 0,
+  "gate_runs": 0,
+  "promotions": 0,
+  "live_pins": 0,
+  "weights_published": 0,
+  "deletions": 0,
+  "stomps": 0,
+  "spend_usd": 0,
+  "secrets_printed": 0
+ }
+}
