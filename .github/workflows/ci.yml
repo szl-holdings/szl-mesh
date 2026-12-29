@@ -281,7 +281,8 @@ jobs:
           python -m pytest tests/test_runtime.py tests/test_receipt_shapes.py
           tests/test_receipt_signer_identity.py tests/test_enrollment_trust.py
           tests/test_receipt_operation_binding.py
-          tests/test_track_semilattice.py -q
+          tests/test_track_semilattice.py
+          tests/test_log_safety_and_assets.py -q
 
   # ── Chronicle Database Test ──────────────────────────────────────
   # Chronicle: refuse stale/non-verifiable local database evidence.

@@ -41,6 +41,11 @@ from __future__ import annotations
 import hashlib
 import json
 import logging
+
+try:
+    from .log_safety import log_value
+except ImportError:
+    from log_safety import log_value
 import os
 import random
 import secrets
@@ -538,7 +543,10 @@ class MeshCoordinator:
 
         # --- F7 Chaski idempotence ---
         if self._relay.is_duplicate(request_id):
-            log.info("dispatch: duplicate request_id=%s — idempotent reject", request_id)
+            log.info(
+                "dispatch: duplicate request_id=%s — idempotent reject",
+                log_value(request_id),
+            )
             return False, {"dispatched": False, "reason": "duplicate request_id (F7 Chaski idempotence)"}
 
         # --- Λ advisory gate (Conjecture 1) ---
@@ -546,7 +554,7 @@ class MeshCoordinator:
         if not passed:
             log.info(
                 "dispatch: Λ advisory gate REJECTED request_id=%s score=%.3f",
-                request_id, score,
+                log_value(request_id), score,
             )
             return False, {
                 "dispatched": False,
@@ -628,7 +636,7 @@ class MeshCoordinator:
 
         log.info(
             "dispatch: request_id=%s -> node=%s (%s) Λ=%.3f conns=%d chain=%.8s",
-            request_id, node_id, selected["node_name"],
+            log_value(request_id), log_value(node_id), log_value(selected["node_name"]),
             score, selected["active_connections"], receipt_entry["chain_hash"],
         )
 

@@ -112,3 +112,39 @@ def test_ouroboros_driver_loop_pass(tmp_path):
             raise first_error
 
     assert summary["final_verdict"] == "PASS"
+
+
+def test_demo_main_constructs_locked_gate(monkeypatch, tmp_path, capsys):
+    driver = _import_examples_module("driver")
+    observed = []
+
+    def capture_loop(prereg, master, eval_fn, out_dir):
+        observed.append(prereg)
+        assert out_dir == str(tmp_path / "unused-output")
+        assert prereg["thresholds"] == {"negative_loss": -0.01}
+        assert prereg["gate"].check(eval_fn(master))["verdict"] == "PASS"
+        assert prereg["gate"].check({"negative_loss": -0.02})["verdict"] == "FAIL"
+        return {"final_verdict": "PASS"}
+
+    monkeypatch.setattr(driver, "run_loop", capture_loop)
+    monkeypatch.setattr(sys, "argv", ["driver", "--out-dir", str(tmp_path / "unused-output")])
+    assert driver.main() == 0
+    assert len(observed) == 1
+    assert json.loads(capsys.readouterr().out)["final_verdict"] == "PASS"
+    assert not (tmp_path / "unused-output").exists()
+
+
+def test_demo_main_preserves_unexpected_loop_error(monkeypatch):
+    import pytest
+    driver = _import_examples_module("driver")
+    calls = []
+
+    def unavailable_loop(*args):
+        calls.append(args)
+        raise TypeError("ordinary fixture failure")
+
+    monkeypatch.setattr(driver, "run_loop", unavailable_loop)
+    monkeypatch.setattr(sys, "argv", ["driver"])
+    with pytest.raises(TypeError, match="ordinary fixture failure"):
+        driver.main()
+    assert len(calls) == 1

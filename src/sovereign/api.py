@@ -70,6 +70,7 @@ try:
         verify_join_token,
     )
     from .szl_mesh_coordinator import MeshCoordinator
+    from .log_safety import log_value
 except ImportError:
     # Fallback: try absolute import when running as a standalone module
     import sys as _sys
@@ -85,6 +86,7 @@ except ImportError:
         verify_join_token,
     )
     from szl_mesh_coordinator import MeshCoordinator  # type: ignore[no-redef]
+    from log_safety import log_value
 
 log = logging.getLogger("szl.mesh.api")
 
@@ -221,7 +223,10 @@ def _join_handler(req: JoinRequest) -> Dict[str, Any]:
             timestamp_utc=req.timestamp_utc,
         )
     except Exception as exc:
-        log.warning("enroll_node error for %s: %s", req.node_id, exc)
+        log.warning(
+            "enroll_node error for %s: %s",
+            log_value(req.node_id), log_value(exc),
+        )
         raise HTTPException(
             status_code=422,
             detail={
@@ -288,7 +293,10 @@ def _dispatch_handler(req: DispatchRequest) -> Dict[str, Any]:
     try:
         result = coordinator.dispatch(req.request_id, req.payload)
     except Exception as exc:
-        log.warning("dispatch error for %s: %s", req.request_id, exc)
+        log.warning(
+            "dispatch error for %s: %s",
+            log_value(req.request_id), log_value(exc),
+        )
         raise HTTPException(
             status_code=503,
             detail={

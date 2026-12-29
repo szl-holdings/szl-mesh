@@ -668,7 +668,9 @@ def _demo_eval(model):
     # A deterministic, deliberately small demo metric.  Real users supply an
     # evaluation function and a preregistered gate with explicit thresholds.
     values = [float(v) for row in model for v in row]
-    return {"loss": sum(v * v for v in values) / max(1, len(values)),
+    loss = sum(v * v for v in values) / max(1, len(values))
+    # LockedGate thresholds are lower bounds, so negate this lower-is-better metric.
+    return {"loss": loss, "negative_loss": -loss,
             "finite": all(math.isfinite(v) for v in values)}
 
 
@@ -689,16 +691,12 @@ def main():
         "seed": args.seed,
         "reinit": "fresh",
         "train": {"X": x, "target": target, "steps": args.steps, "lr": 0.01},
-        # A LockedGate is used when available; its exact policy remains in the
-        # sibling module.  The demo gate is intentionally conservative.
-        "gate": gates.LockedGate(),
+        # Demo-only policy: mean squared loss must be at most 0.01.
+        # The explicit pre-registration also rejects nonfinite metric values.
+        "thresholds": {"negative_loss": -0.01},
     }
-    try:
-        summary = run_loop(prereg, master, _demo_eval, args.out_dir)
-    except TypeError:
-        # Some LockedGate implementations require a preregistration mapping.
-        prereg["gate"] = gates.make_gate_from_prereg(prereg)
-        summary = run_loop(prereg, master, _demo_eval, args.out_dir)
+    prereg["gate"] = gates.make_gate_from_prereg(prereg)
+    summary = run_loop(prereg, master, _demo_eval, args.out_dir)
     printable = {k: v for k, v in summary.items() if k != "W_master"}
     print(json.dumps(_jsonable(printable), sort_keys=True, indent=2))
     return 0 if summary["final_verdict"] == "PASS" else 1

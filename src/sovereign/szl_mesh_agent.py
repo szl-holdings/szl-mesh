@@ -50,6 +50,11 @@ import hashlib
 import hmac as _hmac
 import json
 import logging
+
+try:
+    from .log_safety import log_value
+except ImportError:
+    from log_safety import log_value
 import secrets
 import threading
 import time
@@ -449,7 +454,7 @@ class JobReceiptLedger:
             self._head_hash = chain_hash
             log.debug(
                 "receipt appended: node=%s seq=%d job=%s chain_hash=%.8s",
-                self.node_id, seq, job_id, chain_hash,
+                log_value(self.node_id), seq, log_value(job_id), chain_hash,
             )
             return entry
 
