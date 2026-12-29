@@ -1,0 +1,4 @@
+# Trusted approver public keys for the ouroboros GPU fire gate.
+# Format (ssh-keygen allowed_signers): <principal> namespaces="szl-gpu-fire@szl-holdings" <keytype> <base64 public key>
+# This file intentionally contains NO keys: until the owner adds a public key in a
+# reviewed PR, every GPU approval fails closed. Never add a key an agent controls.
