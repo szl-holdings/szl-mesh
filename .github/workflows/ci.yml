@@ -146,7 +146,7 @@ jobs:
 
       - name: Install dependencies
         run: |
-          pip install -r examples/hello-mesh/requirements.txt
+          pip install --require-hashes -r examples/hello-mesh/requirements.txt
 
       - name: Run hello_mesh.py
         run: |
@@ -238,7 +238,9 @@ jobs:
         with:
           python-version: "3.11"
       - name: Install package and test runner
-        run: python -m pip install -e . pytest
+        run: |
+          python -m pip install --require-hashes -r requirements-dev.lock.txt
+          python -m pip install --no-deps -e .
       - name: Verify quorum policy and signature regressions
         run: python -m pytest tests/test_quorum.py tests/test_quorum_policy.py tests/test_corroboration_boundary.py -q
 
@@ -253,7 +255,9 @@ jobs:
         with:
           python-version: "3.11"
       - name: Install package and test runner
-        run: python -m pip install -e . pytest
+        run: |
+          python -m pip install --require-hashes -r requirements-dev.lock.txt
+          python -m pip install --no-deps -e .
       - name: Run ouroboros fixture and driver-loop tests
         run: python -m pytest tests/test_ouroboros_fixture.py -q
 
@@ -269,7 +273,9 @@ jobs:
         with:
           python-version: "3.11"
       - name: Install package and test runner
-        run: python -m pip install -e . pytest
+        run: |
+          python -m pip install --require-hashes -r requirements-dev.lock.txt
+          python -m pip install --no-deps -e .
       - name: Verify enrollment and receipt trust boundaries
         run: >-
           python -m pytest tests/test_runtime.py tests/test_receipt_shapes.py
@@ -297,7 +303,9 @@ jobs:
         with:
           python-version: ${{ matrix.python-version }}
       - name: Install local package and offline test runner
-        run: python -m pip install -e . pytest
+        run: |
+          python -m pip install --require-hashes -r requirements-dev.lock.txt
+          python -m pip install --no-deps -e .
       - name: Test durable CRDT, DSSE, revocation and rollback contracts
         run: python -m pytest -q tests/test_mesh_chronicle.py tests/test_agentic_fabric.py tests/test_heritage_math.py tests/test_heritage_joint.py
       - name: Smoke local synthetic database (no provider writes)
@@ -318,11 +326,9 @@ jobs:
 
       - name: Install package + canonical szl-receipt spine
         run: |
-          pip install -e .
-          # Org convention (matches governed-inference-meter): install the
-          # canonical szl-receipt lib pinned to the v0.2.0 tag.
-          pip install "git+https://github.com/szl-holdings/szl-receipt.git@v0.2.0"
-          pip install "pytest>=7"
+          # Lock includes the declared optional spine (szl-receipt-dsse>=0.3.1).
+          python -m pip install --require-hashes -r requirements-dev.lock.txt
+          python -m pip install --no-deps -e .
 
       - name: Run spine test
         run: |

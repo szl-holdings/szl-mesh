@@ -44,7 +44,7 @@ companion PR `chore/uds-mesh-pointer` on `uds-bundles`.
 
 *License: Apache-2.0 · © 2026 Lutar, Stephen P. — SZL Holdings*
 
-Doctrine v11 — 749/14/163 — c7c0ba17 · Λ = Conjecture 1 (never a theorem) · SLSA L1+L2 · HONESTY OVER CHECKLIST
+Doctrine v11 — 749/14/163 — c7c0ba17 · Λ = Conjecture 1 (never a theorem) · SLSA L1 workflow source only; no verified SLSA L2 provenance for this repository · HONESTY OVER CHECKLIST
 
 Signed-off-by: Yachay <yachay@szlholdings.ai>
 Co-Authored-By: Perplexity Computer Agent <agent@perplexity.ai>

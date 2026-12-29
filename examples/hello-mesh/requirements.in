@@ -1,0 +1,6 @@
+# hello-mesh Python dependency ranges; regenerate requirements.txt with uv pip compile.
+# The example itself uses only the standard library. These packages support future transport work.
+grpcio>=1.86.0
+grpcio-tools>=1.86.0
+protobuf>=7.36.2,<8.0.0
+cryptography>=50.0.2

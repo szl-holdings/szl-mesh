@@ -29,6 +29,8 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 * **spans:** add killinchu.courier.* cross-organ DSSE span schema for UDS mesh resurrection ([3eac0d4](https://github.com/szl-holdings/uds-mesh/commit/3eac0d43c9e5dd4e8135a88f9baf0340448383b4))
 * **spans:** add rosie.decision.* cross-organ DSSE span schema for UDS mesh resurrection ([ad465d0](https://github.com/szl-holdings/uds-mesh/commit/ad465d07b792178e17e4aed8c3ea7b0ba9c5643d))
 * **spans:** add sentra.gate.* cross-organ DSSE span schema for UDS mesh resurrection ([8075750](https://github.com/szl-holdings/uds-mesh/commit/807575020276248a14a77cfeb1bf3d30febd3785))
+> Historical release-note wording retained below; its assurance level is unverified for this repository.
+
 * **supply-chain:** add SLSA Level 3 provenance generator on release ([#26](https://github.com/szl-holdings/uds-mesh/issues/26)) ([722376a](https://github.com/szl-holdings/uds-mesh/commit/722376accdce6087a8b68e77d20e282b01969ff3))
 * **uds-mesh:** PQC dual-sign governance-receipts-pqc.ts [PhD v0.4] ([3b15906](https://github.com/szl-holdings/uds-mesh/commit/3b15906fe7bdc8dc31e66d0d8dfcc7dd72dda499))
 * **uds-v0.2.0:** capstone pointer manifest + extended attestations ([25a7e53](https://github.com/szl-holdings/uds-mesh/commit/25a7e53e7402db9d82cf6fcebb98ec48345f4a9a))

@@ -26,6 +26,8 @@ workflows, telemetry subtree, and historical receipts are preserved. The earlier
 README accurately described the deleted-source state; package source is present
 again in this checkout.
 
+## Limitations
+
 Restored source and passing local tests do not establish a new package release,
 a deployed mesh node, or runtime enrollment. The published distribution below
 remains a separate artifact; its bytes are not asserted to equal this recovered
@@ -53,8 +55,15 @@ pip install szl-mesh==0.1.0
 ## Development and release
 
 ```sh
-python -m pip install -e .
+python -m pip install --require-hashes -r requirements-dev.lock.txt
+python -m pip install --no-deps -e .
 ```
+
+The development lock covers Python 3.10 and later, the package, its optional
+canonical receipt spine, mesh-command API test dependencies, and the test runner.
+Its source is `requirements-dev.in`.
+The hello example has its own hash-locked requirements and source `.in` file.
+CI installs these locks with hash verification before installing local source.
 
 The restored canonical publisher at `.github/workflows/publish-pypi.yml` builds
 and checks distributions on pull requests. Publication remains restricted to a
