@@ -1,0 +1,1932 @@
+{
+ "lap": "LAP108",
+ "generated": "2026-12-06T06:35:00Z",
+ "org": "szl-holdings",
+ "doctrine": "propose-only; merges owner-gated; doctrine v11; receipts sha256 EXACT before ledger",
+ "counts": {
+  "total": 201,
+  "code_cluster_repos": 6,
+  "code_reference_repos": 22,
+  "nemotron_repo_level": 23,
+  "absent_repo_level": 178,
+  "nemotron_files_org_wide_sampled": 100,
+  "nemotron_files_org_wide_total": 458
+ },
+ "claim_note": "Claim of runtime nemotron in all 201 repos is FALSE until wired; this manifest is the honest estate-level registry. Code wiring only in measured clusters; README badges opt-in per repo later.",
+ "repos": [
+  {
+   "repo": "platform",
+   "nemotron_role": "code_reference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [
+    "replit-sync/FORGE_SZL_NEMO.md",
+    "replit-sync/FORGE_2GPU_ENERGY.md",
+    "replit-sync/forge-agent-exec-20260614T165552Z.md",
+    "replit-sync/mesh/A11OY_MESH_ROUTING.md"
+   ],
+   "readme_nemotron": false,
+   "pushed": "2026-12-06T05:38:56Z"
+  },
+  {
+   "repo": ".github",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-05T05:24:13Z"
+  },
+  {
+   "repo": "a11oy",
+   "nemotron_role": "ingest_voters",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [
+    "szl_nemotron_ingest.py",
+    "szl_nemotron_corpus.py",
+    "packages/inference/src/voters/nemotron_super_49b.py",
+    "docs/SZL_NEMO_FINE_TUNING.md",
+    "docs/SZL_NEMO_QUALIFICATION.md",
+    "model_release/szl-nemo/MODEL_CARD_DRAFT.md",
+    "model_release/szl-nemo/Modelfile",
+    "model_release/szl-nemo/LOW_VRAM_CALIBRATION.md",
+    "packages/inference/src/voters/__init__.py",
+    "szl_nemo_agents.py"
+   ],
+   "readme_nemotron": false,
+   "pushed": "2026-12-06T05:48:11Z"
+  },
+  {
+   "repo": "ouroboros",
+   "nemotron_role": "archived_tombstone",
+   "archived": true,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-10-28T19:02:23Z"
+  },
+  {
+   "repo": "szl-cookbook",
+   "nemotron_role": "archived_tombstone",
+   "archived": true,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-08-31T01:32:26Z"
+  },
+  {
+   "repo": "szl-trust",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-02T12:37:48Z"
+  },
+  {
+   "repo": "szl-brand",
+   "nemotron_role": "code_reference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [
+    "docs/architecture_synthesis_tldr.md"
+   ],
+   "readme_nemotron": false,
+   "pushed": "2026-12-03T20:29:03Z"
+  },
+  {
+   "repo": "lutar-lean",
+   "nemotron_role": "code_reference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [
+    "docs/SORRY_DISCHARGE_LOOP.md"
+   ],
+   "readme_nemotron": false,
+   "pushed": "2026-12-05T10:40:18Z"
+  },
+  {
+   "repo": "vsp-otel",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-04T16:19:38Z"
+  },
+  {
+   "repo": "szl-otel-mesh",
+   "nemotron_role": "archived_tombstone",
+   "archived": true,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-07-17T15:11:02Z"
+  },
+  {
+   "repo": "szl-uds-deployment",
+   "nemotron_role": "archived_tombstone",
+   "archived": true,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-10-28T17:34:53Z"
+  },
+  {
+   "repo": "killinchu",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-05T10:12:29Z"
+  },
+  {
+   "repo": "docs-site",
+   "nemotron_role": "archived_tombstone",
+   "archived": true,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-10-28T19:01:59Z"
+  },
+  {
+   "repo": "hatun-mcp",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-04T04:24:40Z"
+  },
+  {
+   "repo": "uds-bundles",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-04T01:55:43Z"
+  },
+  {
+   "repo": "lean-kernel",
+   "nemotron_role": "archived_tombstone",
+   "archived": true,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-08-28T04:49:20Z"
+  },
+  {
+   "repo": "developers",
+   "nemotron_role": "archived_tombstone",
+   "archived": true,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-07-29T23:07:25Z"
+  },
+  {
+   "repo": "pitch-collateral",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": true,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-11-26T06:09:02Z"
+  },
+  {
+   "repo": "khipu-consensus",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-03T18:35:32Z"
+  },
+  {
+   "repo": "warhacker-demo",
+   "nemotron_role": "archived_tombstone",
+   "archived": true,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-07-21T03:28:30Z"
+  },
+  {
+   "repo": "szl-lake",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-06T00:56:20Z"
+  },
+  {
+   "repo": "szl-mesh",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-04T03:14:59Z"
+  },
+  {
+   "repo": "szl-fleet-overlay",
+   "nemotron_role": "archived_tombstone",
+   "archived": true,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-08-26T14:25:23Z"
+  },
+  {
+   "repo": "szl-papers",
+   "nemotron_role": "code_reference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [
+    "preprints/abstention-transfer/README.md",
+    "preprints/abstention-transfer/main.md"
+   ],
+   "readme_nemotron": false,
+   "pushed": "2026-12-04T19:08:29Z"
+  },
+  {
+   "repo": "szl-build-env",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-03T18:37:40Z"
+  },
+  {
+   "repo": "szl-doctrine",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-03T18:37:50Z"
+  },
+  {
+   "repo": "anatomy",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-04T19:49:26Z"
+  },
+  {
+   "repo": "yarqa",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-04T01:56:22Z"
+  },
+  {
+   "repo": "szl-router",
+   "nemotron_role": "code_reference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [
+    "router_control/free_tier.py",
+    "docs/FREE_TIER_EVALUATION.md"
+   ],
+   "readme_nemotron": false,
+   "pushed": "2026-12-05T02:53:39Z"
+  },
+  {
+   "repo": "khipu-sda-core",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-03T18:36:26Z"
+  },
+  {
+   "repo": "szl-governed-norm",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-05T10:08:08Z"
+  },
+  {
+   "repo": "szl-lambda-gate",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-04T21:59:19Z"
+  },
+  {
+   "repo": "szl-energy-attest",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-04T01:56:36Z"
+  },
+  {
+   "repo": "governed-inference-meter",
+   "nemotron_role": "archived_tombstone",
+   "archived": true,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-08-30T13:35:31Z"
+  },
+  {
+   "repo": "david-leads",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": true,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-05T01:58:10Z"
+  },
+  {
+   "repo": "szl-receipt",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-05T04:16:39Z"
+  },
+  {
+   "repo": "immune",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-03T18:35:31Z"
+  },
+  {
+   "repo": "szl-substrate",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-03T18:43:33Z"
+  },
+  {
+   "repo": "szl-holdings.github.io",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-03T20:24:47Z"
+  },
+  {
+   "repo": "szl-org-health",
+   "nemotron_role": "code_reference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [
+    "docs/model-signing/census.md"
+   ],
+   "readme_nemotron": false,
+   "pushed": "2026-12-05T10:10:38Z"
+  },
+  {
+   "repo": "governed-receipt-spec",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-05T05:06:37Z"
+  },
+  {
+   "repo": "szl-guardrail-receipt",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-05T04:16:52Z"
+  },
+  {
+   "repo": "szl-formula-ledger",
+   "nemotron_role": "archived_tombstone",
+   "archived": true,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-07-22T03:31:12Z"
+  },
+  {
+   "repo": "szl-forge",
+   "nemotron_role": "runtime_training",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [
+    "training/requirements-nemotron.txt",
+    "training/nemotron_wave.py",
+    "training/requirements-nemotron-cuda.txt",
+    "frontier/nemotron-a6000-early-stop-20261025/INTEGRATION_HANDOFF.md",
+    "RUNBOOK-NEMO.md",
+    "training/README.md",
+    "training/w30/README.md",
+    "families/nemo/README.md",
+    "Modelfile.nemo",
+    "docs/training-research-audit.md"
+   ],
+   "readme_nemotron": true,
+   "pushed": "2026-12-05T10:21:47Z"
+  },
+  {
+   "repo": "energy-attest-holo",
+   "nemotron_role": "archived_tombstone",
+   "archived": true,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-01T06:00:29Z"
+  },
+  {
+   "repo": "governed-norm-holo",
+   "nemotron_role": "archived_tombstone",
+   "archived": true,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-01T06:00:36Z"
+  },
+  {
+   "repo": "lambda-gate-holo",
+   "nemotron_role": "archived_tombstone",
+   "archived": true,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-01T06:00:43Z"
+  },
+  {
+   "repo": "receipt-chain-live",
+   "nemotron_role": "archived_tombstone",
+   "archived": true,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-01T06:00:22Z"
+  },
+  {
+   "repo": "szl-provctl-live",
+   "nemotron_role": "archived_tombstone",
+   "archived": true,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-01T06:00:15Z"
+  },
+  {
+   "repo": "szl-kernels-live",
+   "nemotron_role": "archived_tombstone",
+   "archived": true,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-10-28T19:02:37Z"
+  },
+  {
+   "repo": "evidence-typed-formula-governance",
+   "nemotron_role": "archived_tombstone",
+   "archived": true,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-01T04:58:43Z"
+  },
+  {
+   "repo": "fail-closed-governed-ai-services",
+   "nemotron_role": "archived_tombstone",
+   "archived": true,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-01T04:58:47Z"
+  },
+  {
+   "repo": "szl-quant",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-06T00:47:05Z"
+  },
+  {
+   "repo": "szl-telemetry",
+   "nemotron_role": "archived_tombstone",
+   "archived": true,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-08-29T06:37:05Z"
+  },
+  {
+   "repo": "szl-quant-witness",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-06T02:22:07Z"
+  },
+  {
+   "repo": "a11oy-net",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-06T05:24:58Z"
+  },
+  {
+   "repo": "szl-gpu-bridge",
+   "nemotron_role": "gpu_bridge",
+   "archived": false,
+   "private": true,
+   "evidence_paths": [
+    "tools/salad/nemotron_h.py",
+    "jobspecs/nemotron-h-nano-4b-y2-reviewed.json",
+    "training-image/N14.md",
+    "images/szl-eval-pinned/N14.md",
+    "images/szl-eval-pinned/PIN.txt",
+    "docs/MASSED_RETIRED_20261203.md",
+    "docs/GROK_BOT_TRAINING_HANDOFF.md",
+    "docs/plans/nvidia-open-tooling.md",
+    "training-image/Dockerfile",
+    "docs/GGUF_WAVE2_PREFILTER_20261203.md"
+   ],
+   "readme_nemotron": true,
+   "pushed": "2026-12-04T17:18:08Z"
+  },
+  {
+   "repo": "evidence-doctrine",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-03T18:35:18Z"
+  },
+  {
+   "repo": "gdw-frontier",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-01T03:18:49Z"
+  },
+  {
+   "repo": "szl-estate-os",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": true,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-01T02:09:41Z"
+  },
+  {
+   "repo": "sda",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-03T18:36:40Z"
+  },
+  {
+   "repo": "szl-kernels",
+   "nemotron_role": "code_reference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [
+    "receipts/cross-gpu/README.md",
+    "docs/flash-attention-4-study.md"
+   ],
+   "readme_nemotron": false,
+   "pushed": "2026-12-05T04:57:07Z"
+  },
+  {
+   "repo": "szl-defensive-control-plane",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-01T04:10:10Z"
+  },
+  {
+   "repo": "szl-receipt-attn",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-03T18:42:21Z"
+  },
+  {
+   "repo": "szl-maskmod",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-03T18:40:18Z"
+  },
+  {
+   "repo": "szl-block-kv",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-05T04:57:33Z"
+  },
+  {
+   "repo": "szl-serve",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-05T04:56:57Z"
+  },
+  {
+   "repo": "szl-govsign",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-04T20:53:37Z"
+  },
+  {
+   "repo": "szl-blocked",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-05T10:14:30Z"
+  },
+  {
+   "repo": "szl-provctl",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-04T20:00:35Z"
+  },
+  {
+   "repo": "szl-invariants",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-05T04:57:25Z"
+  },
+  {
+   "repo": "szl-ouroboros",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-04T16:37:29Z"
+  },
+  {
+   "repo": "szl-formulas",
+   "nemotron_role": "code_reference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [
+    "README.md"
+   ],
+   "readme_nemotron": true,
+   "pushed": "2026-12-03T18:39:00Z"
+  },
+  {
+   "repo": "YARQA-ATTN",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-03T18:43:43Z"
+  },
+  {
+   "repo": "szl-nemo",
+   "nemotron_role": "nemo_pipeline",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [
+    "README.md",
+    "Modelfile",
+    "hf/hub-import/model.README.md",
+    "szl_nemo/__init__.py",
+    "szl_nemo/schema.py",
+    "quarantine/forge_surrogate.py",
+    "szl_nemo/triad.py"
+   ],
+   "readme_nemotron": true,
+   "pushed": "2026-12-03T18:41:16Z"
+  },
+  {
+   "repo": "szl-khipu",
+   "nemotron_role": "code_reference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [
+    "atelier/kit/README.md",
+    "atelier/hf/szl-nemo.md",
+    "atelier-space/kit/README.md",
+    "atelier-space/cards/szl-nemo.md",
+    "atelier/kit/forge_nemo.py",
+    "atelier-space/kit/forge_nemo.py",
+    "atelier/hf/INDEX.md"
+   ],
+   "readme_nemotron": false,
+   "pushed": "2026-12-04T18:23:53Z"
+  },
+  {
+   "repo": "nexus",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-03T18:36:33Z"
+  },
+  {
+   "repo": "szl-organ-integrity",
+   "nemotron_role": "archived_tombstone",
+   "archived": true,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-08-29T03:11:59Z"
+  },
+  {
+   "repo": "szl-atelier",
+   "nemotron_role": "code_reference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [
+    "kit/forge_nemo.py",
+    "kit/README.md",
+    "cards/szl-nemo.md"
+   ],
+   "readme_nemotron": false,
+   "pushed": "2026-12-03T18:37:36Z"
+  },
+  {
+   "repo": "ayllu",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-03T18:34:08Z"
+  },
+  {
+   "repo": "szl-experiments",
+   "nemotron_role": "archived_tombstone",
+   "archived": true,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-08-29T16:16:52Z"
+  },
+  {
+   "repo": "counsel",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-01T12:13:29Z"
+  },
+  {
+   "repo": "szl-sovereign-os",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-03T18:43:30Z"
+  },
+  {
+   "repo": "szl-real-estate",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-04T18:46:37Z"
+  },
+  {
+   "repo": "khipu-lab",
+   "nemotron_role": "archived_tombstone",
+   "archived": true,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-08-29T17:20:40Z"
+  },
+  {
+   "repo": "a11oy-factory",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-03T20:27:30Z"
+  },
+  {
+   "repo": "szl-second-brain",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-04T17:18:29Z"
+  },
+  {
+   "repo": "puriq-live",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-03T18:36:35Z"
+  },
+  {
+   "repo": "szl-command-lab",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-05T10:07:17Z"
+  },
+  {
+   "repo": "cosmos",
+   "nemotron_role": "archived_tombstone",
+   "archived": true,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-01T04:59:59Z"
+  },
+  {
+   "repo": "immune-lattice",
+   "nemotron_role": "archived_tombstone",
+   "archived": true,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-01T06:00:51Z"
+  },
+  {
+   "repo": "khipu-pages",
+   "nemotron_role": "archived_tombstone",
+   "archived": true,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-01T04:58:51Z"
+  },
+  {
+   "repo": "szl-drift",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-05T04:16:58Z"
+  },
+  {
+   "repo": "lyte-services",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-03T18:36:32Z"
+  },
+  {
+   "repo": "evidence-studio",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-03T18:35:19Z"
+  },
+  {
+   "repo": "szl-frontier",
+   "nemotron_role": "code_reference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [
+    "src/lib/intel/feed.ts",
+    "src/lib/models/registry.ts"
+   ],
+   "readme_nemotron": false,
+   "pushed": "2026-12-05T05:46:13Z"
+  },
+  {
+   "repo": "lyte-lattice",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-03T18:36:30Z"
+  },
+  {
+   "repo": "holographic-unify",
+   "nemotron_role": "code_reference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [
+    "src/lib/evolve.ts",
+    "src/lib/serve.ts",
+    "README.md"
+   ],
+   "readme_nemotron": true,
+   "pushed": "2026-12-03T18:35:31Z"
+  },
+  {
+   "repo": "governance-as-code",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-03T18:35:23Z"
+  },
+  {
+   "repo": "szl-gov",
+   "nemotron_role": "code_reference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [
+    "pricing/generated/per-call-table.md",
+    "pricing/README.md"
+   ],
+   "readme_nemotron": false,
+   "pushed": "2026-12-05T04:51:18Z"
+  },
+  {
+   "repo": "szl-v14",
+   "nemotron_role": "code_reference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [
+    "artifacts/audits/repos/szl-nemo.md"
+   ],
+   "readme_nemotron": false,
+   "pushed": "2026-11-25T03:03:13Z"
+  },
+  {
+   "repo": "szl-platform",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-03T18:41:23Z"
+  },
+  {
+   "repo": "khipu-x1",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-03T18:36:28Z"
+  },
+  {
+   "repo": "szl-evidence-litellm",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-03T18:38:56Z"
+  },
+  {
+   "repo": "szl-calibration",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-03T18:37:41Z"
+  },
+  {
+   "repo": "vertical-services",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-03T18:43:41Z"
+  },
+  {
+   "repo": "retrieval-bench",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-03T18:36:38Z"
+  },
+  {
+   "repo": "frontier-bench",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-03T18:35:22Z"
+  },
+  {
+   "repo": "szl-retrieval-bench",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-03T18:42:22Z"
+  },
+  {
+   "repo": "szl-engine-bench",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-03T18:38:54Z"
+  },
+  {
+   "repo": "szl-quant-bench",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-03T18:41:24Z"
+  },
+  {
+   "repo": "quant-curve",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-03T18:36:36Z"
+  },
+  {
+   "repo": "szl-wave1-report",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-03T18:43:38Z"
+  },
+  {
+   "repo": "szl-constellation",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-03T20:27:10Z"
+  },
+  {
+   "repo": "szl-runbook-catalog",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": true,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-04T04:26:49Z"
+  },
+  {
+   "repo": "szl-crosscheck",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-03T18:37:47Z"
+  },
+  {
+   "repo": "szl-eclipse",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-03T18:38:54Z"
+  },
+  {
+   "repo": "szl-vertical-forge",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-03T18:43:35Z"
+  },
+  {
+   "repo": "szl-ci-witness",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-03T18:37:47Z"
+  },
+  {
+   "repo": "szl-pin",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-05T04:57:42Z"
+  },
+  {
+   "repo": "szl-hf-frontier",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": true,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-11-29T18:48:16Z"
+  },
+  {
+   "repo": "the-grid",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-03T18:43:39Z"
+  },
+  {
+   "repo": "ayllu-hf-space",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-03T18:34:11Z"
+  },
+  {
+   "repo": "szl-safe-stack",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": true,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-05T10:13:54Z"
+  },
+  {
+   "repo": "szl-typesafe-triage",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-03T18:43:33Z"
+  },
+  {
+   "repo": "szl-seismic-review",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-03T18:42:27Z"
+  },
+  {
+   "repo": "szl-evidence-mandate",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-11-30T23:34:42Z"
+  },
+  {
+   "repo": "szl-skills",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-03T18:43:27Z"
+  },
+  {
+   "repo": "frontier-compass",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-03T20:57:50Z"
+  },
+  {
+   "repo": "szl-openshell-receipts",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": true,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-05T04:20:40Z"
+  },
+  {
+   "repo": "szl-command-center",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": true,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-04T23:12:47Z"
+  },
+  {
+   "repo": "a-11-oy.github.io",
+   "nemotron_role": "archived_tombstone",
+   "archived": true,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-11-17T20:07:35Z"
+  },
+  {
+   "repo": "szl-ops-runbook",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": true,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-01T12:13:39Z"
+  },
+  {
+   "repo": "ci-witness-action",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-03T18:34:14Z"
+  },
+  {
+   "repo": "registry-mirror",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-03T18:36:37Z"
+  },
+  {
+   "repo": "szl-showcase",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": true,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-11-24T19:21:32Z"
+  },
+  {
+   "repo": "szlholdings.com",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-03T20:24:27Z"
+  },
+  {
+   "repo": "szl-evidence-core",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-05T02:44:55Z"
+  },
+  {
+   "repo": "szl-science-forum-corpus",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-03T18:42:23Z"
+  },
+  {
+   "repo": "szl-microscopy-pilot",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-03T18:41:12Z"
+  },
+  {
+   "repo": "agents-studio",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": true,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-02T02:05:18Z"
+  },
+  {
+   "repo": "release-gate-fixture",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": true,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-01T12:14:20Z"
+  },
+  {
+   "repo": "a11oy-ghsa-hch6-g4gg-wvv2",
+   "nemotron_role": "repo_level_reference",
+   "archived": false,
+   "private": true,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-11-16T03:21:42Z"
+  },
+  {
+   "repo": "killinchu-ghsa-x4vh-8v6w-fg2m",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": true,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-11-16T03:21:46Z"
+  },
+  {
+   "repo": "alloyscape-sandbox-forge",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": true,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-01T12:14:31Z"
+  },
+  {
+   "repo": "alloyscape-sandbox-pliny",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-01T12:14:41Z"
+  },
+  {
+   "repo": "alloyscape-sandbox-artifex",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-01T12:14:51Z"
+  },
+  {
+   "repo": "curation-atlas",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-03T21:31:34Z"
+  },
+  {
+   "repo": "szl-repo-template",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-02T02:05:28Z"
+  },
+  {
+   "repo": "ChaskaLLM",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-05T04:16:43Z"
+  },
+  {
+   "repo": "scientific-evidence-gate",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-02T00:14:15Z"
+  },
+  {
+   "repo": "conformance-corpus",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": true,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-03T20:23:34Z"
+  },
+  {
+   "repo": "szl-acoustic-research",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": true,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-01T12:15:17Z"
+  },
+  {
+   "repo": "szl-skills-ghsa-7gvv-whrr-6q3x",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": true,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-11-15T23:48:13Z"
+  },
+  {
+   "repo": "szl-specdecode",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-03T18:43:28Z"
+  },
+  {
+   "repo": "aifor-science-protocol",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-03T18:34:01Z"
+  },
+  {
+   "repo": "formal-ai-underwriting",
+   "nemotron_role": "docs_policy",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [
+    "docs/pricing.md",
+    "README.md"
+   ],
+   "readme_nemotron": true,
+   "pushed": "2026-12-04T04:01:30Z"
+  },
+  {
+   "repo": "acoustic-validation",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-03T18:33:59Z"
+  },
+  {
+   "repo": "alloyscape-estate-backup",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": true,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-01T12:15:51Z"
+  },
+  {
+   "repo": "szl-asset-registry",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-05T05:03:57Z"
+  },
+  {
+   "repo": "szl-energy-mcp",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-02T02:05:37Z"
+  },
+  {
+   "repo": "pentagi",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": true,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-04T18:09:05Z"
+  },
+  {
+   "repo": "szl-kernel-attest",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-02T02:05:46Z"
+  },
+  {
+   "repo": "szl-cram",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-02T02:05:55Z"
+  },
+  {
+   "repo": "lean-rlvr-proving-ground",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-05T03:05:10Z"
+  },
+  {
+   "repo": "wink-observatory",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-02T12:37:24Z"
+  },
+  {
+   "repo": "szl-humanitarian-causal-twin",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-01T12:16:56Z"
+  },
+  {
+   "repo": "szl-muhu-frontier",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-01T12:17:07Z"
+  },
+  {
+   "repo": "vgl-cold-replay",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-03T20:23:13Z"
+  },
+  {
+   "repo": "frontier-54-runs",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-04T17:27:01Z"
+  },
+  {
+   "repo": "szl-inference-gateway",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-02T10:22:23Z"
+  },
+  {
+   "repo": "szl-khipu-scholar",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-01T12:17:43Z"
+  },
+  {
+   "repo": "frontier-55-runs",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-02T01:38:46Z"
+  },
+  {
+   "repo": "puzzle-frontier",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-01T12:17:55Z"
+  },
+  {
+   "repo": "frontier-console",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-04T23:12:41Z"
+  },
+  {
+   "repo": "szl-abstention-frontier",
+   "nemotron_role": "recipe_frontier",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [
+    "recipes/hamutaq-nemotron-4b/README.md",
+    "recipes/hamutaq-nemotron-4b/NOTICE",
+    "recipes/hamutaq-nemotron-4b/common.py",
+    "recipes/hamutaq-nemotron-4b/requirements-gpu.txt",
+    "recipes/hamutaq-nemotron-4b/build_manifest.py",
+    "recipes/hamutaq-nemotron-4b/train_sft.py",
+    "recipes/hamutaq-nemotron-4b/run_eval.py",
+    "recipes/hamutaq-nemotron-4b/base_pin.json",
+    "recipes/hamutaq-nemotron-4b/receipts/dryrun_cpu.json",
+    "recipes/hamutaq-league-rlvr/README.md"
+   ],
+   "readme_nemotron": false,
+   "pushed": "2026-12-02T02:06:21Z"
+  },
+  {
+   "repo": "sentra",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-01T12:18:20Z"
+  },
+  {
+   "repo": "amaru",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-01T12:18:30Z"
+  },
+  {
+   "repo": "rosie",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-01T12:18:39Z"
+  },
+  {
+   "repo": "szl-billing",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": true,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-05T10:30:41Z"
+  },
+  {
+   "repo": "szl-portal",
+   "nemotron_role": "code_reference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [
+    "ALIGNMENT.md"
+   ],
+   "readme_nemotron": false,
+   "pushed": "2026-12-05T05:04:09Z"
+  },
+  {
+   "repo": "estate-cards",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-01T12:18:57Z"
+  },
+  {
+   "repo": "szl-capability-ledger",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": true,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-01T12:19:07Z"
+  },
+  {
+   "repo": "szl-attestation",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": true,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-04T17:33:29Z"
+  },
+  {
+   "repo": "szl-tinkuy",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": true,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-01T12:19:31Z"
+  },
+  {
+   "repo": "szl-hatun-conformance",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": true,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-01T12:19:41Z"
+  },
+  {
+   "repo": "szl-vertical-portal",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-01T12:19:50Z"
+  },
+  {
+   "repo": "szl-eval-harness",
+   "nemotron_role": "code_reference",
+   "archived": false,
+   "private": true,
+   "evidence_paths": [
+    "harness/fleet_eval_matrix.py"
+   ],
+   "readme_nemotron": false,
+   "pushed": "2026-12-02T13:14:15Z"
+  },
+  {
+   "repo": "szl-data-core",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-05T10:05:30Z"
+  },
+  {
+   "repo": "szl-ledger",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-05T04:57:13Z"
+  },
+  {
+   "repo": "szl-warehouse",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": true,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-02T01:32:04Z"
+  },
+  {
+   "repo": "khipu-hologram",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-01T12:20:14Z"
+  },
+  {
+   "repo": "memory-covenant-spec",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-01T12:20:25Z"
+  },
+  {
+   "repo": "szl-redteam",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": true,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-03T20:24:13Z"
+  },
+  {
+   "repo": "szl-live-eval",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": true,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-04T04:24:43Z"
+  },
+  {
+   "repo": "szl-paskay",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": true,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-03T20:24:04Z"
+  },
+  {
+   "repo": "frontier-unification",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-04T00:42:42Z"
+  },
+  {
+   "repo": "szl-verified-frontier",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-05T03:01:03Z"
+  },
+  {
+   "repo": "szlholdings-si",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": true,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-04T17:16:10Z"
+  },
+  {
+   "repo": "lip-core",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-04T03:22:20Z"
+  },
+  {
+   "repo": "qedrank-salad-port",
+   "nemotron_role": "docs_only_no_inference",
+   "archived": false,
+   "private": false,
+   "evidence_paths": [],
+   "readme_nemotron": false,
+   "pushed": "2026-12-05T04:07:20Z"
+  }
+ ]
+}

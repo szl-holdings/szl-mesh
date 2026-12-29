@@ -158,7 +158,7 @@ substrate self-test **275 tests GREEN**.
 
 *License: Apache-2.0 · © 2026 Lutar, Stephen P. — SZL Holdings*
 
-Doctrine v11 LOCKED — locked kernel 749/14/163 @ `c7c0ba17` (5 proven) · experimental main 1304/22 @ `7885fd9` (~36 theorems CI-green, never folded into the locked 5) · Λ = Conjecture 1 (never a theorem) · SLSA L1+L2 · HONESTY OVER CHECKLIST
+Doctrine v11 LOCKED — locked kernel 749/14/163 @ `c7c0ba17` (5 proven) · experimental main 1304/22 @ `7885fd9` (~36 theorems CI-green, never folded into the locked 5) · Λ = Conjecture 1 (never a theorem) · SLSA L1 workflow source only; no verified SLSA L2 provenance for this repository · HONESTY OVER CHECKLIST
 
 Signed-off-by: stephenlutar2-hash <stephenlutar2-hash@users.noreply.github.com>
 Co-Authored-By: Perplexity Computer Agent <agent@perplexity.ai>
